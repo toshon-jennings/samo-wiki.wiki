@@ -1,4 +1,4 @@
-`ToshonHub is ✅UP AND RUNNING`
+`ToshonHub Status: ✅UP AND RUNNING`
 ***
 
 ![samo-wiki-cover.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-cover.png)
