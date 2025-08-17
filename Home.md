@@ -4,5 +4,8 @@
 # Welcome to ToshonHub!
 ---
 
-## Featured Stops:
+## Express Stops:
 [[💻 Hills To Die On (& Other Ideas)]]
+
+## Local Stops:
+[[📓 Journal]]
