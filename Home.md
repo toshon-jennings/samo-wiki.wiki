@@ -1,4 +1,4 @@
-![toshonhub-cover.png](https://github.com/toshon-jennings/toshon-hub/blob/main/toshonhub-cover.png)
+![toshonhub-flatcover.png](https://github.com/toshon-jennings/toshon-hub/blob/main/toshonhub-flatcover.png)
 
 `A GitHub Wiki`
 ---
