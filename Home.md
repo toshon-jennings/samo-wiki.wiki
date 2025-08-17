@@ -6,7 +6,7 @@
 # Welcome to ToshonHub!
 ---
 
-## [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) 
+### [Click Here to Learn More About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) 
 ### [Email me](mailto:toshon.tech@gmail.com)
 ---
 
