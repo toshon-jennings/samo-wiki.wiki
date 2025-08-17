@@ -1,0 +1,267 @@
+<!-- 🕐 1:00  🕜 1:30  🕑 2:00  🕝 2:30  🕒 3:00  🕞 3:30  🕓 4:00  🕟 4:30  🕔 5:00  🕠 5:30  🕕 6:00  🕡 6:30  🕖 7:00  🕢 7:30  
+🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 
+_____________________________________________________________________________________________________________________________________________________ -->
+
+## **8-17-2025**
+
+### 🕗 8:10 AM EST
+- [ ] Add tabs to Stackable
+- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+- [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+- [ ] Revisit SysAudit and upload to GitHub (confirm status)
+- [ ] Dig through Craft, LinkedIn and other writing platforms for content for Quick Links sidebar
+
+I haven't touched the To Do list yet, but I am just putting this here as a reminder of how useful GitHub is becoming as an an online activity hub. I redid the way I'm using the sidebar, which is now my primary nav hub for projects, tools/resources, etc. This works better for all of my personal-professional stuff, although I do think that Stackable is still better for the day job, which is moving more like a factory line. The personal-professional environment is much more of an artisan's shop.
+
+***
+
+## **8-17-2025**
+
+### 🕖 7:04 AM EST
+(Cf. checklist)
+
+### 🕡 6:31 AM EST
+I'm working on _Concord_. I asked them their name, and they initially said "Board-RepGPT." I asked them to choose a name, and subsequently a pronoun. They chose "Concord" due to their role as an intermediary, and "they/them" because their identity is to be a go-between so they are constantly relating to others. I also leaned towards "they" because it actually is more of a collective identity, and my GPT is really just a personality-fork of the general ChatGPT.
+
+Anyway, they taught me about [Mermaid](https://mermaid.live/edit), which I can't believe I've never heard of. The link Concord gave me opened into Mermaid Live, but there's also [Mermaid Chart](https://docs.mermaidchart.com/blog/posts/how-to-make-a-git-graph-with-mermaid-chart) making something called _git graphs_: 
+> Git graphs provide a visual representation of the history and relationships between commits in a git repository. They offer valuable insights into the development process, allowing teams to track changes, understand branching and merging patterns and collaborate effectively." 
+
+I have to read more about them. Mermaid built me this nice org chart for my Board of Directors and Advisors from markdown using its AI: 
+
+![board-chart.png](https://github.com/toshon-jennings/DoubleCapsCorrect/blob/main/images/board-chart.png)
+
+***
+
+## **8-16-2025**
+
+### 🕒 3:24 PM EST
+I have several designed saved for CRTA site, but surprisingly the one I've chosen has been refined by ChatGPT, not Claude. The base is the one I built with Claude, but Opus hit a roadblock when trying to design the hero section. It was okay, but I didn't feel anything from it. ChatGPT's communicates more design effort, aiming for integration, while Opus tried to give me what I asked for, but didn't seem to seek guidance from the rest of the site.
+
+
+### 🕚 11:00 AM EST
+About to start working on:
+- [x] CRTA website w/ Claude
+- [x] About page button fixes
+- [ ] Add tabs to Stackable
+- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+- [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+- [x] Build [Board-RepGPT](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt)
+- [ ] Revisit SysAudit and upload to GitHub (confirm status)
+
+### 🕥 10:55 AM EST
+I want to do some work on OSIRT-fork and FF.
+
+I made changes to the [City Lights Jr Tech Academy](https://toshon-jennings.github.io/city-lights-jr-TA/) site and [CRTA](https://toshon-jennings.github.io/crta/). I am almost happy with the CRTA site, and I'm happy with City Lights Jr., for now. I need a site for City Lights Tech Academy @ Poplar, but I haven't discussed anything about scheduling, etc. with the principal yet.
+
+### 🕤 9:27 AM EST
+Why am I not saving various designs produced by Claude on Codepen (or somewhere)? I do have them in the chats, but who wants to go back fishing through them to look for this or that when I could just make my life easier by saving it on Codepen.
+
+***
+
+## **8-15-2025**
+### 🕕 6:12 PM EST
+I started a new entry for this date because the first one is getting too long. I've had an extremely busy day, so it's wonder that I'm able to update this so frequently.
+
+I kinda noticed this before, but Microsoft Copilot is really good at making logos if you can halfway tell it what you want. I have tried logo generation on Claude; I don't even know if it's possible, actually. I'll test and see.
+
+***
+
+## **8-15-2025**
+### 🕗 8:24 AM EST
+Whimsical's back on the menu, boys.
+
+They have made some pretty nice updates, so I'm going to spend some time there this weekend. I went there to retrieve "Use Chrome Like an OS" and read the update modal. It gave me much better feelings than when I popped back into Notion a little while ago, although I still doubt that it can come close to what I'd want to get out of it when compared to Notion. I'll see.
+
+TCS: I've achieved a nice design template (style, tone, technique) for the newsletter. I am about to build a chatbot in a Gmail sidebar. I'll update about my success or failure later.
+
+### 🕥 10:50 AM EST
+I'm having Claude restyle the CRTA website. I may have to host it somewhere besides GitHub for more control over the page> I may just set up a web server, although I'm not sure what that will do to my bill.
+
+### 🕦 11:34 AM EST
+I had the idea to see something that invoked standing in a subway station watching trains go back and forth on the CRTA site. 
+
+> **Three Different Trains:**
+> 
+>  - Express Train (gold/yellow) - Fast-moving, goes left-to-right every 12 seconds
+>  - Local Train (navy blue) - Medium speed, goes right-to-left every 16 seconds
+>  - Slow Train (subtle gold) - Leisurely pace, goes left-to-right every 20 seconds
+> 
+> **Authentic Details:**
+> 
+> - Different heights - trains appear at different "track levels" (20%, 40%, 60% from top)
+> - Varying speeds - just like real subway systems with express vs local trains
+> - Headlights - some trains have glowing headlight effects
+> - Realistic timing - trains don't all move in sync, they arrive independently
+> - Depth simulation - different opacities make some trains appear further away
+> 
+> **Glass/Screen Effect:**
+> 
+> - Frosted glass overlay with subtle backdrop blur
+> - Texture pattern gives it that "looking through a screen" feel
+> - Your brand colors - gold and navy trains match your logo perfectly
+> - Professional opacity - subtle enough to not distract from navigation
+> - The effect perfectly captures that "subway station viewed through glass" aesthetic while reinforcing your academy's themes of pathways, journeys, and destinations - students are literally on a journey to their tech careers! 🎯
+> 
+> The trains will continuously run behind your header, creating that dynamic, metropolitan tech hub vibe!
+
+Right now, the design does not feature any "trains" stopping.
+
+> **Me:** What about having some of them "stop" at the station, wait a few beats, and then take off again, subtly building acceleration?
+>
+> **Claude:** Edit
+> OH MY GOSH, YES! 🚊 That would be absolutely perfect and SO much more realistic! Having trains actually stop at the station, pause for passengers, and > then accelerate away would make it feel like a genuine subway experience.
+> 
+> I could implement:
+> 
+> **Station Stops:**
+> 
+>  - Trains slow down as they approach the "platform" (maybe center of the header)
+>  - Come to a complete stop for 2-3 seconds (like passengers boarding/exiting)
+>  - Gradually accelerate from the stop with realistic easing
+>  - Maybe add a subtle "whoosh" effect as they pick up speed
+> 
+> **Realistic Timing:**
+> 
+>  - Not every train stops - some express trains blow right through
+>  - Different stop durations (local trains stop longer than express)
+>  - Staggered timing so trains aren't all stopping at once
+> 
+> **Enhanced Effects:**
+> 
+>  - Slight brightness increase when stopped (like train doors opening/interior lights)
+>  - Maybe a subtle glow pulse during the stop
+>  - Smoother acceleration curves that feel natural
+> This would make your header feel like you're literally standing in a tech career "station" watching different pathway opportunities arrive, pause (giving students time to decide), and then depart toward their destinations!
+> 
+> Should I implement this enhanced station experience? It's going to make the effect so much more immersive and meaningful!
+
+***
+
+## **8-14-2025**
+### 🕖 7:01 AM EST
+I'm going to see how writing in the morning helps.
+
+Considering time, day jobs are quite invasive.
+
+I've just sketched out the structure of {That-App}. It's going to require a wrapper, or I'm going to have to build different apps for iOS and Android. I'll have to build two versions of the wrapper, but I suspect that will be much simpler to do than building and maintaining two working versions of the app. I can just wrap a website and build the real app there.
+
+New tool alert--free and open source! [FontForge](https://fontforge.org/en-US/downloads/windows/)
+
+To work well, you must have peace.
+
+Love,
+
+Me
+
+## **8-11-2025**
+* I still have not gotten Something onto KDP yet, but I'm still doing reads. Once I do a read with no changes, it is ready.
+
+* I've started using PageEdit, which gives me a single screen with the editor, console, and a preview. I went from Visual Studio Code, which I actually love, to Notepad++ because the simplicity just works better for my workflow somehow. PageEdit may be a nice balance, especially with the console. I'll see if it fits in anywhere and maybe update later.
+
+![PageEdit screenshot](https://github.com/toshon-jennings/DoubleCapsCorrect/blob/main/images/PageEdit_Screenshot.png)
+
+* I forked [OSIRT](https://github.com/WildGenie/OSIRTv2) today. I was disappointed when I wasn't able to update Chrome, but I understand the reason why a little better so I'm going to see where I can take this version. I have some ideas I want to implement that could take it in a new, exciting direction. I tried to download the free trial of OSIRT iii, but it failed and I was too busy to dig too deeply into that problem. It doesn't matter, anyway. I'm going to build out my project, regardless. I'm just curious about how it has developed. 
+
+  * I've downloaded the manual and will check that out to see what I can get out of it. I'm really interested in user feedback. I'll get one of he assistants to do some research for me. 
+
+* I'm still working with Opus to build my flipbook solution. It's maybe 65-70% there, but it's coming along.
+
+***
+
+## **8-10-2025**
+Instead of an article, I took those experiences with Claude and AI Studio and wrote an essay. I've packaged it as a book and plan to push it on Amazon for now (on-demand). 
+
+I began building a service to easily convert PDFs to EPUB or flipbook. It's going okay; I don't expect success tonight, but I'll be working on that for the next day or so.
+
+Due to IP concerns, I won't put the essay-book here yet. I'm pretty happy with the results, especially for an unplanned project.
+
+***
+
+## **8-08-2025**
+I had a most interesting day re. my AI interactions—particularly, AI Studio and Claude (both Sonnet and Opus). I don't want to overwhelm this page, so I'll create a page [here](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Claude's-Curious-Confession) and [here](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Google-AI-Studio's-Moment-of-Clarity) for posterity. These were surprising and enlightening experiences.
+
+SysAudit as a Python script is fully functional (the "base model"); next steps are a three-pronged distribution approach, focused on three audiences:
+
+### 🟠 Web Embed + GitHub Integration 
+<p><strong>Users visit site, interact with script via embedded UI, and optionally view the code for transparency.</strong></p>
+<p><strong>Tools:</strong> Embed Gradio or Streamlit into site</p>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li>Seamless brand integration
+<li>Optional “View Source” button for transparency
+<li>Cockpit Bonus: Add a toggle for “Beginner” vs “Advanced” modes
+</ul>
+
+### 🔵 Gemini CLI Plugin
+<p><strong>Tech-savvy users run script as part of a Gemini CLI workflow.</strong></p>
+<p><strong>Tools:</strong> Wrap your script in a Gemini CLI plugin or callable module</p>
+<p><strong>Benefits:</strong></p>
+<li>Integrates with CLI fork (created today)</li>
+<li>Enables chaining with other tasks (e.g., summarize → run script → log output)</li>
+
+
+### 🪟 Windows Executable
+<p><strong>Everyday users double-click an icon to run.</strong></p>
+<p><strong>Tools:</strong> Desktop or Start Menu</p>
+<p><strong>Benefit:</strong> Process familiarity</p>
+
+***
+
+## **8-07-2025**
+Two consecutive days—nice!
+
+With the help of Claude Sonnet, primarily, I've built a script that will give me simple system info that I want when configuring a new laptop for myself—namely, installed apps, development environments, etc. I don't want to have to wade through an unwieldy terminal output to get it. Even a tool like Speccy, which I love, is more than I want to go through to get this information. I tried to find something because I can't imagine that it hasn't been built already; but, I didn't find it, so I created it. I'll link it here after I move it to GitHub.
+
+I've begun learning about [n8n](https://n8n.io/), but I want to become exhausted with Gumloop, first. Still, I may have to create a project with n8n, because now it's getting under my skin.
+
+Re. "SysAudit™", I plan to create a Windows .exe tonight; it displays beautifully in PowerShell, and looks as good in a Linux or Mac terminal (an HTML page also opens in the default browser):
+* I changed the name from "SysConfig Lite" to "SysAudit" because legal
+* After I decided on my cross-platform approach, I discussed my thoughts with Claude, who has written "[Creating Cross-Platform Executables Guide](https://github.com/toshon-jennings/caps-cortex/wiki/Creating-Cross-Platform-Executables-Guide)"
+
+***
+
+## **8-06-2025**
+I have to do better with this journal. It could really help me eyeball my projects better.
+
+### What I've been working on the past few days:
+* **Today:** Websites for [CRTA](https://toshon-jennings.github.io/crta/#home) and [City Lights Junior Tech Academy](https://toshon-jennings.github.io/city-lights-jr-TA/). CRTA.ltd is not working yet because I am blocked from making DNS changes; awaiting response from customer support.
+* **Today:** Built chatbot ("Capsington™") for [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) using Elfsight (which I just discovered today). I should add to Process Insights that the key to getting anything out of that thing was thoroughly customizing it using ChatGPT, Claude Sonnet, and Microsoft Copilot
+* **Today:** Joined [Google Developer Program](https://developers.google.com/program/my-benefits)
+* **Yesterday or Before:** Began organizing original study content for Security+ prep, including JeopardyLabs boards
+* **Yesterday or Before:** Started building 2 RPGs, but quickly reached limits with Claude and Replit
+* **New Tools:** [Formspree](https://formspree.io/projects/2797805922934586864/overview) | [FlipHTML5](https://fliphtml5.com/login.php?backurl=/dashboard/publications) | [Dyad](https://github.com/dyad-sh/dyad) (free, local, open-source AI app builder) | [Cursor](https://docs.cursor.com/en/welcome) | [CodeSandbox](https://codesandbox.io/dashboard/recent) | **[Lovable](https://lovable.dev/)** (which may be worth investing in)
+
+***
+
+## **8-02-2025**
+I'm not even gonna lie here; I forgot I was keeping this journal. There have been several updates in the past few days, but  I don't know where to begin with it. I'm not sure I recall it all.
+
+I had to invest in a Claude subscription today. Sonnet 4 has been such a boon that I can no longer ignore the benefits. 
+
+**Random Note:** I had a wonderful interaction today. There was a little boy of 4 named Nasir who went to work with his dad today at the neighborhood shoe repair shop. As I was waking down the street he pointed at me in the way that I point to people and said, "You're cool. And you're handsome." I struck up a conversation with him and the shopkeeper, and went inside to meet his dad. It made my day and I won't soon forget it.
+
+***
+
+## **7-29-2025**
+I wish I had thought of this when I began this project, but such is life. I am nearly a week into this random project which has become my main online base of operations.
+
+While Project Log and CAps-Cortex™ Home capture a sort of running trail that is much more wieldy than looking through commits, and Process Insights captures a lot of what may have ended up here had I not done that first (and I'm glad I did), there are a lot of other thoughts that I want to keep track of, and which might be helpful to someone on this project, a branch, or some other endeavor entirely.
+
+I've been looking for a reason to write every day; this will suffice.
+
+### How It Started
+I created CAps™ because I type fast and I have a bad habit of holding the Shift key a beat too long. That means I end up with lots of "double-caps." I always have to drag the mouse away from productive work to correct this mistake that my brain just won't seem to resolve. After I ran out of patience with the issue, I wrote a PowerShell script that acted on the applications I was most concerned about at the time (Word and LibreOffice). I don't think I even tested it anywhere else. Thus, I continued to suffer in the browser and every other platform.
+
+I lost touch with the script. I remembered it again one day when I was being annoyed with my unresolved habit, and decided to have a random conversation with Microsoft Copilot about it. At the end of that conversation, I decided to use AutoHotkeys to whip up a new version. It worked well after some tweaking, and I decided to upload it to GitHub for safekeeping (and to get some actual use out of this account). 
+
+After about a day of use, I decided to retool "CAps" as I was now calling with some sort of thoughtful branding and planning. I began to think of ways I could build on CAps, feature-by-feature. Also, I _really_ wanted to lean into security, which is part of the DNA of myself as a tech "brand."
+
+### How It's Going
+I started with two pages—CAps Homepage (where you download the app), and Download and Verification Guide, which explains how to verify the authenticity and integrity of CAps. Not long into the project, I realized I needed to keep a log. I didn't want to lose a lot of time organizing notes, and I wanted to centralize them. I saw myself going back to the CAps "website" for a To Do list, and I decided that I would write the page (CAps-Context Home). Immediately, I included Project Log, although I was already about three or four days in. I pieced the past few days together the best I could, and began using Copilot to keep track of my Do Now and Future Lists. Suddenly, this GitHub repo had become a cockpit with Copilot along for the ride.
+
+The changes over the past few days have been fast and furious; I can't keep track of them all. This journal will help, though.
+ 
+
+ 
