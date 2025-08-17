@@ -23,7 +23,7 @@
 ***  
 
 
-### [Click here to learn more about Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) 
+### [Click here to learn more](https://toshon-jennings.github.io/caps-cortex/about.html) 
 ### [Email me](mailto:toshon.tech@gmail.com)
 
 ---
