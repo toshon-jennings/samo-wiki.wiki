@@ -43,5 +43,7 @@
 
 ***
 
+[![Alt text](https://github.com/toshon-jennings/samo-wiki/blob/main/logo-solo-bright.png)](https://toshon-jennings.github.io/crta/)
 
+https://github.com/toshon-jennings/samo-wiki/blob/main/logo-solo-bright.png
 
