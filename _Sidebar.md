@@ -7,6 +7,8 @@ _Right-click links to open in a new tab (GitHub limitation)_
 **🚧 Samo-Wiki™  is currently under construction.**
 
 ***
+## [[Home]]
+***
 
 ## [[💻 Hills To Die On (& Other Ideas)]]
 
