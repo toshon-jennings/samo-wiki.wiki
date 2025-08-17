@@ -1,6 +1,6 @@
 # Quick Links 
 
-### For more, see Wiki Pages above 
+### For more, see Wiki Pages above. Samo-Wiki is currently under construction. 
 
 _Right-click links to open in a new tab (GitHub limitation)_
 
