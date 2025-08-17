@@ -3,11 +3,11 @@
 
 ![samo-wiki-cover.png](https://github.com/toshon-jennings/toshon-hub/blob/main/samo-wiki-cover.png)
 
-# Welcome to SAMOWIKI (aka ToshonHub)!
+# Welcome to Samo-Wiki (aka ToshonHub)
 ***
 
 ### 🚆 Express Stops
-[Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | 
+[Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) 
 
 ---
 
