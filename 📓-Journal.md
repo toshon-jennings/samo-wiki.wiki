@@ -15,7 +15,9 @@ ________________________________________________________________________________
 
 [SAMO-WIKI™](https://github.com/toshon-jennings/samo-wiki/wiki) is fully up and running, although I suspect I will be "under construction" for the next week or so. 
 
-I found a GitHub repo called [Awesome GitHub Wikis](https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file) by [MyHoneyBadger](https://github.com/MyHoneyBadger), which was exactly what I was looking for—or so I thought. I did find some good ones; don't get me wrong. However, what I was really looking for were awesome GitHub Wikis that show the powerful potential of democratizing GitHub. I only found [one](https://github.com/thinkaurelius/titan/wiki) that really seemed to get that the Wiki itself could be used as an effective landing page. It's basically just a website, and even on a website that is designed for downloading, it's presented in simultaneously different (from the rest of GitHub) and familiar (to the rest of the world) ways. I may be premature in saying this, but there's a possibility that SAMO-WIKI is a relatively unique implementation of GitHub—in particular, GitHub Wiki.
+I found a GitHub repo called [Awesome GitHub Wikis](https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file) by [MyHoneyBadger](https://github.com/MyHoneyBadger), which was exactly what I was looking for—or so I thought. I did find some good ones; don't get me wrong. However, what I was really looking for were awesome GitHub Wikis that show the powerful potential of democratizing GitHub. I only found [one](https://github.com/thinkaurelius/titan/wiki) that really seemed to get that the Wiki itself could be used as an effective landing page. It's basically just a website, and even on a website that is designed for downloading, it's presented in simultaneously different (from the rest of GitHub) and familiar (to the rest of the world) ways. 
+
+I may be premature in saying this, but there's a possibility that SAMO-WIKI is a relatively unique implementation of GitHub—in particular, GitHub Wiki.
 
 ### 🕐 1:14 PM EST
 
