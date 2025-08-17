@@ -11,10 +11,10 @@ _Right-click links to open in a new tab (GitHub limitation)_
 
 ## [[💻 Hills To Die On (& Other Ideas)]]
 
-> ### ARTICLES
->  - [[Always Hallucinating]]
->  - [[Hills To Die On]]
->  - [[Amazing GitHub Use Cases]]
+### ARTICLES
+ - [[Always Hallucinating]]
+ - [[Hills To Die On]]
+ - [[Amazing GitHub Use Cases]]
 
 --
 
