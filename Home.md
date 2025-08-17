@@ -20,10 +20,15 @@
 
 </details>
 
-***  
+---  
 
+<details>
+  <summary><h3>📡 Get In Touch</h3></summary>
 
-**[Learn more](https://toshon-jennings.github.io/caps-cortex/about.html)** | **[Email me](mailto:toshon.tech@gmail.com)**
+  - **[Learn more](https://toshon-jennings.github.io/caps-cortex/about.html)**
+  - **[Email me](mailto:toshon.tech@gmail.com)**
+  
+</details>
 
 ---
 
