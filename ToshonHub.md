@@ -1,3 +1,3 @@
-## A GitHub Wiki
+### A GitHub Wiki
 
-Welcome to the ToshonHub!
+_Welcome to the ToshonHub!_
