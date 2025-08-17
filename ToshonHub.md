@@ -1,3 +1,3 @@
 `A GitHub Wiki`
 
-_Welcome to the ToshonHub!_
+Welcome to the ToshonHub!
