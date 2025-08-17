@@ -1,6 +1,6 @@
 ---
 
-🔐 **Toshon is built for user-first trust and results.**  
+🔐 **Toshon is built for quality-first trust and results.**  
 [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) • [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)
 
 ---
