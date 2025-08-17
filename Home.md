@@ -1,4 +1,4 @@
 `A GitHub Wiki`
-## ## ---
+---
 
-Welcome to ToshonHub!
+## Welcome to ToshonHub!
