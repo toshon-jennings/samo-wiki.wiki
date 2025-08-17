@@ -14,7 +14,7 @@
 ***
 
 <details>
-  <summary><h3>🚉 Local Stops</h3></summary>
+  <summary><h3>🚉 Featured Local Stops</h3></summary>
 
   - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P)
   - [[Always Hallucinating]]
@@ -22,7 +22,17 @@
 
 </details>
 
-***
+***  
 
-## Admin Stops:
-[[📓 Journal]] | [CRTA](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) 
+<details>
+  <summary><h3>🚇 Admin</h3></summary>
+
+  - [[📓 Journal]]
+  - [CRTA](https://github.com/toshon-jennings/crta)
+  - [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) 
+
+</details>
+
+
+
+
