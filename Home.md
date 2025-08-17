@@ -7,7 +7,7 @@
 ***
 
 ### 🚆 Express Stops
-[Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) 
+[Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/) 
 
 ---
 
