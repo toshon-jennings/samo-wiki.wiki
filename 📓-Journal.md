@@ -4,7 +4,7 @@ ________________________________________________________________________________
   
 ## **8-17-2025**
 
-### 5:48 PM EST
+### 🕠 5:48 PM EST
 
 - [ ] Add tabs to Stackable
 - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
