@@ -24,30 +24,30 @@ _Right-click links to open in a new tab (GitHub limitation)_
 
 ### [[🪪 Connect]]
 
-> [About me](https://toshon-jennings.github.io/caps-cortex/about.html) | [Email me](mailto:toshon.tech@gmail.com)
-> 
-> [Cert-Ready Tech Academy, LLC](https://toshon-jennings.github.io/crta/)
+- [About me](https://toshon-jennings.github.io/caps-cortex/about.html) | [Email me](mailto:toshon.tech@gmail.com)
+ 
+- [Cert-Ready Tech Academy, LLC](https://toshon-jennings.github.io/crta/)
 
 ***
 
 ### [[🗂️ Other Work, Writings, and Resources]]
 
-> - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P)
-> - []()
+- [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P)
+- []()
 
 ***
 
 ### [[🗄️ Office & Desktop]]
 
-> [[🧬 PROJECTS]] | 
-> [[🔗 LINKS]] | 
-> [[🛠️ TOOLS]]
-> 
-> [[🧠 RESOURCES]] | 
-> [[🗣️ SOCIAL]]
-> 
-> [[📓 Journal]] | 
-> [[💼 Portfolio]]
+[[🧬 PROJECTS]] | 
+[[🔗 LINKS]] | 
+[[🛠️ TOOLS]]
+ 
+[[🧠 RESOURCES]] | 
+[[🗣️ SOCIAL]]
+
+[[📓 Journal]] | 
+[[💼 Portfolio]]
 
 
 ***
