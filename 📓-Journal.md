@@ -4,13 +4,21 @@ ________________________________________________________________________________
 
 ## **8-17-2025**
 
-### 🕗 8:10 AM EST
+### 🕐 1:14 PM EST
+
 - [ ] Add tabs to Stackable
 - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
 - [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
 - [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
 - [ ] Revisit SysAudit and upload to GitHub (confirm status)
 - [ ] Dig through Craft, LinkedIn and other writing platforms for content for Quick Links sidebar
+
+I still have not touched that To Do list, but I've been busy. I've created ToshonHub and moved all of this from the CAps repo. It was being taken over by this project, which deserves its own identity. I think I'll find it useful for personal-professional and primarily lean on Stackable at work since most of my workflows are restricted to the browser there, and that environment is more like an assembly line, with me working with many others; this is like an artisan's shop, where I'm working with different versions of myself.
+
+I think it was a good move and I'm interested to see if people are using GitHub in any different ways other than as code repositories. Maybe it makes more sense for me since I have a professional "tech identity," so-to-speak. I really do think others would benefit from it, though. As we advance with developing technology, more and more people may find themselves wanting to save code for various reasons as they become more familiar with the capabilities of various LLMs.
+
+### 🕗 8:10 AM EST
+(Cf. checklist)
 
 I haven't touched the To Do list yet, but I am just putting this here as a reminder of how useful GitHub is becoming as an an online activity hub. I redid the way I'm using the sidebar, which is now my primary nav hub for projects, tools/resources, etc. This works better for all of my personal-professional stuff, although I do think that Stackable is still better for the day job, which is moving more like a factory line. The personal-professional environment is much more of an artisan's shop.
 
