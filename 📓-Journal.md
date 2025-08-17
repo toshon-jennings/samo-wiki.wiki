@@ -1,10 +1,10 @@
 <!-- 🕐 1:00  🕜 1:30  🕑 2:00  🕝 2:30  🕒 3:00  🕞 3:30  🕓 4:00  🕟 4:30  🕔 5:00  🕠 5:30  🕕 6:00  🕡 6:30  🕖 7:00  🕢 7:30  
-🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 
+🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: ©
 _____________________________________________________________________________________________________________________________________________________ -->
-
+  
 ## **8-17-2025**
 
-### 🕐 1:14 PM EST
+### 5:48 PM EST
 
 - [ ] Add tabs to Stackable
 - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
@@ -12,6 +12,14 @@ ________________________________________________________________________________
 - [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
 - [ ] Revisit SysAudit and upload to GitHub (confirm status)
 - [ ] Dig through Craft, LinkedIn and other writing platforms for content for Quick Links sidebar
+
+[SAMO-WIKI™](https://github.com/toshon-jennings/samo-wiki/wiki) is fully up and running, although I suspect I will be "under construction" for the next week or so. 
+
+I found a GitHub repo called [Awesome GitHub Wikis](https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file) by [MyHoneyBadger](https://github.com/MyHoneyBadger), which was exactly what I was looking for—or so I thought. I did find some good ones; don't get me wrong. However, what I was really looking for were awesome GitHub Wikis that show the powerful potential of democratizing GitHub. I only found [one](https://github.com/thinkaurelius/titan/wiki) that really seemed to get that the Wiki itself could be used as an effective landing page. It's basically just a website, and even on a website that is designed for downloading, it's presented in simultaneously different (from the rest of GitHub) and familiar (to the rest of the world) ways. I may be premature in saying this, but there's a possibility that SAMO-WIKI is a relatively unique implementation of GitHub—in particular, GitHub Wiki.
+
+### 🕐 1:14 PM EST
+
+(Cf. checklist)
 
 I still have not touched that To Do list, but I've been busy. I've created ToshonHub and moved all of this from the CAps repo. It was being taken over by this project, which deserves its own identity. I think I'll find it useful for personal-professional and primarily lean on Stackable at work since most of my workflows are restricted to the browser there, and that environment is more like an assembly line, with me working with many others; this is like an artisan's shop, where I'm working with different versions of myself.
 
