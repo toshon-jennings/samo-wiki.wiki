@@ -1,7 +1,5 @@
 # Quick Links 
 
-### For more, see Wiki Pages above. 
-
 **🚧 SAMO-WIKI™ is currently under construction.**
 
 ### [[HOME]]
