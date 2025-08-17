@@ -2,7 +2,7 @@ Recently, I began using GitHub as my personal-professional cockpit. By reinventi
 
 I began wondering about some other ways people are using GitHub. I asked Microsoft Copilot and got what seems to be a somewhat comprehensive list; it's somewhere to begin, at least. Reading through it, I actually remembered finding a textbook here once and was kind of surprised, but I just got what I needed at the time and kept moving.
 
-### My Top 3 (in no particular order)
+### My Top 10
 
 1. [David’s Blog](https://dfederm.com/creating-a-blog-using-github-pages/): This may be unfair. This was the first one I clicked on, and the author has an article pinned that resonated with me. I also like the simple, clean look of it. The title of the pinned article is "Creating a blog using GitHub Pages," which aligns with the purpose of this article.
 
@@ -20,7 +20,6 @@ Copilot's response, with examples of each that I've included in case you're curi
 >
 > - **[GPTAuthor](https://github.com/dylanhogg/gptauthor)** — AI-powered story generator for multi-chapter fiction.
 > - **[Creative Writers Toolkit](https://github.com/christiandarkin/Creative-Writers-Toolkit)** — GPT-based planning for scenes, characters, and arcs.
-> - **[Texterity Essays](https://github.com/Texterity/essays)** — Explorations of philosophy, systems, and technology.
 > - **[Awesome Philosophy](https://github.com/HussainAther/awesome-philosophy)** — Curated texts and essays across disciplines.
 >
 > ---
