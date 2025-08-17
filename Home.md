@@ -3,7 +3,7 @@
 
 ![samo-wiki-cover.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-cover.png)
 
-# Welcome to Samo-Wiki™  (aka ToshonHub)
+# Welcome to SAMO-WIKI™  (aka ToshonHub)
 ***
 
 ### 🚆 Express Stops
