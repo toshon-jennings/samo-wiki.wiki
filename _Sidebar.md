@@ -76,4 +76,4 @@
 
 - Extensions Bar
 
-> _Gemini reports that OneTab is available for Chrome (Chromium) and Firefox, but Stackable is only available in the Chrome Web Store. There are similar extensions available for Firefox._ 
+> _Gemini reports that OneTab is available for Chrome (Chromium, including Edge) and Firefox browsers, but Stackable is only available in the Chrome Web Store. There are similar extensions available for Firefox._ 
