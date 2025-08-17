@@ -1,7 +1,7 @@
-`ToshonHub is **ACTIVE**`
+`ToshonHub's status is ACTIVE`
 ***
 
-![samo-wiki-cover.png](https://github.com/toshon-jennings/toshon-hub/blob/main/samo-wiki-cover.png)
+![samo-wiki-cover.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-cover.png)
 
 # Welcome to Samo-Wiki (aka ToshonHub)
 ***
