@@ -2,7 +2,7 @@
 
 ### For more, see Wiki Pages above. 
 
-**🚧 Samo-Wiki™  is currently under construction.**
+**🚧 SAMO-WIKI™  IS CURRENTLY UNDER CONSTRUCTION.**
 
 ### [[HOME]]
 
