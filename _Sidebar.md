@@ -22,7 +22,7 @@ _Right-click links to open in a new tab (GitHub limitation)_
 
 ***
 
-### [[📮 Contact]]
+### [[🪪 Contact]]
 
 > [About me](https://toshon-jennings.github.io/caps-cortex/about.html) | [Email me](mailto:toshon.tech@gmail.com)
 > 
@@ -30,7 +30,7 @@ _Right-click links to open in a new tab (GitHub limitation)_
 
 ***
 
-### [[📮 Other Work, Writings, and Resources]]
+### [[🗂️ Other Work, Writings, and Resources]]
 
 > - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P)
 > - []()
