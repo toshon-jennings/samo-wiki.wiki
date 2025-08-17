@@ -1,1 +1,1 @@
-Welcome to the toshon-hub wiki!
+Welcome to the toshon-hub!
