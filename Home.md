@@ -5,10 +5,10 @@
 ---
 
 ## Express Stops:
-[[💻 Hills To Die On (& Other Ideas)]] | [CAps]() | [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) | [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)
+[[💻 Hills To Die On (& Other Ideas)]] | [CAps]() | [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) | [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/) | [Email me](mailto:toshon.tech@gmail.com)
 
 ## Local Stops:
-[[📓 Journal]]
+[[Use Chrome Browser Like an OS]] | [[Always Hallucinating]] | 
 
 ## Admin Stops:
 [[📓 Journal]]
