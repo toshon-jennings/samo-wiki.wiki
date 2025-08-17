@@ -11,7 +11,7 @@
 
 ## [[💻 Hills To Die On (& Other Ideas)]]
 
-### ARTICLES
+### [[ARTICLES]]
  - [[Always Hallucinating]]
  - [[Hills To Die On]]
  - [[Amazing GitHub Use Cases]]
