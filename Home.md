@@ -1,19 +1,15 @@
 `A GitHub Wiki`
----
+***
 
 ![samo-wiki-cover.png](https://github.com/toshon-jennings/toshon-hub/blob/main/samo-wiki-cover.png)
 
 # Welcome to ToshonHub!
----
-
-### [Click here to learn more about Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) 
-### [Email me](mailto:toshon.tech@gmail.com)
----
+***
 
 ### 🚆 Express Stops
 [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | 
 
-***
+---
 
 <details>
   <summary><h3>🚉 Featured Local Stops</h3></summary>
@@ -26,6 +22,12 @@
 
 ***  
 
+
+### [Click here to learn more about Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) 
+### [Email me](mailto:toshon.tech@gmail.com)
+
+---
+
 <details>
   <summary><h3>🚇 Admin</h3></summary>
 
@@ -34,7 +36,7 @@
   - [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) 
 
 </details>
-
+***
 
 
 
