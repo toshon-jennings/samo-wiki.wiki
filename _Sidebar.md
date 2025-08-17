@@ -2,9 +2,9 @@
 
 ### For more, see Wiki Pages above. 
 
-_Right-click links to open in a new tab (GitHub limitation)_
-
 **🚧 Samo-Wiki™  is currently under construction.**
+
+_Right-click links to open in a new tab (GitHub limitation)_
 
 ### [[HOME]]
 ***
