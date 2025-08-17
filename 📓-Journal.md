@@ -47,7 +47,7 @@ Anyway, they taught me about [Mermaid](https://mermaid.live/edit), which I can't
 
 I have to read more about them. Mermaid built me this nice org chart for my Board of Directors and Advisors from markdown using its AI: 
 
-[![board-chart.png](https://github.com/toshon-jennings/DoubleCapsCorrect/blob/main/images/board-chart.png)(https://mermaid.live/edit)
+[![board-chart.png](https://github.com/toshon-jennings/DoubleCapsCorrect/blob/main/images/board-chart.png](https://mermaid.live/edit)
 
 ***
 
