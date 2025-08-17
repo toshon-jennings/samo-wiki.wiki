@@ -6,7 +6,7 @@
 
 ### [[HOME]]
 
-> _GitHub limitation: Right-click links to open in a new tab_
+> _GitHub limitation: Right-click links to open in new tab_
 ***
 
 ## [[💻 Hills To Die On (& Other Ideas)]]
