@@ -22,7 +22,7 @@ _Right-click links to open in a new tab (GitHub limitation)_
 
 ***
 
-### [[🪪 Contact]]
+### [[🪪 Connect]]
 
 > [About me](https://toshon-jennings.github.io/caps-cortex/about.html) | [Email me](mailto:toshon.tech@gmail.com)
 > 
