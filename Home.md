@@ -33,15 +33,6 @@
 ---
 
 <details>
-  <summary><h3>🚇 Admin</h3></summary>
-
-  [[📓 Journal]] | [CRTA](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | [[🛠️ TOOLS]]
-
-</details>
-
----
-
-<details>
   <summary><h3>🚸 Navigate This Wiki</h3></summary>
 
 This page is designed as a landing page. I will be using GitHub Pages to build a site, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is cost-effective and is one of the most informative and useful platforms in existence. 
@@ -53,5 +44,14 @@ The purpose of this site is two-fold:
 **1. A hub I can use to organize my online activities, which are many (like many others, I suspect)**
 
 **2. An organized, professional hub others can use to learn more about me, access resources, etc.**
+
+</details>
+
+---
+
+<details>
+  <summary><h3>🚇 Admin</h3></summary>
+
+  [[📓 Journal]] | [CRTA](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | [[🛠️ TOOLS]]
 
 </details>
