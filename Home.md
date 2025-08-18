@@ -52,6 +52,6 @@ The purpose of this site is two-fold:
 <details>
   <summary><h3>🚇 Admin</h3></summary>
 
- [CRTA](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | [[🛠️ TOOLS]] |  [[📓 Journal]]
+ [CRTA, LLC](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | [[🛠️ TOOLS]] |  [[📓 Journal]]
 
 </details>
