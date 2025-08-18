@@ -35,7 +35,7 @@
 <details>
   <summary><h3>🚇 Admin</h3></summary>
 
-  [[📓 Journal]] | [CRTA](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | 🛠️ TOOLS 
+  [[📓 Journal]] | [CRTA](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | [[🛠️ TOOLS]]
 
 </details>
 
