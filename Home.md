@@ -7,7 +7,7 @@
 ***
 
 ### 🚆 Express Train
-[Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/) | [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
+[Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/) | [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) | [[💼 Portfolio]]
 
 ---
 
@@ -35,9 +35,7 @@
 <details>
   <summary><h3>🚇 Admin</h3></summary>
 
-  - [[📓 Journal]]
-  - [CRTA](https://github.com/toshon-jennings/crta)
-  - [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) 
+  [[📓 Journal]] | [CRTA](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | 🛠️ TOOLS 
 
 </details>
 
