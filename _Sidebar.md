@@ -12,7 +12,7 @@
 ### [[ARTICLES]]
  - [[Always Hallucinating]]
  - [[Hills To Die On]]
- - [[Amazing GitHub Use Cases]]
+ - [[Great GitHub Use Cases]]
 
 --
 
