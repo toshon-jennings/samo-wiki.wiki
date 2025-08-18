@@ -41,11 +41,13 @@ Everything you need to navigate this repo is on this page. The **Quick Links** m
 
 ---
 
-The purpose of this site is two-fold:
+The purpose of this site is three-fold:
 
-**1. To serve as a hub I can use to organize my online activities, which are many (like many others, I suspect)**, and
+**1. To serve as a hub I can use to organize my online activities, which are many (like many others, I suspect)**, 
 
-**2. To be an organized, professional hub others can use to learn more about me, access resources, etc.**
+**2. To be an organized, professional hub others can use to learn more about me, access resources, etc.**, and
+
+**3. To represent a template for my students to begin centralizing their personal-professional online presence**.
 
 </details>
 
