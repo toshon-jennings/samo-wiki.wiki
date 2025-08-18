@@ -53,7 +53,7 @@ I will be using GitHub Pages to build a site, but in the meantime this serves as
 
 ---
 
-### The Purpose of This Site is Three-Fold:
+### The purpose of this site is threefold:
 
 1. To represent a hub I can use to centralize my many personal-professional online activities, and
 2. To be an organized, professional hub others can use to learn more about me, access resources, etc., and
