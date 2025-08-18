@@ -85,7 +85,6 @@ _**Copilot's response, with examples of each that I've included in case you're c
 > - **[Angular Art Portfolio](https://github.com/HongVoDev/Angular_art-portfolio)** — Responsive gallery for showcasing artwork.
 > - **[smol-zines](https://github.com/lrlna/smol-zines)** — Conceptual sketch zines in Markdown.
 > - **[EZM Reader](https://github.com/jeremyoduber/EZM-Reader)** — Viewer for Electric Zine Maker creations.
-> - **[FlipHTML5](https://github.com/fliphtml5)** — Interactive publishing platform (external repo links vary).
 > - **[FontForge](https://github.com/fontforge/fontforge)** — Open-source font editor for expressive typography.
 >
 > ---
