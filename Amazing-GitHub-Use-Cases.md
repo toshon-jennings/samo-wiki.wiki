@@ -1,6 +1,13 @@
-Recently, I began using GitHub as my personal-professional cockpit. By reinventing the way I use GitHub, I've been able to become much more organized and focused on work. I'm not always trying to remember what I'm doing. One of the things I started doing was keeping a journal here, just to help keep me on track. I am completely unable to only focus on a single project at a time; I've tried, and it does not work. I can put 12 or more hours _into_ a single project at a given time, but I am sure to have something cooking on the back burner.
+Recently, I began using GitHub as my personal-professional cockpit. By reinventing the way I use GitHub, I've been able to become much more organized and focused on work. 
+
+I'm not always trying to remember what I'm doing. One of the things I started doing was keeping a journal here, just to help keep me on track. I am completely unable to only focus on a single project at a time; I've tried, and it does not work. I can put 12 or more hours _into_ a single project at a given time, but I am sure to have something cooking on the back burner.
 
 I began wondering about some other ways people are using GitHub. I asked Microsoft Copilot and got what seems to be a somewhat comprehensive list; it's somewhere to begin, at least. Reading through it, I actually remembered finding a textbook here once and was kind of surprised, but I just got what I needed at the time and kept moving.
+
+---
+![titan-screenshot.png](https://github.com/toshon-jennings/samo-wiki/blob/main/titan-screenshot.png) _`Titan by ThinkAurelius`_
+
+---
 
 I came across a few very good examples of people stretching the boundaries of GitHub's typical use as a code repo (like [GPTAuthor](https://github.com/dylanhogg/gptauthor), for instance). One of the best was also the most simple. ThinkAurelius has created a page for [Titan](https://github.com/thinkaurelius/titan/wiki), a distributed graph database designed for large-scale use by companies needing scalable, high-performance graph analytics across complex data networks. They got what I'm getting, though. GitHub Wiki can be used as an effective landing page, even if you don't use it for mush else.
 
@@ -20,9 +27,11 @@ I curated a short list of the ones that I think are great examples of democratiz
 
 5. [Awesome Philosophy](https://github.com/HussainAther/awesome-philosophy?tab=readme-ov-file#Postmodern-ethics)
 
-6. 
+6. [Open Library](https://github.com/internetarchive/openlibrary/wiki), which uses both a neat, well-executed basic Wiki, as well as GitHub Pages.
 
-Copilot's response, with examples of each that I've included in case you're curious:
+---
+
+_**Copilot's response, with examples of each that I've included in case you're curious:**_
 
 > # 🌟 Unique Ways People Use GitHub
 >
