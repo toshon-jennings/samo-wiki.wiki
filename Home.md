@@ -6,13 +6,13 @@
 # Welcome to SAMO-WIKI™  (aka ToshonHub)
 ***
 
-### 🚆 Express Train
+## 🚆 Express Train
 [Cert-Ready Tech Academy (CRTA)](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [[💼 Portfolio]] | [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
 
 ---
 
 <details>
-  <summary><h3>🚉 Featured Local Stops</h3></summary>
+  <summary><h2>🚉 Featured Local Stops</h2></summary>
 
   - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P)
   - [[Always Hallucinating]]
@@ -23,7 +23,7 @@
 ---  
 
 <details>
-  <summary><h3>📡 Get In Touch</h3></summary>
+  <summary><h2>📡 Get In Touch</h2></summary>
 
   - **[About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)**
   - **[Email me](mailto:toshon.tech@gmail.com)**
@@ -33,7 +33,7 @@
 ---
 
 <details>
-  <summary><h3>🚸 Navigate This Wiki</h3></summary>
+  <summary><h2>🚸 Navigate This Wiki</h2></summary>
 
 This page is designed as a landing page. I will be using GitHub Pages to build a site, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is cost-effective and is one of the most informative and useful platforms in existence. 
 
@@ -41,7 +41,7 @@ Everything you need to navigate this repo is on this page. The **Quick Links** m
 
 ---
 
-The purpose of this site is three-fold:
+### The purpose of this site is three-fold:
 
 > **1. To serve as a hub I can use to organize my online activities, which are many (like many others, I suspect)**, 
 > 
@@ -54,7 +54,7 @@ The purpose of this site is three-fold:
 ---
 
 <details>
-  <summary><h3>🚇 Admin</h3></summary>
+  <summary><h2>🚇 Admin</h2></summary>
 
  [CRTA, LLC](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | [[🛠️ TOOLS]] |  [[📓 Journal]]
 
