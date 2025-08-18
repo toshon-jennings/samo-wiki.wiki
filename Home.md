@@ -42,7 +42,7 @@
 ---
 
 <details>
-  <summary><h3>🚇 Navigate This Wiki</h3></summary>
+  <summary><h3>🚸 Navigate This Wiki</h3></summary>
 
   This page is designed as a landing page. I will be using GitHub Pages to build a site, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is cost-effective and is one of the most informative and useful platforms in existence. 
 
