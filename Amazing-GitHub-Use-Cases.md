@@ -2,11 +2,25 @@ Recently, I began using GitHub as my personal-professional cockpit. By reinventi
 
 I began wondering about some other ways people are using GitHub. I asked Microsoft Copilot and got what seems to be a somewhat comprehensive list; it's somewhere to begin, at least. Reading through it, I actually remembered finding a textbook here once and was kind of surprised, but I just got what I needed at the time and kept moving.
 
-### My Top 10
+I came across a few very good examples of people stretching the boundaries of GitHub's typical use as a code repo (like [GPTAuthor](https://github.com/dylanhogg/gptauthor), for instance). One of the best was also the most simple. ThinkAurelius has created a page for [Titan](https://github.com/thinkaurelius/titan/wiki), a distributed graph database designed for large-scale use by companies needing scalable, high-performance graph analytics across complex data networks. They got what I'm getting, though. GitHub Wiki can be used as an effective landing page, even if you don't use it for mush else.
 
-1. [David’s Blog](https://dfederm.com/creating-a-blog-using-github-pages/): This may be unfair. This was the first one I clicked on, and the author has an article pinned that resonated with me. I also like the simple, clean look of it. The title of the pinned article is "Creating a blog using GitHub Pages," which aligns with the purpose of this article.
+And that's the thing I'm really talking about. Many of the pages were good, or even great, for what they are. But, they are specialized sites. I'm arguing in favor of using GitHub Wiki as a free starting point, and using GitHub Pages to create an official webpage if necessary. You can even assign a unique domain name if you buy one. [David’s Blog](https://dfederm.com/creating-a-blog-using-github-pages/) is a great example of using Wiki Pages and a Jekyll template to create a professional site. Bonus: I gave you an article that argues in favor of using GitHub as a blog. His audience seems to be technologists, but I think the argument really stands for anyone.
 
-2. 
+I curated a short list of the ones that I think are great examples of democratization in at least one of two sense: high user-friendliness, or low barrier to duplication. I was thinking about an average person getting to the page and not being chased away by having to install anything, scroll down a page past a bunch of links, etc. So, for instance, GPTAuthor doesn't make this list (even though it's amazing).
+
+### My Favorites (in no particular order)
+
+1. [Titan](https://github.com/thinkaurelius/titan/wiki)
+
+2. [David’s Blog](https://dfederm.com/creating-a-blog-using-github-pages/)
+
+3. [Awesome Interactive Journalism](https://github.com/wbkd/awesome-interactive-journalism)
+
+4. [Awesome Data Journalism](https://github.com/jwyg/awesome-data-journalism?tab=readme-ov-file#awesome-data-journalism)
+
+5. [Awesome Philosophy](https://github.com/HussainAther/awesome-philosophy?tab=readme-ov-file#Postmodern-ethics)
+
+6. 
 
 Copilot's response, with examples of each that I've included in case you're curious:
 
