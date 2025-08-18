@@ -55,7 +55,7 @@ I will be using GitHub Pages to build a site, but in the meantime this serves as
 
 ### 🛤️ The Purposes of This Site:
 
-1. To represent a hub I can use to organize my online activities, which are many (like many others, I suspect), 
+1. To represent a hub I can use to organize my many personal-professional online activities, 
 2. To be an organized, professional hub others can use to learn more about me, access resources, etc., and
 3. To serve as a template for my students to begin centralizing their personal-professional online presence.
 
