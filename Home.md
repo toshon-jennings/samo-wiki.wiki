@@ -39,7 +39,9 @@ This page is designed as a landing page. I will be using GitHub Pages to build a
 
 Everything you need to navigate this repo is on this page. The **Quick Links** menu contain all the primary/featured pages (at some point, I will have too many pages and it will be too cumbersome to keep everything there; I'll cross that bridge when I get there).
 
-**The purpose of this site is two-fold:**
+---
+
+The purpose of this site is two-fold:
 
 **1. A hub I can use to organize my online activities, which are many (like many others, I suspect)**
 
