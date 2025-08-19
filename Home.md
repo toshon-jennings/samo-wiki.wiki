@@ -55,8 +55,8 @@ I will be using GitHub Pages to build a site, but in the meantime this serves as
 
 ### The purpose of this site is threefold:
 
-1. To represent a hub I can use to centralize my many personal-professional online activities.
-2. To be an organized, professional hub others can use to learn more about me, access resources, etc.
+1. To represent a hub I can use to centralize and first-level manage my many personal-professional online activities.
+2. To act as an organized, professional hub others can use to learn more about me and my activities, access resources, etc.
 3. To serve as a template.
 
 
