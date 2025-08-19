@@ -1,6 +1,6 @@
 # Quick Links 
 
-### [[HOME]]
+### [[Home ◀]]
 
 **🚧 SAMO-WIKI™ is currently under construction.**
 
