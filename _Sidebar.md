@@ -1,8 +1,8 @@
 # Quick Links 
 
-**🚧 SAMO-WIKI™ is currently under construction.**
-
 ### [[HOME]]
+
+**🚧 SAMO-WIKI™ is currently under construction.**
 
 > _GitHub limitation: Only right-click works to open links in new tab_
 ***
