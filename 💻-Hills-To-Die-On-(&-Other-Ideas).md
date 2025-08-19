@@ -39,48 +39,17 @@ I write to interrogate the boundaries between machine competence and human meani
 
 ---
 
-## 🧵 How to Navigate This Space
-
-Use the categories below to explore. Each section is modular, intentional, and designed to respect your time and curiosity.
-
-| Section | Description |
-|--------|-------------|
-| ✍️ [Featured Articles](#featured--spotlight) | Featured writing from all sections  |
-| ✍️ [Essays & Reflections](#essays--reflections) | Deep dives into AI, trust, and design |
-| 🧪 [Experiments & Syntax](#experiments--syntax) | Code meets philosophy—sometimes hilariously |
-| 📚 [Published Work](#published-work) | Kindle essays and other formal releases |
-| 🧠 [Fragments & Threads](#fragments--threads) | Stray brilliance, half-formed thoughts |
-| 🛠️ [Toolkits & Templates](#toolkits--templates) | Resources for educators, writers, and designers |
-
----
-
-## ✍️ Featured Essays
-
-- **“The Poet Was Not Human”**  
-  *On machine-authored empathy and the illusion of inclusion.*
-
-- **“Modular Truths”**  
-  *Using syntax to reveal philosophical tension.*
-
-- **“Trust Architecture”**  
-  *Designing systems that feel honest.*
-
----
-
 ## Fragments & Threads
 
-> `Truth == intact; self-reference == performative.`  
-> “The insight holds. The pronoun wobbles.”  
-> “Documentation is not just clarity—it’s care.”
-
-These are the moments that don’t fit neatly—but still shape everything.
+> - `Truth == intact; self-reference == performative.`  
+> - The insight is stable. The pronoun wobbles.  
+> - Documentation is not just clarity—it’s care.
 
 ---
 
 ## 📬 Stay Connected
 
-- [Subscribe for updates](#)  
-- [Follow the GitHub repo](#)  
+- [Follow SAMO-WIKI™](https://github.com/toshon-jennings/samo-wiki/wiki)  
 - [Reach out with questions or reflections](#)
 
 | About Toshon |  Main Wiki  |  Featured   |
