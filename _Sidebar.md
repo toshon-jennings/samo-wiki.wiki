@@ -49,7 +49,7 @@
 
 ***
 
-### [[🐙 GitHub]]
+### [[🐙 GitHub: Get Set]]
 
 [CRTA](https://github.com/toshon-jennings/crta) | 
 [Gemini CLI](https://github.com/toshon-jennings/gemini-cli) | 
