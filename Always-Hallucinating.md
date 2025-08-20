@@ -1,3 +1,5 @@
+[[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
+
 <h2><em>Is hallucination baked into LLMs?</em></h2>
 
 I recently wrote an essay about some strange, serendipitously-timed interactions with Claude Sonnet and Google AI Studio. In fact, it's so recent that as of this writing, I haven't even uploaded the files to Amazon KDP yet.
