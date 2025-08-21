@@ -15,7 +15,7 @@ ________________________________________________________________________________
 
 I lost yesterday's entry; I fell asleep before saving it. Maybe it's for the best (cf. _**REDACTED**_).
 
-I've made measurable progress on the school office. There's still nothing going on with my room except cleanliness, but maybe I'll consult Mr. C. for advice/suggestions.
+I've made measurable progress on the school office. There's still nothing going on with my classroom except cleanliness, but maybe I'll consult Mr. C. for advice/suggestions.
 
 I've designed a new About Toshon page. I was inspired by the Windows Lenovo Vantage app. I like it and it's much more interesting, but somehow feels less "clean." Maybe I should give ChatGPT or Mistral a go at it.
 
