@@ -2,6 +2,26 @@
 🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | 
 _____________________________________________________________________________________________________________________________________________________ -->
   
+## **8-21-2025**
+
+### 🕡 6:31 PM EST
+
+- [x] Add tabs to Stackable
+- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+- [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+- [ ] Revisit SysAudit and upload to GitHub (confirm status)
+- [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
+
+I lost yesterday's entry; I fell asleep before saving it. Maybe it's for the best (cf. _**REDACTED**_).
+
+I've made measurable progress on the school office. There's still nothing going on with my room except cleanliness, but maybe I'll consult Mr. C. for advice/suggestions.
+
+I've designed a new About Toshon page. I was inspired by the Windows Lenovo Vantage app. I like it and it's much more interesting, but somehow feels less "clean." Maybe I should give ChatGPT or Mistral a go at it.
+
+***
+
+
 ## **8-17-2025**
 
 ### 🕠 5:48 PM EST
