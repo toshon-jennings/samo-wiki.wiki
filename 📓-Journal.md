@@ -19,6 +19,10 @@ I've made measurable progress on the school office. There's still nothing going 
 
 I've designed a new About Toshon page. I was inspired by the Windows Lenovo Vantage app. I like it and it's much more interesting, but somehow feels less "clean." Maybe I should give ChatGPT or Mistral a go at it.
 
+<div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/1tj7Y3PR16s?si=R-SOMHddYAtX-r5n" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ***
 
 
