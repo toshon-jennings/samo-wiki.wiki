@@ -39,7 +39,7 @@
 
 Everything you need to navigate this repo is on this page. The **Quick Links** menu contains all the primary/featured pages (at some point, I will have too many pages and it will be too cumbersome to keep everything there; I'll cross that bridge when I get there).
 
-I will be using GitHub Pages to build a site, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is cost-effective and innovative personal knowledge management (PKM) implementation). Also, GitHub is one of the most informative and useful platforms on the web. 
+I will be using GitHub Pages to build a site, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is cost-effective and innovative personal knowledge management (PKM) implementation. Also, GitHub is one of the most informative and useful platforms on the web. 
 </details>
 
 ---
