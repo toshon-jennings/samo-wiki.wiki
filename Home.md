@@ -55,8 +55,8 @@ I will be using GitHub Pages to build a site, but in the meantime this serves as
 
 ### _The purpose of this wiki is threefold:_
 
-_1. To represent a hub I can use to centralize and first-level manage my many personal-professional online activities._
-_2. To act as an organized, professional hub others can use to learn more about me and my activities, access resources, etc._
-_3. To serve as a template._
+1. To represent a hub I can use to centralize and first-level manage my many personal-professional online activities.
+2. To act as an organized, professional hub others can use to learn more about me and my activities, access resources, etc.
+3. To serve as a template.
 
 
