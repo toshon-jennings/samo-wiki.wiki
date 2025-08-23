@@ -53,7 +53,7 @@ Still waiting for DNS resolution for CRTA, but it's underway. I am leery about w
 
 ***
 
-## **8-23-2025**
+## **Thursday, 8-21-2025**
 
 ### 🕡 6:31 PM EST
 
@@ -73,7 +73,7 @@ I've designed a new About Toshon page. I was inspired by the Windows Lenovo Vant
 ***
 
 
-## **8-17-2025**
+## **Sunday, 8-17-2025**
 
 ### 🕠 5:48 PM EST
 
