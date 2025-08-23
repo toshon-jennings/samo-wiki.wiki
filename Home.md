@@ -37,7 +37,7 @@
 
 **This page is designed as a landing page.** 
 
-Everything you need to navigate this repo is on this page. The **Quick Links** menu contains all the primary/featured pages (at some point, I will have too many pages and it will be too cumbersome to keep everything there; I'll cross that bridge when I get there). 
+Everything you need to navigate this repo is on this page. The **Quick Links** menu contains all the primary/featured pages. At some point, I will have too many pages and it will be too cumbersome to keep everything there; I'll cross that bridge when I get there. Of course, ALL pages will always appear above the Quick Links menu.
 
 The **Express Train** will take you to the "main" main pages, and **Featured Local Stops** will be found at those places, along with other articles, resources, etc. The Admin Express is for me, but this is a public place so if you want a look underground, so-to-speak, feel free to hop aboard.
 
