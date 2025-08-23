@@ -15,7 +15,7 @@ ________________________________________________________________________________
 - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) head to display favicon (CAps logo atm)
 - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) header to display proper nav bar
 
-I have finally worked out the DNS issues with GitHub Pages. I have to resolve the TLS/SSL issue, though, because that's a janky look for any website—let alone a company with a security and trust identity. Northwest's tech was helpful in general, but ultimately unsuccessful in resolving the issue. She or one of her colleagues may be able to address the TLS issue (for no more money, I hope).
+I've finally worked out the DNS issues with GitHub Pages. I have to resolve the TLS/SSL issue, though, because that's a janky look for any website—let alone a company with a security and trust identity. Northwest's tech was helpful in general, but ultimately unsuccessful in resolving the issue. She or one of her colleagues may be able to address the TLS issue (for no more money, I hope).
 
 ### 🕜 1:30 PM EST
   
