@@ -13,6 +13,10 @@ ________________________________________________________________________________
 - [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
 - [ ] Open AFC for revision
 
+***
+
+## **8-23-2025**
+
 ### 🕡 6:31 PM EST
 
 - [x] Add tabs to Stackable
