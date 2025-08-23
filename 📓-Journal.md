@@ -6,8 +6,6 @@ ________________________________________________________________________________
 
 ### 🕥 10:45 AM EST
   
-## **8-21-2025**
-
 - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
 - [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
 - [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
