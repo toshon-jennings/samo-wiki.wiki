@@ -71,4 +71,4 @@
 <li>To serve as a template.</li>
 </ol>
 
-![samo-wiki-9.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-9.png)
+![samo-wiki-19.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-19.png)
