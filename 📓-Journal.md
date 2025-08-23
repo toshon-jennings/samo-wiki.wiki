@@ -1,8 +1,19 @@
 <!-- 🕐 1:00  🕜 1:30  🕑 2:00  🕝 2:30  🕒 3:00  🕞 3:30  🕓 4:00  🕟 4:30  🕔 5:00  🕠 5:30  🕕 6:00  🕡 6:30  🕖 7:00  🕢 7:30  
 🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | 
 _____________________________________________________________________________________________________________________________________________________ -->
+
+## **8-23-2025**
+
+### 🕥 10:45 AM EST
   
 ## **8-21-2025**
+
+- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+- [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+- [ ] Revisit SysAudit and upload to GitHub (confirm status)
+- [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
+- [ ] Open AFC for revision
 
 ### 🕡 6:31 PM EST
 
