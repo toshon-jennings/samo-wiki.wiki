@@ -4,6 +4,17 @@ ________________________________________________________________________________
 
 ## **8-23-2025**
 
+### 🕜 1:30 PM EST
+  
+- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+- [x] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+- [ ] Revisit SysAudit and upload to GitHub (confirm status)
+- [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
+- [ ] Open AFC for revision
+- [x] Update CRTA markup (revised hero)
+- [x] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) (always on dark mode, designed inspired by Lenovo Vantage app)
+
 ### 🕐 1:03 PM EST
   
 - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
