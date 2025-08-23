@@ -46,6 +46,11 @@
 [[📓 Journal]] | 
 [[💼 Portfolio]]
 
+***
+
+### [[🌐 Online Tools]]
+
+[[Online Editors]] |
 
 ***
 
