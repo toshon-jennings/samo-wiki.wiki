@@ -1,5 +1,6 @@
-## HTML <--> Markdown
+### HTML <--> Markdown
 
-[Dillinger](https://dillinger.io/)
-[StackEdit](https://stackedit.io/)
+- [Dillinger](https://dillinger.io/)
+- [StackEdit](https://stackedit.io/)
 
+---
