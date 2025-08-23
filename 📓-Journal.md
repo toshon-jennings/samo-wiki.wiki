@@ -12,6 +12,8 @@ ________________________________________________________________________________
 - [ ] Revisit SysAudit and upload to GitHub (confirm status)
 - [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
 - [ ] Open AFC for revision
+- [ ] Update CRTA markup (revised hero)
+- [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) (always on dark mode, designed inspired by Lenovo Vantage app)
 
 For now, I have abandoned trying to get this Gmail connection to work with ChatGPT. Maybe somebody somewhere is getting something from it, but it's useless for me. I'm using [Shortwave](https://app.shortwave.com) and so far, so good. It's not the UI I'm used to, which is suboptimal. Maybe there's a Shortwave app or integration within Gmail.
 
