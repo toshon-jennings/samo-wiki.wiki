@@ -71,4 +71,4 @@
 <li>To serve as a template.</li>
 </ol>
 
-
+![v915-techi-025-l.jpg](https://github.com/toshon-jennings/samo-wiki/blob/main/v915-techi-025-l.jpg)
