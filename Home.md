@@ -47,7 +47,8 @@ I will be using GitHub Pages to build a site, but in the meantime this serves as
 <details>
   <summary><h2>🚇 Admin</h2></summary>
 
- [CRTA, LLC](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | [[🛠️ TOOLS]] |  [[📓 Journal]]
+ [CRTA, LLC](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[🧬 PROJECTS]] | [[🛠️ TOOLS]] |  [[📓 Journal]] | [[Online Editors]] |
+
 
 </details>
 
