@@ -39,7 +39,7 @@
 
 Everything you need to navigate this repo is on this page. The **Quick Links** menu contains all the primary/featured pages. At some point, I will have too many pages and it will be too cumbersome to keep everything there; I'll cross that bridge when I get there. Of course, ALL pages will always appear above the Quick Links menu.
 
-The **Express Train** will take you to the "main" main pages, and **Featured Local Stops** will be found at those places, along with other articles, resources, etc. The Admin Express is for me, but this is a public place so if you want a look "underground", so-to-speak, feel free to hop aboard.
+The **Express Train** will take you to the "main" main pages, and **Featured Local Stops** will be found at those places, along with other articles, resources, etc. The Admin Express is for me, but this is a public place so if you want a look "underground," so-to-speak, feel free to hop aboard.
 
 I will be using GitHub Pages to build a site, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is a cost-effective (id est, _free_) and innovative personal knowledge management (PKM) implementation. Also, GitHub is one of the most informative and useful platforms on the web. 
 </details>
