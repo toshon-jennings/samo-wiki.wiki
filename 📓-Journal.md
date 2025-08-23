@@ -4,6 +4,19 @@ ________________________________________________________________________________
 
 ## **8-23-2025**
 
+### 🕐 1:03 PM EST
+  
+- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+- [x] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+- [ ] Revisit SysAudit and upload to GitHub (confirm status)
+- [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
+- [ ] Open AFC for revision
+
+For now, I have abandoned trying to get this Gmail connection to work with ChatGPT. Maybe somebody somewhere is getting something from it, but it's useless for me. I'm using [Shortwave](https://app.shortwave.com) and so far, so good. It's not the UI I'm used to, which is suboptimal. Maybe there's a Shortwave app or integration within Gmail.
+
+Still waiting for DNS resolution for CRTA, but it's underway. I am leery about what I'll be able to do with Wordpress. The Northwest Registered Agent help desk technician has doubts that I will be able to fully and freely customize the site the way I want, which is really ridiculous to me so it must be wrong (she was very helpful, though). It's just rendering HTML, CSS, and JS. If CodePen can do it, why can't Wordpress? I'll see, once I'm able to access the site.
+
 ### 🕥 10:45 AM EST
   
 - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
