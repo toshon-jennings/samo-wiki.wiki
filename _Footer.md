@@ -5,4 +5,4 @@
 
 ---
  
-ToshonHub © 2025 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+SAMO-WIKI | ToshonHub © 2025 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
