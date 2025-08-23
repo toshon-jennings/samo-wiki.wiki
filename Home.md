@@ -53,12 +53,12 @@ I will be using GitHub Pages to build a site, but in the meantime this serves as
 
 ---
 
-#### `The purpose of this wiki is threefold:`
+#### _The purpose of this project is threefold:_
 
-`1. To represent a hub I can use to centralize and first-level manage my many personal-professional online activities.`
-
-`2. To act as an organized, professional hub others can use to learn more about me and my activities, access resources, etc.`
-
-`3. To serve as a template.`
+<ol>
+<li><small>To represent a hub I can use to centralize and first-level manage my many personal-professional online activities.</li>
+<li>To act as an organized, professional hub others can use to learn more about me and my activities, access resources, etc.</li>
+<li>To serve as a template.</li>
+</ol>
 
 
