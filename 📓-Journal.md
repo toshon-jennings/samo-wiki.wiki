@@ -6,14 +6,14 @@ ________________________________________________________________________________
 
 ### 🕓 4:18 PM EST
   
-- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
-- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
-- [ ] Revisit SysAudit and upload to GitHub (confirm status)
-- [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
-- [ ] Open AFC for revision
-- [x] Add favicon to CRTA
-- [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) head to display favicon (CAps logo atm)
-- [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) header to display proper nav bar
+> - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+> - [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+> - [ ] Revisit SysAudit and upload to GitHub (confirm status)
+> - [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
+> - [ ] Open AFC for revision
+> - [x] Add favicon to CRTA
+> - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) head to display favicon (CAps logo atm)
+> - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) header to display proper nav bar
 
 I've resolved the TLS issue. I need to go run some errands.
 
