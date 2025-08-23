@@ -47,7 +47,6 @@
 [[💼 Portfolio]]
 
 **Reading List:**
-
 [Steal These Prompts: 4 AI Workflows to Help You Ship Better Products](https://www.reforge.com/blog/steal-these-prompts) | 
 
 ***
