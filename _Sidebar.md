@@ -14,10 +14,6 @@
  - [[Hills To Die On]]
  - [[Great GitHub Use Cases]]
 
---
-
-**[[Dashboard (Under Construction)]]**
-
 ***
 
 ### [[🪪 Connect]]
