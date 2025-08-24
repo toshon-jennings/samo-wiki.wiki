@@ -2,6 +2,22 @@
 🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | 
 _____________________________________________________________________________________________________________________________________________________ -->
 
+## **Sunday, 8-24-2025**
+### 🕝 2:58 PM EST
+  
+> - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+> - [ ] Investigate [Archon](https://github.com/coleam00/Archon)
+> - [ ] Revisit SysAudit and upload to GitHub (confirm status)
+> - [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
+> - [ ] Open AFC for revision
+> - [x] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) head to display favicon (CAps logo atm)
+> - [x] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) header to display proper nav bar
+
+I am satisfied to begin moving forward with SAMO-WIKI v2, even though I'm still technically updating my personal site (which will, for posterity, continue to grow there).
+
+[About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) is coming together nicely! I'm now treating it as a site within the overall CAps site to create a boundary; however, I like the proximity because at the moment CAps is the "flagship" product, so-to-speak. I am eager to get SysAudit in the game, though, and it's technically ready to go.
+
+---
 ## **Saturday, 8-23-2025**
 ### 🕤 9:47 PM EST
   
