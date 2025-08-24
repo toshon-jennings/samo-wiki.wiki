@@ -53,24 +53,19 @@
 
 ### [[🌐 Online Tools]]
 
-_**Development & Coding**_
-
+**Development & Coding:**
 [Dillinger](https://dillinger.io) | [CodePen](https://codepen.io) | [CodeSandbox](https://codesandbox.io) | [Bitbucket](https://home.atlassian.com/) | [VSCode](https://vscode.dev/)
 
-_**App Building**_
-
+**App Building:**
 [AppSheet](https://www.appsheet.com/home) | [AppSheet Templates](https://www.appsheet.com/templates)
 
-_**Text & Writing**_
-
+**Text & Writing:**
 [Online Notepad](https://onlinenotepad.org/notepad) | [Editpad](https://www.editpad.org/)
 
-_**Design & Media**_
-
+**Design & Media:**
 [Freepik](https://www.freepik.com/) | [FlipHTML5](https://fliphtml5.com/dashboard/home?lang=en)
 
-_**Website Widgets**_
-
+**Website Widgets:**
 [Elfsight](https://dash.elfsight.com/apps/ai-chatbot)
 
 ***
