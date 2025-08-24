@@ -30,7 +30,7 @@ I’m Toshon—author, creator, and founder of:
 [Something That's Not Nothing](#) 
 - ![caps-logo-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/caps-logo-small.png) 
 [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)
-- ![apple-check.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/apple-check.png) 
+- ![crta-logo-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/crta-logo-small.png) 
 [Cert-Ready Technology Academy](https://toshon-jennings.github.io/crta/)
  
 By day I'm an IT systems manager and educator,  and by night I design seamless tech experiences.
