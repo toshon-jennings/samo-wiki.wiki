@@ -14,7 +14,7 @@ ________________________________________________________________________________
 > - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) head to display favicon (CAps logo atm)
 > - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) header to display proper nav bar
 
-For right now, I am going to offer _Somethings That's Not Nothing_ for free; maybe I'll sell it later (hard copies, not digital), but I think it will move much better if it's free, and will serve as a high ROI resource that I can offer the public.
+For right now, I am going to offer _Something That's Not Nothing_ for free; maybe I'll sell it later (hard copies, not digital), but I think it will move much better if it's free, and will serve as a high ROI resource that I can offer the public.
 
 I think I really like Shortwave. I tried it before and it didn't stick for some reason; I don't even remember why anymore. I like it now, though.
 
