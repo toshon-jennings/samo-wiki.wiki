@@ -31,7 +31,7 @@
 
 ***
 
-## [[🗄️ Office & Desktop]]
+## [[🪟 Office & Desktop]]
 
 [[PROJECTS]] | [[LINKS]] | [[RESOURCES]] | [[TOOLS]] | [[SOCIAL]]
 
