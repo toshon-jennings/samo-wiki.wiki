@@ -68,6 +68,9 @@
 **Website Widgets:**
 [Elfsight](https://dash.elfsight.com/apps/ai-chatbot)
 
+**AI:**
+[Claude](https://claude.ai/new) | [ChatGPT](https://chatgpt.com) | [MS Copilot](https://copilot.microsoft.com) | [AI Studio](https://aistudio.google.com) | [Mistral](https://console.mistral.ai/home) | [NotebookLM](https://notebooklm.google.com) | [Laxis](https://app.laxis.tech/)
+
 ***
 
 ### [[🐙 GitHub: Get Set]]
