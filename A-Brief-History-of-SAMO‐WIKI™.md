@@ -1,5 +1,5 @@
 ![samo-wiki-12.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-12.png)
-
+---
 SAMO-WIKI was born some accidentally; at least, it was unknowingly conceived somewhere in the recesses of my mind.
 
 A few weeks ago, I got a phone call about a job opportunity. I wanted to tighten my resume up. Then, I wanted to tighten up the presentation of that resume. Soon, that resume had transformed into an About Toshon page that was part of a product website--which was itself the evolution of a PowerShell script I wrote over a year ago to solve a problem I have (the "double-caps" problem).
@@ -11,7 +11,6 @@ I was discovering (or rediscovering) tools that I didn't want to forget. There w
 Also, I had been building out the documentation for CAps and began making use of the Wiki. The more I used it, the more useful it became. I set up a relatively complex sidebar and began writing pages to fulfill the sidebar titles. Then, I simplified and ended up with a sidebar featuring only an introduction, and a section for [[💻 Hills To Die On (& Other Ideas)]].
 
 I liked it. But, this placement suddenly felt inappropriate to me. And why would I drive people to my DoubleCapsCorrect repo to get to my blog? It didn't make sense _and_ it was invasive. But it was useful.
-
 ---
 ![samo-wiki-2.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-2.png)
 ---
