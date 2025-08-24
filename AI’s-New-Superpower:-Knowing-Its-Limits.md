@@ -12,7 +12,7 @@ Something has changed. The latest generation of AI models is learning to say, *â
     <img src="https://github.com/toshon-jennings/samo-wiki/blob/main/x-screenshot-idk.png" alt="x-screenshot-idk.png" />
   </a>
   <br />
-  <em>`Kol Tregaskes, @koltregaskes, X`</em>
+  <em><code>Kol Tregaskes, @koltregaskes, X</code></em>
 </div>
 
 
