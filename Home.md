@@ -68,12 +68,3 @@
 ![samo-wiki-19.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-19.png)
 
 ---
-
-#### _The purpose of this project is threefold:_
-
-<ol>
-<li><small>To represent a hub I can use to centralize and first-level manage my many personal-professional online activities.</li>
-<li>To act as a living, evolving professional profile others can use to learn more about me and my activities, access resources, etc.</li>
-<li>To serve as a template.</li>
-</ol>
-
