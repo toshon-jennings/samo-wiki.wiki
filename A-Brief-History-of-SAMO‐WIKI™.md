@@ -10,7 +10,7 @@ I was discovering (or rediscovering) tools that I didn't want to forget. There w
 
 Also, I had been building out the documentation for CAps and began making use of the Wiki. The more I used it, the more useful it became. I set up a relatively complex sidebar and began writing pages to fulfill the sidebar titles. Then, I simplified and ended up with a sidebar featuring only an introduction, and a section for [[💻 Hills To Die On (& Other Ideas)]].
 
-I liked it. But, this placement suddenly felt inappropriate to me. And why would I drive people to my DoubleCapsCorrect repo to get to my blog? It didn't make sense _and_ it was invasive. But it was useful.
+**I liked it.** But, this placement suddenly felt inappropriate to me. And why would I drive people to my DoubleCapsCorrect repo to get to my blog? It didn't make sense _and_ it was invasive. But it was useful.
 
 ---
 ![samo-wiki-2.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-2.png)
