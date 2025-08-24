@@ -1,5 +1,5 @@
 ### A New Kind of Achievement 
-_**There’s growing interest around a recent claim: ChatGPT may have helped produce an original mathematical proof. That’s not something we typically expect from AI. While these systems are known for pattern recognition and language generation, contributing to real mathematical research is a different level entirely.**_
+_There’s growing interest around a recent claim: ChatGPT may have helped produce an original mathematical proof. That’s not something we typically expect from AI. While these systems are known for pattern recognition and language generation, contributing to real mathematical research is a different level entirely._
 
 _**What happened, how did we get here, and what might this mean for the future of math and science?**_
 
@@ -35,8 +35,8 @@ The idea of using machines to solve math problems isn’t new. Key milestones in
 ## The Breakthrough: GPT-5 Pro’s Contribution
 
 **GPT-5 Pro helped solve an open problem in convex optimization:**
-  - GPT-5 Pro was given a preprint paper titled “Are Convex Optimization Curves Convex?”, which explored how gradient descent behaves when optimizing smooth convex functions. The original paper identified a gap in the convexity guarantee between step sizes of 1L and 1.75L.
-  - GPT-5 Pro read the paper and, in just 17.5 minutes, produced a refined proof that extended the convexity guarantee up to 1.5L—a meaningful improvement. This was verified by mathematician Sebastien Bubeck, who confirmed the proof’s correctness and noted that GPT-5 Pro used a novel approach involving Bregman divergence inequalities and cocoercivity.
+  - GPT-5 Pro was given a preprint paper titled “[Are Convex Optimization Curves Convex?](https://arxiv.org/pdf/2503.10138),” which explores how gradient descent behaves when optimizing smooth convex functions. The original paper identified a gap in the convexity guarantee between step sizes of 1L and 1.75L.
+  - Per Microsoft Copilot: "GPT-5 Pro read the paper and, in 17.5 minutes, produced a refined proof that extended the convexity guarantee up to 1.5L—a meaningful improvement. This was verified by mathematician Sebastien Bubeck, who confirmed the proof’s correctness and noted that GPT-5 Pro used a novel approach involving [Bregman divergence](https://en.wikipedia.org/wiki/Bregman_divergence) inequalities and [cocoercivity](https://arxiv.org/pdf/1903.09009).
 - This required deep symbolic reasoning and conceptual understanding.
 - Mathematician Sebastien Bubeck verified the proof, offering much-needed human validation.
 - I asked GPT-5 to explain the contribution like I'm 10:
@@ -52,7 +52,7 @@ The idea of using machines to solve math problems isn’t new. Key milestones in
   >
   > ### 🤖 What GPT-5 Pro Did
   > Researchers gave GPT-5 Pro the paper. In 17.5 minutes, the AI said: “Actually, I can prove the curve stays smooth until 1.5/L (not just 1/L).”
-  > That’s an **improvement**. It didn’t _copy_—it used different math tricks (like [Bregman divergence](https://en.wikipedia.org/wiki/Bregman_divergence) and [cocoercivity](https://arxiv.org/pdf/1903.09009)) to tighten the answer. OpenAI’s president Greg Brockman called this a “sign of life”—because the AI seemed to be doing real math thinking, not just repeating.
+  > That’s an **improvement**. It didn’t _copy_—it used different math tricks (like Bregman divergence and cocoercivity) to tighten the answer. OpenAI’s president Greg Brockman called this a “sign of life”—because the AI seemed to be doing real math thinking, not just repeating.
   > 
   > ### 👩‍🏫 Humans Respond
   > But… before anyone could celebrate too hard, the paper’s authors came back with a new version. They proved the exact cutoff was 1.75/L, not 1.5/L. Their method was different from both the first paper and GPT-5 Pro’s approach.
