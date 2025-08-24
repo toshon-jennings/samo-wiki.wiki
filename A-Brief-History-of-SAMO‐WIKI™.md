@@ -16,7 +16,7 @@ I liked it. But, this placement suddenly felt inappropriate to me. And why would
 ![samo-wiki-2.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-2.png)
 ---
 
-### Then in an instant, I realized that if all I needed was the Wiki, I could just use that. I wasn't beholden to the code repo function. 
+### Then in an instant, I realized that if all I needed was the Wiki, I could just use the Wiki. I wasn't beholden to the code repo function. 
 
 I began with the sidebar (**Quick Links**), and began to decide what I would need. I basically wanted all of my day-to-day links available, easy access to various platforms to get to my writings and other projects (for instance, Whimsical, Craft, etc.). Plus, I just wanted to _mentally_ keep up with all that stuff. Now, I was journaling (almost) each day, and the days I didn't was because it wasn't as conveniently accessible at the moment I needed it.
 
