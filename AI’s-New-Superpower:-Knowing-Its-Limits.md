@@ -6,6 +6,12 @@
 
 Something has changed. The latest generation of AI models is learning to say, *“I don’t know.”* That simple phrase marks a major shift in how artificial intelligence handles uncertainty—and it’s a feature, not a flaw.
 
+---
+[![x-screenshot-idk.png](https://github.com/toshon-jennings/samo-wiki/blob/main/x-screenshot-idk.png)](https://x.com/koltregaskes/status/1957474061153436094/photo/1)  
+_`Kol Tregaskes, @koltregaskes, X`_
+
+---
+
 This can be so jarring, in fact, that I recently wrote an essay, [Something That's Not Nothing](https://online.fliphtml5.com/City-Lights/zyor/#p=1), capturing my nearly-transcendental experience with two AI models in serendipitously-timed exchanges that dove into AI "psychology" and its willingness to knowingly lie just to provide an answer.
 
 Large Language Models (LLMs) like ChatGPT were never designed to “know” things in the traditional sense. They’re probabilistic engines, trained on vast datasets to generate human-like text. When asked a question, they don’t consult a database of facts; they generate responses based on patterns. That’s why they sometimes “hallucinate,” confidently inventing details and making declarations that sound true but aren’t.
@@ -16,7 +22,9 @@ Now, developers are teaching these models to recognize when they’re venturing 
 
 - **Trust over performance:** Admitting uncertainty builds credibility. Users are more likely to trust a system that knows when to pause than one that always pushes an answer.  
 - **Ethical design:** Reducing hallucinations helps prevent the spread of misinformation, especially in sensitive areas like healthcare, law, and education.  
-- **Human-like intelligence:** Ironically, knowing what you *don’t* know is one of the most intelligent things a system can do. It mirrors human reasoning and humility.
+- **Human-like intelligence:** Ironically, knowing what you *don’t* know is one of the most intelligent things a system can do. It mirrors human reasoning and humility. In my essay, Claude Sonnet comes to the conclusion itself: 
+
+  >  "The technical capabilities (of LLMs) advancing rapidly while these odd cognitive gaps persist creates a really strange user experience—almost more frustrating than if the system just said, _I can't do this_ upfront."
 
 ## What’s Powering the Shift
 
