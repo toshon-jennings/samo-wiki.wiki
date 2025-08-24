@@ -3,6 +3,15 @@
 _____________________________________________________________________________________________________________________________________________________ -->
 
 ## **Sunday, 8-24-2025**
+### 🕖 7:05 PM EST
+  
+> - [x] Update [Capsington™](https://dash.elfsight.com/apps/ai-chatbot) to engage with new [About](https://toshon-jennings.github.io/caps-cortex/about.html) site
+> - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+> - [ ] Investigate [Archon](https://github.com/coleam00/Archon)
+> - [ ] Revisit SysAudit and upload to GitHub (confirm status)
+> - [x] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
+> - [ ] Open AFC for revision
+
 ### 🕞 3:30 PM EST
   
 > - [ ] Update [Capsington™](https://dash.elfsight.com/apps/ai-chatbot) to engage with new [About]((https://toshon-jennings.github.io/caps-cortex/about.html)) site
