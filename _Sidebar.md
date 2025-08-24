@@ -48,8 +48,8 @@
 **Dev & Coding:**
 [Dillinger](https://dillinger.io) | [CodePen](https://codepen.io) | [Bitbucket](https://bitbucket.org/toshon-tech/workspace/overview/) | [CodeSandbox](https://codesandbox.io/dashboard/recent) | [VSCode](https://vscode.dev/) | [Python Online](https://pythononline.net/) | [Codeanywhere](https://app.codeanywhere.com/)
 
-**App Building:**
-[AppSheet](https://www.appsheet.com/home) | [AppSheet Templates](https://www.appsheet.com/templates)
+**Automation & App Building:**
+[AppSheet](https://www.appsheet.com/home) | [AppSheet Templates](https://www.appsheet.com/templates) | [Opal](https://opal.withgoogle.com/?mode=canvas)
 
 **Text & Writing:**
 [Online Notepad](https://onlinenotepad.org/notepad) | [Editpad](https://www.editpad.org/)
