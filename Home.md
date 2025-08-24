@@ -1,3 +1,3 @@
 ## Welcome to SAMO‐WIKI™!
 
-![samo-wiki-13.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/samo-wiki-13.png)
+![samo-wiki-cover.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-cover.png)
