@@ -1,4 +1,4 @@
-![samo-wiki-2.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-2.png)
+![samo-wiki-12.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-12.png)
 
 SAMO-WIKI was born some accidentally; at least, it was unknowingly conceived somewhere in the recesses of my mind.
 
@@ -11,6 +11,10 @@ I was discovering (or rediscovering) tools that I didn't want to forget. There w
 Also, I had been building out the documentation for CAps and began making use of the Wiki. The more I used it, the more useful it became. I set up a relatively complex sidebar and began writing pages to fulfill the sidebar titles. Then, I simplified and ended up with a sidebar featuring only an introduction, and a section for [[💻 Hills To Die On (& Other Ideas)]].
 
 I liked it. But, this placement suddenly felt inappropriate to me. And why would I drive people to my DoubleCapsCorrect repo to get to my blog? It didn't make sense _and_ it was invasive. But it was useful.
+
+---
+![samo-wiki-2.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-2.png)
+---
 
 Then in a flash, I realized that if all I needed was the Wiki, I could just use that. I wasn't beholden to the code repo function. I began with the sidebar (**Quick Links**), and began to decide what I would need. I basically wanted all of my day-to-day links available, easy access to various platforms to get to my writings and other projects (for instance, Whimsical, Craft, etc.). Plus, I just wanted to _mentally_ keep up with all that stuff. Now, I was journaling (almost) each day, and the days I didn't was because it wasn't as conveniently accessible at the moment I needed it.
 
