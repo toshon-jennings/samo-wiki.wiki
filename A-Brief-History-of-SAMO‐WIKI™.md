@@ -18,7 +18,7 @@ Also, I had been building out the documentation for CAps and began making use of
 
 ### Then in an instant, I realized that if all I needed was the Wiki, I could just use the Wiki. I wasn't beholden to the code repo function. 
 
-I began with the sidebar (**Quick Links**), and began to decide what I would need. I basically wanted all of my day-to-day links available, easy access to various platforms to get to my writings and other projects (for instance, Whimsical, Craft, etc.). Plus, I just wanted to _mentally_ keep up with all that stuff. Now, I was journaling (almost) each day, and the days I didn't was because it wasn't as conveniently accessible at the moment I needed it.
+I created a new repo, headed straight to the Wiki, and began building the sidebar (**Quick Links**), deciding what I really wanted easy access to. I essentially wanted all of my day-to-day links available, easy access to various platforms to get to my writings and other projects (for instance, Whimsical, Craft, etc.). Plus, I just wanted to _mentally_ keep up with all that stuff. Now, I was journaling (almost) each day, and the days I didn't was because it wasn't as conveniently accessible at the moment I needed it.
 
 Additionally, I wanted somewhere for people to go to learn about me that might also allow them insights into my overall process, thoughts, etc. I worked towards presenting it well enough to be exceedingly useful for both intended audiences--orderly, clean, easy to navigate--and not too much. 
 
