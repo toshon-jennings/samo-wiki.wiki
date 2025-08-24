@@ -53,7 +53,26 @@
 
 ### [[🌐 Online Tools]]
 
-[Dillinger](https://dillinger.io) | [Elfsight](https://dash.elfsight.com) | [FlipHTML5](https://fliphtml5.com/) | [CodePen](https://codepen.io/) | [CodeSandbox](https://codesandbox.io/templates) | [Bitbucket](https://bitbucket.org/account/workspaces) | [AppSheet](https://www.appsheet.com/home/) | [AppSheet Templates](https://www.appsheet.com/templates) | [VSCode](https://vscode.dev/) | [Online Notepad](https://onlinenotepad.org/notepad) | [Editpad](https://www.editpad.org/) | [Freepik](https://freepik.com/) | 
+_**Development & Coding**_
+
+Dillinger | CodePen | CodeSandbox | Bitbucket | VSCode
+
+_**App Building**_
+
+AppSheet | AppSheet Templates
+
+_**Text & Writing**_
+
+Online Notepad | Editpad
+
+_**Design & Media**_
+
+Freepik | FlipHTML5
+
+_**Website Widgets**_
+
+Elfsight
+
 ***
 
 ### [[🐙 GitHub: Get Set]]
