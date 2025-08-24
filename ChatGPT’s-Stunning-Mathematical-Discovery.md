@@ -34,7 +34,7 @@ The idea of using machines to solve math problems isn’t new. Key milestones in
 
 ## The Breakthrough: GPT-5 Pro’s Contribution
 
-- GPT-5 Pro helped solve an open problem in convex optimization:
+**GPT-5 Pro helped solve an open problem in convex optimization:**
   - GPT-5 Pro was given a preprint paper titled “Are Convex Optimization Curves Convex?”, which explored how gradient descent behaves when optimizing smooth convex functions. The original paper identified a gap in the convexity guarantee between step sizes of 1L and 1.75L.
   - GPT-5 Pro read the paper and, in just 17.5 minutes, produced a refined proof that extended the convexity guarantee up to 1.5L—a meaningful improvement. This was verified by mathematician Sebastien Bubeck, who confirmed the proof’s correctness and noted that GPT-5 Pro used a novel approach involving Bregman divergence inequalities and cocoercivity.
 - This required deep symbolic reasoning and conceptual understanding.
@@ -56,16 +56,13 @@ The idea of using machines to solve math problems isn’t new. Key milestones in
   > - 
   > - That’s an **improvement**. It didn’t _copy_—it used different math tricks (like [Bregman divergence](https://en.wikipedia.org/wiki/Bregman_divergence) and [cocoercivity](https://arxiv.org/pdf/1903.09009)) to tighten the answer. OpenAI’s president Greg Brockman called this a “sign of life”—because the AI seemed to be doing real math thinking, not just repeating.
   > 
-  > 👩‍🏫 Humans Respond
-But… before anyone could celebrate too hard, the paper’s authors came back with a new version. They proved the exact cutoff was 1.75/L, not 1.5/L. Their method was different from both the first paper and GPT-5 Pro’s approach.
+  > ### 👩‍🏫 Humans Respond
+  > But… before anyone could celebrate too hard, the paper’s authors came back with a new version. They proved the exact cutoff was 1.75/L, not 1.5/L. Their method was different from both the first paper and GPT-5 Pro’s approach.
   > 
-So the humans still “won,” but the fact that GPT-5 Pro came up with its own valid improvement (and quickly) was a big deal.
+  > So the humans still “won,” but the fact that GPT-5 Pro came up with its own valid improvement (and quickly) was a big deal.
   > 
-  > 🚀 Why This Matters
-  > - GPT-5 Pro didn’t solve the entire puzzle, but it made progress like a real mathematician would.
-  > - It showed that AI can not only read math but also push the frontier forward on its own.
-  >
-  > Even if humans soon outpaced it, this was like seeing sparks of creativity in math from AI.
+  > ### 🚀 Why This Matters
+  > GPT-5 Pro didn’t solve the entire puzzle, but it made progress like a real mathematician would. It showed that AI can not only read math but also push the frontier forward on its own. Even if humans soon outpaced it, this was like seeing sparks of creativity in math from AI.
 
   > 👉 Imagine a kid trying to solve a giant maze: the humans already mapped most of it, but they left part blank. GPT-5 Pro zoomed through, filled in a chunk correctly, and said “here’s a shortcut.” Then humans said, “good try, but here’s the perfect path.” Still, the kid proved they can really play the game.
 
@@ -106,8 +103,5 @@ Important questions to address:
 
 ## Looking Forward
 
-- This proof marks a turning point in AI’s role in research.
-- The future lies in **collaboration**, not replacement.
-- Human insight + AI power = new possibilities.
-- The journey is just beginning—what will AI help us solve next?
+This proof marks a turning point in AI’s role in research. The future lies in **collaboration**, not replacement. Human insight + AI power = new possibilities. This is just beginning! What will AI help us solve next?
 
