@@ -1,1 +1,1 @@
-Welcome to the samo-wiki wiki!
+Welcome to SAMO‐WIKI™!
