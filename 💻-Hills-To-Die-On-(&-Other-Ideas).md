@@ -52,9 +52,9 @@ I write to interrogate the boundaries between machine competence and human meani
 - [Follow SAMO-WIKI™](https://github.com/toshon-jennings/samo-wiki/wiki)  
 - [Reach out with questions or reflections](#)
 
-| About Toshon |  Main Wiki  |  Featured   |
+| About Toshon | GitHub Profile |  Featured   |
 |--------------|-------------|-------------|
-| [Learn more](https://toshon-jennings.github.io/caps-cortex/about.html) | [CAps™ Wiki](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki) | [Design](https://jeopardylabs.com/edit2/95768774) |
+| [Learn more](https://toshon-jennings.github.io/caps-cortex/about.html) | [GitHub Profile](https://github.com/toshon-jennings) | [Hills To Die On (& Other Ideas)](https://github.com/toshon-jennings/samo-wiki/wiki/%F0%9F%92%BB-Hills-To-Die-On-%28%26-Other-Ideas%29)
 
 
 ---
