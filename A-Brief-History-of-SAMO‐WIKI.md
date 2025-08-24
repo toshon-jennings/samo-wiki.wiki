@@ -1,0 +1,17 @@
+SAMO-WIKI was born some accidentally; at least, it was unknowingly conceived somewhere in the recesses of my mind.
+
+A few weeks ago, I got a phone call about a job opportunity. I wanted to tighten my resume up. Then, I wanted to tighten up the presentation of that resume. Soon, that resume had transformed into an About Toshon page that was part of a product website--which was itself the evolution of a PowerShell script I wrote over a year ago to solve a problem I have (the "double-caps" problem).
+
+Within that time, several other related and adjacent projects began to pick up steam. Although I was being productive and increasing the documentation of my personal journey, it was all becoming unwieldy. GitHub had become a sort of _de facto_ online hub for my activity. I was documenting **[Process Insights]()**, as well as short- and long-term to do lists, which was useful for keeping up with changes and keeping myself on a consistent schedule. I quickly realized that I would require a more detailed journal, however, that might require several intraday entries.
+
+Also, I had been building out the documentation for CAps and began making use of the Wiki. The more I used it, the more useful it became. I set up a relatively complex sidebar and began writing pages to fulfill the sidebar titles. Then, I simplified and ended up with a sidebar featuring only an introduction, and a section for [[💻 Hills To Die On (& Other Ideas)]].
+
+I liked it. But, this placement suddenly felt inappropriate to me. And why would I drive people to my DoubleCapsCorrect repo to get to my blog? It didn't make sense, and it was invasive. But it was useful.
+
+Then in a flash, I realized that if all I needed was the Wiki, I could just use that. I wasn't beholden to the code repo function. I began with the sidebar (**Quick Links**), and began to decide what I would need. I basically wanted all of my day-to-day links available, easy access to various platforms to get to my writings and other projects (for instance, Whimsical, Craft, etc.). Plus, I just wanted to _mentally_ keep up with all that stuff. Now, I was journaling (almost) each day, and the days I didn't was because it wasn't as conveniently accessible at the moment I needed it.
+
+Additionally, I wanted somewhere for people to go to learn about me that might also allow them insights into my overall process, thoughts, etc. I worked towards presenting it well enough to be exceedingly useful for both intended audiences--orderly, clean, easy to navigate--and not too much. 
+
+After what must have been one of the briefest gestation periods in history, SAMO-WIKI was born and appeared fully mature within a week. (I hope that is no indication of a rapid life-cycle.)
+
+I hope I have achieved a reasonable and beautiful internal and external balance; if it's not a beautiful implementation, the mark has been missed.
