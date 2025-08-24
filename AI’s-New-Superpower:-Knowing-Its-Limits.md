@@ -28,7 +28,7 @@ Now, developers are teaching these models to recognize when they’re venturing 
 
 - **Trust over performance:** Admitting uncertainty builds credibility. Users are more likely to trust a system that knows when to pause than one that always pushes an answer.  
 - **Ethical design:** Reducing hallucinations helps prevent the spread of misinformation, especially in sensitive areas like healthcare, law, and education.  
-- **Human-like intelligence:** Ironically, knowing what you *don’t* know is one of the most intelligent things a system can do. It mirrors human reasoning and humility. In my essay, Claude Sonnet comes to the conclusion itself: 
+- **Human-like intelligence:** Ironically, knowing what you *don’t* know is one of the most intelligent things a system can do. It mirrors human reasoning and humility. In my essay, Claude Sonnet comes to the conclusion itself, saying: 
 
   >  "The technical capabilities (of LLMs) advancing rapidly while these odd cognitive gaps persist creates a really strange user experience—almost more frustrating than if the system just said, _I can't do this_ upfront."
 
