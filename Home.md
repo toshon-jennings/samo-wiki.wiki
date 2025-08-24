@@ -63,6 +63,12 @@
 
 ---
 
+### Thank you for experiencing SAMO-WIKI™
+
+![samo-wiki-19.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-19.png)
+
+---
+
 #### _The purpose of this project is threefold:_
 
 <ol>
@@ -71,7 +77,3 @@
 <li>To serve as a template.</li>
 </ol>
 
----
-### Thank you for experiencing SAMO-WIKI™
-
-![samo-wiki-19.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-19.png)
