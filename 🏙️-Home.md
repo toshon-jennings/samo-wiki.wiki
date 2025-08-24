@@ -21,6 +21,7 @@
   - [[Hills To Die On]] | `Post`
   - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P) | `Resource`
   - [When I Find Myself In the Desert, I Find Myself There](https://toshon.craft.me/m7azoyMlPwVpFL) | `Resource`
+  - [[Mastering Consistent Characters with VEO3]] | `Resource`
 
 </details>
 
