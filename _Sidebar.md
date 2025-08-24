@@ -36,20 +36,12 @@
 
 ### [[🗄️ Office & Desktop]]
 
-[[🧬 PROJECTS]] | 
-[[🔗 LINKS]] | 
-[[🛠️ TOOLS]]
- 
-[[🧠 RESOURCES]] | 
-[[🗣️ SOCIAL]]
+[[🧬 PROJECTS]] | [[🔗 LINKS]] | [[🛠️ TOOLS]] | [[🧠 RESOURCES]] | [[🗣️ SOCIAL]] | [[📓 Journal]] | [[💼 Portfolio]]
 
-[[📓 Journal]] | 
-[[💼 Portfolio]]
-
-- - - - - - - - - -
-
-**Read Later:**
-[Steal These Prompts: 4 AI Workflows to Help You Ship Better Products](https://www.reforge.com/blog/steal-these-prompts) | [How to Add, Remove, and Best Use Gemini in Gmail](https://clean.email/blog/productivity/gemini-ai-for-gmail)
+--
+>**Read Later:**
+>
+> [Steal These Prompts: 4 AI Workflows to Help You Ship Better Products](https://www.reforge.com/blog/steal-these-prompts) | [How to Add, Remove, and Best Use Gemini in Gmail](https://clean.email/blog/productivity/gemini-ai-for-gmail)
 
 ***
 
