@@ -12,6 +12,8 @@ ________________________________________________________________________________
 > - [x] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
 > - [ ] Open AFC for revision
 
+I've used [Opal](https://opal.withgoogle.com/?mode=app) to build a couple pretty useful apps this afternoon. The first one I used to summarize a YouTube video, and I had Copilot apply Markdown to the output to create an article [here](https://github.com/toshon-jennings/samo-wiki/wiki/Mastering-Consistent-Characters-with-VEO3). I will be exploring a variety of apps; I really want to build an effective trading tool.
+
 ### 🕞 3:30 PM EST
   
 > - [ ] Update [Capsington™](https://dash.elfsight.com/apps/ai-chatbot) to engage with new [About]((https://toshon-jennings.github.io/caps-cortex/about.html)) site
