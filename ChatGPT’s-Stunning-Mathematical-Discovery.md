@@ -36,7 +36,7 @@ The idea of using machines to solve math problems isn’t new. Key milestones in
 
 **GPT-5 Pro helped solve an open problem in convex optimization:**
   - GPT-5 Pro was given a preprint paper titled “[Are Convex Optimization Curves Convex?](https://arxiv.org/pdf/2503.10138),” which explores how gradient descent behaves when optimizing smooth convex functions. The original paper identified a gap in the convexity guarantee between step sizes of 1L and 1.75L.
-  - Per Microsoft Copilot: "GPT-5 Pro read the paper and, in 17.5 minutes, produced a refined proof that extended the convexity guarantee up to 1.5L—a meaningful improvement. This was verified by mathematician Sebastien Bubeck, who confirmed the proof’s correctness and noted that GPT-5 Pro used a novel approach involving [Bregman divergence](https://en.wikipedia.org/wiki/Bregman_divergence) inequalities and [cocoercivity](https://arxiv.org/pdf/1903.09009).
+  - Per Microsoft Copilot: "GPT-5 Pro read the paper and, in 17.5 minutes, produced a refined proof that extended the convexity guarantee up to 1.5L—a meaningful improvement. This was verified by mathematician Sebastien Bubeck, who confirmed the proof’s correctness and noted that GPT-5 Pro used a novel approach involving [Bregman divergence](https://en.wikipedia.org/wiki/Bregman_divergence) inequalities and [cocoercivity](https://arxiv.org/pdf/1903.09009)."
 - This required deep symbolic reasoning and conceptual understanding.
 - Mathematician Sebastien Bubeck verified the proof, offering much-needed human validation.
 - I asked GPT-5 to explain the contribution like I'm 10:
