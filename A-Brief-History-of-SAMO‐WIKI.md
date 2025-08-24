@@ -1,3 +1,5 @@
+[[samo-wiki-12.png]]
+
 SAMO-WIKI was born some accidentally; at least, it was unknowingly conceived somewhere in the recesses of my mind.
 
 A few weeks ago, I got a phone call about a job opportunity. I wanted to tighten my resume up. Then, I wanted to tighten up the presentation of that resume. Soon, that resume had transformed into an About Toshon page that was part of a product website--which was itself the evolution of a PowerShell script I wrote over a year ago to solve a problem I have (the "double-caps" problem).
