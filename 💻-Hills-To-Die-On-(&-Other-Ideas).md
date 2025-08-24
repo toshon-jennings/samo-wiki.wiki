@@ -5,7 +5,7 @@
 ---
 
 ## Featured Articles
-[Always Hallucinating](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Always-Hallucinating) | [Hills To Die On](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Hills-To-Die-On) | 
+[[Always Hallucinating]] | [[Hills To Die On]] | [[Great GitHub Use Cases]] | [[AI’s New Superpower: Knowing Its Limits]]
 
 ---
 
