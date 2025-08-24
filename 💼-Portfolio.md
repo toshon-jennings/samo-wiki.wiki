@@ -10,3 +10,10 @@ _**🚧 This page is under construction.**_
 ## Cert-Ready Technology Academy (CRTA) 
 * Service
 * Website 
+
+## Craft 
+* [When I find myself in the desert, I find myself there.](https://toshon.craft.me/m7azoyMlPwVpFL)
+  *  **Recommended when:**
+     - Conditions feel oppressive
+     - Things don't happen fast enough
+     - There is a lot of discomfort to move past
