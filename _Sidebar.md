@@ -53,7 +53,7 @@
 
 ### [[🌐 Online Tools]]
 
-**Development & Coding:**
+**Dev & Coding:**
 [Dillinger](https://dillinger.io) | [CodePen](https://codepen.io) | [CodeSandbox](https://codesandbox.io) | [Bitbucket](https://home.atlassian.com/) | [VSCode](https://vscode.dev/)
 
 **App Building:**
