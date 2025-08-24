@@ -1,1 +1,1 @@
-# Welcome to SAMO‐WIKI™!
+## Welcome to SAMO‐WIKI™!
