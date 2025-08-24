@@ -1,4 +1,4 @@
-![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+![samo-wiki-cover.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-cover.png)
 
 ## _This space is for readers who crave clarity, trust, and the occasional existential chuckle—or dread._
 
