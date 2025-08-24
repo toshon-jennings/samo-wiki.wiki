@@ -55,23 +55,23 @@
 
 _**Development & Coding**_
 
-Dillinger | CodePen | CodeSandbox | Bitbucket | VSCode
+[Dillinger](https://dillinger.io) | CodePen(https://codepen.io) | [CodeSandbox](https://codesandbox.io) | [Bitbucket](https://home.atlassian.com/) | [VSCode](https://vscode.dev/)
 
 _**App Building**_
 
-AppSheet | AppSheet Templates
+[AppSheet](https://www.appsheet.com/home) | [AppSheet Templates](https://www.appsheet.com/templates)
 
 _**Text & Writing**_
 
-Online Notepad | Editpad
+[Online Notepad](https://onlinenotepad.org/notepad) | [Editpad](https://www.editpad.org/)
 
 _**Design & Media**_
 
-Freepik | FlipHTML5
+[Freepik](https://www.freepik.com/) | [FlipHTML5](https://fliphtml5.com/dashboard/home?lang=en)
 
 _**Website Widgets**_
 
-Elfsight
+[Elfsight](https://dash.elfsight.com/apps/ai-chatbot)
 
 ***
 
