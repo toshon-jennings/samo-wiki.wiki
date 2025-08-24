@@ -109,3 +109,7 @@ This tutorial offers high educational value for creators exploring AI video gene
 - Demonstrates modular prompt design using ChatGPT  
 - Emphasizes iterative production and post-editing best practices  
 - Makes complex workflows accessible—even for beginners
+
+---
+
+[YouTube Summarizer built on Opal](https://opal.withgoogle.com/?flow=drive:/1dNLaP2Q4rm3_czOMhfJQMGBTghirzbyR&shared&mode=app)
