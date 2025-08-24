@@ -86,6 +86,8 @@
 
 ### [[🧩 Recommended Complements]]
 
+- [MaxAI](https://maxai.co)
+
 - [Stackable](https://chromewebstore.google.com/detail/stackable-bookmark-and-ta/coonllecklpiahhjkmnjidiaccefopli?hl=en&pli=1)
 
 - OneTab for [Chrome](https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/onetab/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
