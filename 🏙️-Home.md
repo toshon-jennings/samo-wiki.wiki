@@ -16,7 +16,7 @@
 
   - [[Great GitHub Use Cases]] | `Article`
   - [[AI’s New Superpower: Knowing Its Limits]] | `Article`
-  - [[A Brief History of SAMO-WIKI™]] | `Info`
+  - [[A Brief History of SAMO‐WIKI™]] | `Info`
   - [[Always Hallucinating]] | `Post`
   - [[Hills To Die On]] | `Post`
   - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P) | `Resource`
