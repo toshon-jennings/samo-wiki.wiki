@@ -53,7 +53,7 @@
 > - **GitHub limitation: Only right-click works to open links in new tab**
 > - At some point soon, I will have too many pages and it will be too cumbersome to keep everything in Quick Links; I'll cross that bridge when I get there. Of course, ALL pages will always appear above Quick Links.
 > - I will be using [GitHub Pages](https://docs.github.com/en/pages/quickstart) to build a site, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is a cost-effective (i.e., _free_) and innovative personal knowledge management (PKM) implementation. Also, GitHub is one of the most informative and useful platforms on the web.
-> - This is not a code repository.
+> - [SAMO-WIKI™](https://github.com/toshon-jennings/samo-wiki) is not a code repository.
 
 </details>
 
