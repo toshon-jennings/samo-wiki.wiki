@@ -47,10 +47,8 @@ The idea of using machines to solve math problems isn’t new. Key milestones in
   > ### 📖 The Original Paper Said
   > - If your steps are small enough (size ≤ 1/L), the curve is smooth.
   > - If your steps are too big (between 1.75/L and 2/L), the curve might get bumpy.
-  > - They weren’t sure about the in-between zone (1/L to 1.75/L).  
-  >  
-  >
-  > So there was a gap — a mystery zone no one had solved yet.
+  > - They weren’t sure about the in-between zone (1/L to 1.75/L).
+  > - So there was a gap — a mystery zone no one had solved yet.
   >
   > ### 🤖 What GPT-5 Pro Did
   > Researchers gave GPT-5 Pro the paper. In 17.5 minutes, the AI said: “Actually, I can prove the curve stays smooth until 1.5/L (not just 1/L).”
@@ -64,7 +62,7 @@ The idea of using machines to solve math problems isn’t new. Key milestones in
   > ### 🚀 Why This Matters
   > GPT-5 Pro didn’t solve the entire puzzle, but it made progress like a real mathematician would. It showed that AI can not only read math but also push the frontier forward on its own. Even if humans soon outpaced it, this was like seeing sparks of creativity in math from AI.
   >
-  > 👉 Imagine a kid trying to solve a giant maze: the humans already mapped most of it, but they left part blank. GPT-5 Pro zoomed through, filled in a chunk correctly, and said “here’s a shortcut.” Then humans said, “good try, but here’s the perfect path.” Still, the kid proved they can really play the game.
+  > 👉 **_Imagine a kid trying to solve a giant maze:_** the humans already mapped most of it, but they left part blank. GPT-5 Pro zoomed through, filled in a chunk correctly, and said “here’s a shortcut.” Then humans said, “good try, but here’s the perfect path.” Still, the kid proved they can really play the game.
 
 ---
 
@@ -72,10 +70,10 @@ The idea of using machines to solve math problems isn’t new. Key milestones in
 
 Despite the achievement, skepticism remains:
 
-- **Originality vs. brute force**: Was this true innovation or just trial and error?
-- **Black box reasoning**: AI’s thought process is hard to interpret.
-- **Correctness risks**: AI can still produce flawed or misleading proofs.
-- **Human oversight**: Essential for validation and interpretation.
+- **Originality vs. brute force:** Was this true innovation or just trial and error?
+- **Black box reasoning:** AI’s thought process is hard to interpret.
+- **Correctness risks:** AI can still produce flawed or misleading proofs.
+- **Human oversight:** Essential for validation and interpretation.
 
 ---
 
@@ -83,9 +81,9 @@ Despite the achievement, skepticism remains:
 
 AI’s role in science could expand dramatically:
 
-- **Accelerated discovery**: Hypothesis generation, experiment design, cross-disciplinary insights.
-- **Wider access**: High-level support for researchers globally.
-- **Lab automation**: AI-driven experimentation alongside human creativity.
+- **Accelerated discovery:** Hypothesis generation, experiment design, cross-disciplinary insights.
+- **Wider access:** High-level support for researchers globally.
+- **Lab automation:** AI-driven experimentation alongside human creativity.
 
 ---
 
@@ -93,11 +91,11 @@ AI’s role in science could expand dramatically:
 
 Important questions to address:
 
-- **Authorship and credit**: Who owns AI-generated discoveries?
-- **Bias and misinformation**: Training data quality affects outcomes.
-- **Over-reliance**: Could weaken human critical thinking.
-- **Ethical concerns**: AI has given harmful advice in some cases.
-- **Transparency**: Need clearer understanding of AI decision-making.
+- **Authorship and credit:** Who owns AI-generated discoveries?
+- **Bias and misinformation:** Training data quality affects outcomes.
+- **Over-reliance:** Could weaken human critical thinking.
+- **Ethical concerns:** AI has given harmful advice in some cases.
+- **Transparency:** Need clearer understanding of AI decision-making.
 
 ---
 
