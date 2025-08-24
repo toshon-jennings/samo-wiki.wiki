@@ -7,7 +7,7 @@
 ***
 
 ## 🚆 Express Train
-> [Cert-Ready Tech Academy (CRTA)](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) | [[Great GitHub Use Cases]]
+> [Cert-Ready Tech Academy (CRTA)](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [[💻 Hills To Die On (& Other Ideas)]] | [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) | [[Great GitHub Use Cases]] | [[A Brief History of SAMO-WIKI™]]
 
 ---
 
@@ -16,6 +16,7 @@
 
   - [[Great GitHub Use Cases]] | `Article`
   - [[AI’s New Superpower: Knowing Its Limits]] | `Article`
+  - [[A Brief History of SAMO-WIKI™]] | `Info`
   - [[Always Hallucinating]] | `Post`
   - [[Hills To Die On]] | `Post`
   - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P) | `Resource`
