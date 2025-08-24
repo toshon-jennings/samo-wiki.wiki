@@ -218,7 +218,7 @@ Why am I not saving various designs produced by Claude on Codepen (or somewhere)
 ### 🕕 6:12 PM EST
 I started a new entry for this date because the first one is getting too long. I've had an extremely busy day, so it's wonder that I'm able to update this so frequently.
 
-I kinda noticed this before, but Microsoft Copilot is really good at making logos if you can halfway tell it what you want. I have tried logo generation on Claude; I don't even know if it's possible, actually. I'll test and see.
+I kinda noticed this before, but Microsoft Copilot is really good at making logos if you can halfway tell it what you want. I haven't tried logo generation on Claude; I don't even know if it's possible, actually. I'll test and see.
 
 ***
 
