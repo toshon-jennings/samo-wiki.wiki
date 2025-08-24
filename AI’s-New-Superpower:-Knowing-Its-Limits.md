@@ -7,8 +7,14 @@
 Something has changed. The latest generation of AI models is learning to say, *“I don’t know.”* That simple phrase marks a major shift in how artificial intelligence handles uncertainty—and it’s a feature, not a flaw.
 
 ---
-[![x-screenshot-idk.png](https://github.com/toshon-jennings/samo-wiki/blob/main/x-screenshot-idk.png)](https://x.com/koltregaskes/status/1957474061153436094/photo/1)  
-_`Kol Tregaskes, @koltregaskes, X`_
+<div align="center">
+  <a href="https://x.com/koltregaskes/status/1957474061153436094/photo/1">
+    <img src="https://github.com/toshon-jennings/samo-wiki/blob/main/x-screenshot-idk.png" alt="x-screenshot-idk.png" />
+  </a>
+  <br />
+  <em>`Kol Tregaskes, @koltregaskes, X`</em>
+</div>
+
 
 ---
 
