@@ -42,4 +42,4 @@ Behind this evolution are smarter training techniques and new architectures:
 
 ## Still a Work in Progress
 
-Of course, saying “I don’t know” doesn’t solve everything. AI still faces challenges like bias, oversimplification, and knowledge cutoffs. But this shift signals a deeper commitment to responsible development — and a more honest relationship between humans and machines.
+Of course, saying “I don’t know” doesn’t solve everything. AI still faces challenges like bias, oversimplification, and knowledge cutoffs. But this shift signals a deeper commitment to responsible development—and a more honest relationship between humans and machines.
