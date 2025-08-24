@@ -22,8 +22,9 @@ This interactive report breaks down a powerful new workflow for creating long-fo
 
 ---
 
-## 📺 Watch the Original Tutorial  
-> *(Insert link or embed here)*
+## 📺 Watch the Original Tutorial
+
+[Easily Create Long Videos With Consistent Characters Using VEO3](https://www.youtube.com/watch?v=qrfj32pwGFw&pp=ygU0RWFzaWx5IGNyZWF0ZSBsb25nIHZpZGVvcyB3aXRoIGNvbnNpc3RlbnQgY2hhcmFjdGVycw%3D%3D)  
 
 ---
 
