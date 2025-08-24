@@ -1,7 +1,7 @@
 ---
 
 _**The purpose of this project is threefold:**_
-1. To represent a hub I can use to centralize and first-level manage my many personal-professional online activities.
+1. To represent a cockpit I can use to centralize and first-level manage my many personal-professional online activities.
 2. To act as a living, evolving professional profile and hub others can use to learn more about me and my activities, access resources, etc.
 3. To serve as a template.
 
