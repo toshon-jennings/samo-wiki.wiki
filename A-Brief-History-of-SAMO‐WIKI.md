@@ -1,4 +1,4 @@
-[[samo-wiki-12.png]]
+![samo-wiki-2.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-2.png)
 
 SAMO-WIKI was born some accidentally; at least, it was unknowingly conceived somewhere in the recesses of my mind.
 
