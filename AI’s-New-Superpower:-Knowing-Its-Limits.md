@@ -2,7 +2,7 @@
 
 ---
 
-## 🤖 From Bluffing to Honesty
+## From Bluffing to Honesty
 
 Something has changed. The latest generation of AI models is learning to say, *“I don’t know.”* That simple phrase marks a major shift in how artificial intelligence handles uncertainty—and it’s a feature, not a flaw.
 
