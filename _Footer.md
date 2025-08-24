@@ -6,7 +6,6 @@ _**The purpose of this project is threefold:**_
 3. To serve as a template.
 
 ---
-
 > 🔐 **Toshon is built for quality-first trust and results.**  
 > [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) • [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)
 > 
