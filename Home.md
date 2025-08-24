@@ -16,7 +16,8 @@
 
   - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P)
   - [[Always Hallucinating]]
-  - [[Hills To Die On]] 
+  - [[Hills To Die On]]
+  - [[AI’s New Superpower: Knowing Its Limits]] 
 
 </details>
 
