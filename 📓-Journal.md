@@ -3,6 +3,17 @@
 _____________________________________________________________________________________________________________________________________________________ -->
 
 ## **Saturday, 8-23-2025**
+### 🕤 9:47 PM EST
+  
+> - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+> - [x] Investigate [Google Opal](https://opal.withgoogle.com/)
+> - [ ] Investigate [Archon](https://github.com/coleam00/Archon)
+> - [ ] Revisit SysAudit and upload to GitHub (confirm status)
+> - [ ] Dig through Craft, LinkedIn, and other writing platforms for content for Quick Links sidebar
+> - [ ] Open AFC for revision
+> - [x] Add favicon to CRTA
+> - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) head to display favicon (CAps logo atm)
+> - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) header to display proper nav bar
 
 ### 🕓 4:18 PM EST
   
