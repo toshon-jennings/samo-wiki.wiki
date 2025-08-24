@@ -1,5 +1,5 @@
 <details>
-  <summary><strong>📘 Report Summary</strong></summary>
+  <summary><strong>📘 Key Takeaways</strong></summary>
 
   This report analyzes a video tutorial that reveals a powerful technique for creating long-form AI videos with consistent characters using Google's VEO3. The method bypasses key limitations, such as the low quality of VEO2 Flow and restrictions on uploading personal images.
 
