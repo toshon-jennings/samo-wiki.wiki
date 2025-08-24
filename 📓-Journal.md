@@ -14,6 +14,8 @@ ________________________________________________________________________________
 
 I've used [Opal](https://opal.withgoogle.com/?mode=app) to build a couple pretty useful apps this afternoon. The first one I used to summarize a YouTube video, and I had Copilot apply Markdown to the output to create an article [here](https://github.com/toshon-jennings/samo-wiki/wiki/Mastering-Consistent-Characters-with-VEO3). I will be exploring a variety of apps; I really want to build an effective trading tool.
 
+I made a fairly specific request of Opal and got an amazing footer for [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html). I'm also finding that ChatGPT is becoming much more helpful with coding, particularly when I run out of credits with Claude. I have also repeatedly observed, however, that ChatGPT will take liberties if I am not explicit enough. 
+
 ### 🕞 3:30 PM EST
   
 > - [ ] Update [Capsington™](https://dash.elfsight.com/apps/ai-chatbot) to engage with new [About]((https://toshon-jennings.github.io/caps-cortex/about.html)) site
