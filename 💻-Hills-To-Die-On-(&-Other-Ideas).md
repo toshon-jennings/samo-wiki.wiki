@@ -62,4 +62,4 @@ I write to interrogate the boundaries between machine competence and human meani
 ## 🧭 Final Note
 
 This blog is part of a living system. It’s not just about publishing—it’s about *presence*.  
-Thanks for being here. I hope you find something that feels like truth.
+Thank you for being here; I appreciate your time and attention. I hope you find something here that feels like truth.
