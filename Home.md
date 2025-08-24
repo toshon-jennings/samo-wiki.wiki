@@ -67,7 +67,7 @@
 
 <ol>
 <li><small>To represent a hub I can use to centralize and first-level manage my many personal-professional online activities.</li>
-<li>To act as an organized, professional hub others can use to learn more about me and my activities, access resources, etc.</li>
+<li>To act as a living, evolving professional profile others can use to learn more about me and my activities, access resources, etc.</li>
 <li>To serve as a template.</li>
 </ol>
 
