@@ -32,7 +32,9 @@
 
 ### [[🗄️ Office & Desktop]]
 
-[[PROJECTS]] | [[LINKS]] | [[RESOURCES]] | [[SOCIAL]] | [[📓 Journal]] | [[💼 Portfolio]]
+[[PROJECTS]] | [[LINKS]] | [[RESOURCES]] | [[SOCIAL]]
+
+[[📓 Journal]] | [[💼 Portfolio]]
 
 --
 >**Read Later:**
