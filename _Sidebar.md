@@ -55,7 +55,7 @@
 
 _**Development & Coding**_
 
-[Dillinger](https://dillinger.io) | CodePen(https://codepen.io) | [CodeSandbox](https://codesandbox.io) | [Bitbucket](https://home.atlassian.com/) | [VSCode](https://vscode.dev/)
+[Dillinger](https://dillinger.io) | [CodePen](https://codepen.io) | [CodeSandbox](https://codesandbox.io) | [Bitbucket](https://home.atlassian.com/) | [VSCode](https://vscode.dev/)
 
 _**App Building**_
 
