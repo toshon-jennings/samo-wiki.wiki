@@ -14,6 +14,8 @@ ________________________________________________________________________________
 > - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) head to display favicon (CAps logo atm)
 > - [ ] Update [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) header to display proper nav bar
 
+For right now, I am going to offer SOMETHING for free; maybe I'll sell it later (hard copies, not digital), but I think it will move much better if it's free, and will serve as a low-cost (to me), high-value resource that I can offer the public.
+
 ### 🕓 4:18 PM EST
   
 > - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
