@@ -14,10 +14,11 @@
 <details>
   <summary><h2>🚉 Featured Local Stops</h2></summary>
 
-  - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P) | `Resource`
+  - [[Great GitHub Use Cases]] | `Article`
+  - [[AI’s New Superpower: Knowing Its Limits]] | `Article`
   - [[Always Hallucinating]] | `Post`
   - [[Hills To Die On]] | `Post`
-  - [[AI’s New Superpower: Knowing Its Limits]] | `Article`
+  - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P) | `Resource`
   - [When I Find Myself In the Desert, I Find Myself There](https://toshon.craft.me/m7azoyMlPwVpFL) | `Resource`
 
 </details>
