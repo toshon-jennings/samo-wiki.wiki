@@ -55,13 +55,13 @@
 [Online Notepad](https://onlinenotepad.org/notepad) | [Editpad](https://www.editpad.org/)
 
 **Design & Media:**
-[Freepik](https://www.freepik.com/) | [FlipHTML5](https://fliphtml5.com/dashboard/home?lang=en)
+[Freepik](https://www.freepik.com/) | [FlipHTML5](https://fliphtml5.com/dashboard/home?lang=en) | [Canva](https://www.canva.com)
 
 **Website Widgets:**
 [Elfsight](https://dash.elfsight.com/apps/ai-chatbot)
 
 **AI:**
-[Claude](https://claude.ai/new) | [ChatGPT](https://chatgpt.com) | [MS Copilot](https://copilot.microsoft.com) | [AI Studio](https://aistudio.google.com) | [Mistral](https://console.mistral.ai/home) | [NotebookLM](https://notebooklm.google.com) | [Laxis](https://app.laxis.tech/)
+[Claude](https://claude.ai/new) | [ChatGPT](https://chatgpt.com) | [MS Copilot](https://copilot.microsoft.com) | [AI Studio](https://aistudio.google.com) | [Mistral](https://console.mistral.ai/home) | [NotebookLM](https://notebooklm.google.com) | [Laxis](https://app.laxis.tech/) | [Canva AI](https://www.canva.com/ai)
 
 ***
 
