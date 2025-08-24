@@ -17,21 +17,21 @@
 
 ***
 
-### [[🪪 Connect]]
+## [[🪪 Connect]]
 
 [About me](https://toshon-jennings.github.io/caps-cortex/about.html) | [Email me](mailto:toshon.tech@gmail.com) | 
 [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)
 
 ***
 
-### [[🗂️ Other Work, Writings, and Resources]]
+## [[🗂️ Other Work, Writings, and Resources]]
 
 - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P)
 - []()
 
 ***
 
-### [[🗄️ Office & Desktop]]
+## [[🗄️ Office & Desktop]]
 
 [[PROJECTS]] | [[LINKS]] | [[RESOURCES]] | [[TOOLS]] | [[SOCIAL]]
 
@@ -43,7 +43,7 @@
 
 ***
 
-### [[🌐 Online Tools]]
+## [[🌐 Online Tools]]
 
 **Dev & Coding:**
 [Dillinger](https://dillinger.io) | [CodePen](https://codepen.io) | [Bitbucket](https://home.atlassian.com/) | [CodeSandbox](https://codesandbox.io) | [VSCode](https://vscode.dev/) | [Python Online](https://pythononline.net/) | [Codeanywhere](https://app.codeanywhere.com/)
@@ -65,7 +65,7 @@
 
 ***
 
-### [[🐙 GitHub: Get Set]]
+## [[🐙 GitHub: Get Set]]
 
 [Gemini CLI](https://github.com/toshon-jennings/gemini-cli) | 
 [Clarity OSINT](https://github.com/toshon-jennings/ClarityOSINT) | 
@@ -76,7 +76,7 @@
 
 ***
 
-### [[🐙 GitHub: Go]]
+## [[🐙 GitHub: Go]]
 
 [CRTA](https://github.com/toshon-jennings/crta) | 
 [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect)
@@ -84,7 +84,7 @@
 
 ***
 
-### [[🧩 Recommended Complements]]
+## [[🧩 Recommended Complements]]
 
 - [MaxAI](https://maxai.co)
 
