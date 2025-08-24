@@ -18,6 +18,7 @@
   - [[Always Hallucinating]]
   - [[Hills To Die On]]
   - [[AI’s New Superpower: Knowing Its Limits]] 
+  - [When I Find Myself In the Desert, I Find Myself There](https://toshon.craft.me/m7azoyMlPwVpFL)
 
 </details>
 
