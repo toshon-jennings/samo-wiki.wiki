@@ -43,7 +43,6 @@
 > Everything you need to navigate this repo is on this page. The **Quick Links** menu contains all the primary/featured pages.
 > - Generally, the top portion of the Quick Links menu is for visitors, and the lower half is for me (feel free to peruse as you please, however).
 > - **Recommended Complements** are tools that I'm already using and suggest you use to improve organization and boost productivity.
-> - At some point soon, I will have too many pages and it will be too cumbersome to keep everything in Quick Links; I'll cross that bridge when I get there. Of course, ALL pages will always appear above the Quick Links menu.
 
 #### ROUTES
 
@@ -51,6 +50,7 @@
 
 #### BULLETINS
 
+> - At some point soon, I will have too many pages and it will be too cumbersome to keep everything in Quick Links; I'll cross that bridge when I get there. Of course, ALL pages will always appear above Quick Links.
 > * I will be using GitHub Pages to build a site, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is a cost-effective (i.e., _free_) and innovative personal knowledge management (PKM) implementation. Also, GitHub is one of the most informative and useful platforms on the web.
 
 </details>
