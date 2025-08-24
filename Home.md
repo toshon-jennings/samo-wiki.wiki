@@ -40,9 +40,9 @@
 #### QUICK LINKS
 
 > Everything you need to navigate this repo is on this page. The **Quick Links** menu contains all the primary/featured pages.
-> - At some point, I will have too many pages and it will be too cumbersome to keep everything there; I'll cross that bridge when I get there. Of course, ALL pages will always appear above the Quick Links menu.
 > - Generally, the top portion of the Quick Links menu is for visitors, and the lower half is for me (feel free to peruse as you please, however)
 > - **Recommended Complements** are tools that I'm already using and suggest you use to improve organization and boost productivity
+> - At some point, I will have too many pages and it will be too cumbersome to keep everything there; I'll cross that bridge when I get there. Of course, ALL pages will always appear above the Quick Links menu.
 
 #### ROUTES
 
