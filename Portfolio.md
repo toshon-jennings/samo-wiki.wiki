@@ -17,7 +17,6 @@ _**🚧 This page is under construction.**_
      - Conditions feel oppressive
      - Things don't happen fast enough
      - There is a lot of discomfort to move past
-* []()
 ---
 
      
