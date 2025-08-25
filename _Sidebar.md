@@ -2,7 +2,7 @@
 
 # [[🏙️ HOME]]
 
-**🚧 SAMO-WIKI™ is currently under construction, but is up and running.**
+**🚧 SAMO-WIKI™ is currently under construction, but up and running.**
 
 > _GitHub limitation: Only right-click works to open links in new tab_
 ***
