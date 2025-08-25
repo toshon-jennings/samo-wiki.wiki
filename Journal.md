@@ -18,7 +18,7 @@ I made a fairly specific request of Opal and got an amazing footer for [About To
 
 ### 🕞 3:30 PM EST
   
-> - [ ] Update [Capsington™](https://dash.elfsight.com/apps/ai-chatbot) to engage with new [About]((https://toshon-jennings.github.io/caps-cortex/about.html)) site
+> - [ ] Update [Capsington™](https://dash.elfsight.com/apps/ai-chatbot) to engage with new [About](https://toshon-jennings.github.io/caps-cortex/about.html) site
 > - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
 > - [ ] Investigate [Archon](https://github.com/coleam00/Archon)
 > - [ ] Revisit SysAudit and upload to GitHub (confirm status)
