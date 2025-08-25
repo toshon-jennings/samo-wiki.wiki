@@ -352,8 +352,10 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 <p><strong>Tech-savvy users run script as part of a Gemini CLI workflow.</strong></p>
 <p><strong>Tools:</strong> Wrap your script in a Gemini CLI plugin or callable module</p>
 <p><strong>Benefits:</strong></p>
+<ul>
 <li>Integrates with CLI fork (created today)</li>
 <li>Enables chaining with other tasks (e.g., summarize → run script → log output)</li>
+</ul>
 
 
 ### 🪟 Windows Executable
