@@ -35,7 +35,7 @@
 
 [[PROJECTS]] | [[LINKS]] | [[RESOURCES]] | [[TOOLS]] | [[SOCIAL]]
 
-[[📓 Journal]] | [[💼 Portfolio]]
+[[Journal]] | [[Portfolio]]
 
 >**Read Later:**
 > - [Steal These Prompts: 4 AI Workflows to Help You Ship Better Products](https://www.reforge.com/blog/steal-these-prompts)
