@@ -343,9 +343,9 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 <p><strong>Tools:</strong> Embed Gradio or Streamlit into site</p>
 <p><strong>Benefits:</strong></p>
 <ul>
-<li>Seamless brand integration
-<li>Optional “View Source” button for transparency
-<li>Cockpit Bonus: Add a toggle for “Beginner” vs “Advanced” modes
+<li>Seamless brand integration</li>
+<li>Optional “View Source” button for transparency</li>
+<li>Cockpit Bonus: Add a toggle for “Beginner” vs “Advanced” modes</li>
 </ul>
 
 ### 🔵 Gemini CLI Plugin
