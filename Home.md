@@ -16,7 +16,7 @@
   <summary><h2>🚉 Featured Local Stops</h2></summary>
 
   - [[Great GitHub Use Cases]] | `Article`
-  - [[AI’s New Superpower：Knowing Its Limits]] | `Article`
+  - [[AI’s New Superpower—Knowing Its Limits]] | `Article`
   - [[A Brief History of SAMO‐WIKI™]] | `Info`
   - [[Always Hallucinating]] | `Post`
   - [[Hills To Die On]] | `Post`
