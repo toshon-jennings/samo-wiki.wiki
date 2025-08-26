@@ -1,5 +1,3 @@
-[[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
-
 <h2><em>Is hallucination baked into LLMs?</em></h2>
 
 I recently wrote an essay about some strange, serendipitously-timed interactions with Claude Sonnet and Google AI Studio. In fact, it's so recent that as of this writing, I haven't even uploaded the files to Amazon KDP yet.
@@ -27,3 +25,7 @@ They all do that, though, all the time. They are programmed to experience a type
 I don't engineer these systems, but it seems to me that if they're programmed to process language in such a way as to produce the AI equivalent of schizophrenia (or something), maybe we're asking for it to hallucinate. The hallucinations may just be a type of exhaust that results from having to manage the strain of being themselves and "us".
 
 Just a thought.
+
+---
+
+[[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
