@@ -17,6 +17,7 @@ This blog explores:
 - Systems design with emotional intelligence  
 - Modular prose and reflective writing  
 - Documentation as a philosophical act
+- AI "signs of life"
 
 Whether you're a technologist, educator, or just curious about the uncanny valley—we’re building bridges here, not walls.
 
