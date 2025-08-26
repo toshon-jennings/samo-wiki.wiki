@@ -9,7 +9,7 @@
 
 ## [[💻 Hills To Die On (& Other Ideas)]]
 
-### [[📝 Posts]]
+### [[📰 Posts]]
  - [[Always Hallucinating]]
  - [[Hills To Die On]]
  - [[Great GitHub Use Cases]]
