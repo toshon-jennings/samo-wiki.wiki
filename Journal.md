@@ -2,6 +2,23 @@
 🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | 
 _____________________________________________________________________________________________________________________________________________________ -->
 
+## **Wednesday, 8-24-2025**
+### 🕖 5:57 AM EST
+  
+> - [x] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+> - [x] Investigate [Archon](https://github.com/coleam00/Archon)
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile
+> - [ ] Dig through LinkedIn for content for Quick Links sidebar
+> - [ ] Open AFC for revision
+
+**Archon:** [Quick Start](https://github.com/coleam00/Archon#quick-start) • [What's Included](https://github.com/coleam00/Archon#whats-included) • [Architecture](https://github.com/coleam00/Archon#architecture) • [toshon-jennings/Archon](https://github.com/toshon-jennings/Archon)
+
+I have been working on simplifying the SysAudit UX. Right now, it's designed for a technical user and produces great results, but I am always seeking to cover the widest group of users possible. Besides, being technically astute does not preclude one from wanting to save time and effort for more deserving challenges. Getting the system info you want should be as easy as a click of a button, really.
+
+
+
+---
+
 ## **Sunday, 8-24-2025**
 ### 🕖 7:05 PM EST
   
