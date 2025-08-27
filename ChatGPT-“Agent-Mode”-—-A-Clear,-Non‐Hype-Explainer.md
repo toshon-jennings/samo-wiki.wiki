@@ -53,4 +53,4 @@
 
 ---
 
-*Want a tailored playbook? Share your use case (e.g., “prep partner briefings” or “plan a class trip”) and I’ll draft step-by-step instructions you can paste right into Agent Mode.*
+*Want a tailored playbook? Share your use case (e.g., “prep partner briefings” or “plan a class trip”) and ChatGPT will draft step-by-step instructions you can paste right into Agent Mode.*
