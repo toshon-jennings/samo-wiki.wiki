@@ -66,8 +66,3 @@ This blog is part of a living system. It’s not just about publishing—it’s 
 Thank you for your time; I appreciate your attention. I hope you find truth here.
 
 ---
-●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
-
----
-
-[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
