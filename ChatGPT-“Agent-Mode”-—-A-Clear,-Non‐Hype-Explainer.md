@@ -1,4 +1,4 @@
-I asked Concord, my custom GPT (codenamed "board-rep.gpt"), to explain Agent Mode:
+### I asked Concord, my custom GPT (codenamed "board-rep.gpt"), to explain Agent Mode:
 
 **Board-RepGPT:** Here’s the short, non-hype version:
 
