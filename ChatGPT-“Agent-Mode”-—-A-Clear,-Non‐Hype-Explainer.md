@@ -1,6 +1,7 @@
-### _I asked Concord, my custom GPT (codenamed "board-rep.gpt"), to explain Agent Mode:_
+### _I asked Concord, one of my custom GPTs, to explain Agent Mode:_
 
-**Board-RepGPT:** Here’s the short, non-hype version:
+
+**Concord:** Here’s the short, non-hype version:
 
 **Agent Mode** lets ChatGPT *think and act* with a built-in virtual computer. It can browse the web (visually and via a text browser), click buttons, fill forms, run code, edit spreadsheets or slides, and pull read-only info from connected apps—always pausing for your permission on consequential steps.
 
