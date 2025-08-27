@@ -43,3 +43,11 @@ Behind this evolution are smarter training techniques and new architectures:
 ## Still a Work in Progress
 
 Of course, saying “I don’t know” doesn’t solve everything. AI still faces challenges like bias, oversimplification, and knowledge cutoffs. But this shift signals a deeper commitment to responsible development—and a more honest relationship between humans and machines.
+
+---
+●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
+
+---
+
+[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
+
