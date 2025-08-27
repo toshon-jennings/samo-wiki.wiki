@@ -114,3 +114,10 @@ This tutorial offers high educational value for creators exploring AI video gene
 ---
 
 [YouTube Summarizer built on Opal](https://opal.withgoogle.com/?flow=drive:/1dNLaP2Q4rm3_czOMhfJQMGBTghirzbyR&shared&mode=app)
+
+---
+●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
+
+---
+
+[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
