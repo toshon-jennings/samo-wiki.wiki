@@ -17,6 +17,10 @@ _**🚧 This page is under construction.**_
      - Conditions feel oppressive
      - Things don't happen fast enough
      - There is a lot of discomfort to move past
+
+---
+●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
+
 ---
 
-     
+[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
