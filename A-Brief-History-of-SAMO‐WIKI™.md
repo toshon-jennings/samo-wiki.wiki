@@ -25,3 +25,8 @@ Additionally, I wanted somewhere for people to go to learn about me that might a
 After what must have been one of the briefest gestation periods in history, SAMO-WIKI was born and appeared fully mature within a week. (I hope that is no indication of a rapid life-cycle.)
 
 I hope I have achieved a reasonable and beautiful internal and external balance; if it's not a beautiful implementation, the mark has been missed.
+
+---
+●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
+
+---
