@@ -27,8 +27,3 @@ After what must have been one of the briefest gestation periods in history, SAMO
 I hope I have achieved a reasonable and beautiful internal and external balance; if it's not a beautiful implementation, the mark has been missed.
 
 ---
-●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
-
----
-
-[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
