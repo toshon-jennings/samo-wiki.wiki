@@ -16,6 +16,8 @@
  - [[AI’s New Superpower—Knowing Its Limits]]
  - [[A Brief History of SAMO‐WIKI™]]
  - [[ChatGPT “Agent Mode” — A Clear, Non‐Hype Explainer]]
+ - [[ChatGPT’s Stunning Mathematical Discovery]]
+ - [[Mastering Consistent Characters with VEO3]]
 
 ***
 
