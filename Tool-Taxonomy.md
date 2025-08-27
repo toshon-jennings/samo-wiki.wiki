@@ -68,8 +68,3 @@ Modular breakdown of tools by function, emotional rhythm, and role in ToshonHub.
 | CodePen      | 🖼️    | Front-end snippets          | Visual, shareable     |
 
 ---
-●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
-
----
-
-[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
