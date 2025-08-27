@@ -122,5 +122,8 @@ _**Copilot's response, with examples of each that I've included in case you're c
 > - **[Painter Goblin](https://github.com/ross-spencer/painter-goblin)** — Generative art bot with fantasy storytelling.
 
 ---
+●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
 
-[[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
+---
+
+[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
