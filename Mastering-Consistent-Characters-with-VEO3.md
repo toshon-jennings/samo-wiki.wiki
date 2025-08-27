@@ -3,7 +3,8 @@
 <details>
   <summary><strong>📘 REPORT SUMMARY</strong></summary>
 
-  _This report analyzes a video tutorial that reveals a powerful technique for creating long-form AI videos with consistent characters using Google's VEO3. The method bypasses key limitations, such as the low quality of VEO2 Flow and restrictions on uploading personal images._
+ --- 
+_This report analyzes a video tutorial that reveals a powerful technique for creating long-form AI videos with consistent characters using Google's VEO3. The method bypasses key limitations, such as the low quality of VEO2 Flow and restrictions on uploading personal images._
 
   ### The Core Strategy
   Use ChatGPT to generate a detailed character description. Create an initial character image on a green screen *within* VEO3, and then repeatedly use this image as a starting frame for subsequent scenes.
