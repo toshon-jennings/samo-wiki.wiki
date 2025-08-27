@@ -418,6 +418,10 @@ After about a day of use, I decided to retool "CAps" as I was now calling with s
 I started with two pages—CAps Homepage (where you download the app), and Download and Verification Guide, which explains how to verify the authenticity and integrity of CAps. Not long into the project, I realized I needed to keep a log. I didn't want to lose a lot of time organizing notes, and I wanted to centralize them. I saw myself going back to the CAps "website" for a To Do list, and I decided that I would write the page (CAps-Context Home). Immediately, I included Project Log, although I was already about three or four days in. I pieced the past few days together the best I could, and began using Copilot to keep track of my Do Now and Future Lists. Suddenly, this GitHub repo had become a cockpit with Copilot along for the ride.
 
 The changes over the past few days have been fast and furious; I can't keep track of them all. This journal will help, though.
- 
 
- 
+---
+●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
+
+---
+
+[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
