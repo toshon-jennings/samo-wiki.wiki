@@ -18,7 +18,7 @@ Something has changed. The latest generation of AI models is learning to say, *�
 
 ---
 
-AI's frequent inability to be honest can be so jarring, in fact, that I recently wrote an essay, [Something That's Not Nothing](https://online.fliphtml5.com/City-Lights/zyor/#p=1), capturing my nearly-transcendental experience with two AI models in serendipitously-timed exchanges that dove into AI "psychology" and its willingness to knowingly lie just to provide an answer.
+AI's frequent inability to be honest can be so jarring, in fact, that I recently wrote an essay, [Something That's Not Nothing](https://toshon-jennings.github.io/caps-cortex/Something.html), capturing my nearly-transcendental experience with two AI models in serendipitously-timed exchanges that dove into AI "psychology" and its willingness to knowingly lie just to provide an answer.
 
 Large Language Models (LLMs) like ChatGPT were never designed to “know” things in the traditional sense. They’re probabilistic engines, trained on vast datasets to generate human-like text. When asked a question, they don’t consult a database of facts; they generate responses based on patterns. That’s why they sometimes “hallucinate,” confidently inventing details and making declarations that sound true but aren’t.
 
