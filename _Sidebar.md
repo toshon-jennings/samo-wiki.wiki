@@ -18,6 +18,7 @@
  - [[ChatGPT “Agent Mode” — A Clear, Non‐Hype Explainer]]
  - [[ChatGPT’s Stunning Mathematical Discovery]]
  - [[Mastering Consistent Characters with VEO3]]
+ - [[A Dialogue on AI Consciousness and Self‐Preservation]]
 
 ***
 
