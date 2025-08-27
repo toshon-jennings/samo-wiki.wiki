@@ -449,8 +449,3 @@ I started with two pages—CAps Homepage (where you download the app), and Downl
 The changes over the past few days have been fast and furious; I can't keep track of them all. This journal will help, though.
 
 ---
-●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
-
----
-
-[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
