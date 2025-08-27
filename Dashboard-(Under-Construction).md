@@ -107,8 +107,3 @@ _This section for raw thoughts, half-formed questions, or provocations._
 - 🔗 [AI Reflection Archive](#)
 
 ---
-●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
-
----
-
-[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
