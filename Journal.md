@@ -15,7 +15,11 @@ ________________________________________________________________________________
 
 I have been working on simplifying the SysAudit UX. Right now, it's designed for a technical user and produces great results, but I am always seeking to cover the widest group of users possible. Besides, being technically astute does not preclude one from wanting to save time and effort for more deserving challenges. Getting the system info you want should be as easy as a click of a button, really.
 
+I want to revisit my forks, especially the OSIRT one. I've been itching to work on that project since the first time I used it. With the school year about to begin, I'm still in one of the busiest periods I'll experience, but I think all will be well with appropriate time management, a good diet, and rest. I don't want my forks getting out of hand, particularly if I'm not working on any of them.
 
+I'm thinking of removing the Martian character from AFC. I think trying to juggle both the AI angle _and_ an alien civilization is a bit much for the intimate character path the story takes. It's not too much now, but I just don't know where it would possibly go. IDK
+
+I am almost ready to say that SAMO-WIKI is no longer under construction. I can't wait until I'm able to embed videos and docs. That's going to be really nice.
 
 ---
 
