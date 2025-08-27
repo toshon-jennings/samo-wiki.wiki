@@ -1,4 +1,4 @@
-`Toshon Jennings, 8/25/2025`
+`Toshon Jennings, 8/25/2025, Written using YouTube Summarizer built with Opal`
 
 <details>
   <summary><strong>📘 REPORT SUMMARY</strong></summary>
