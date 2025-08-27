@@ -15,6 +15,7 @@
  - [[Great GitHub Use Cases]]
  - [[AI’s New Superpower—Knowing Its Limits]]
  - [[A Brief History of SAMO‐WIKI™]]
+ - [[ChatGPT “Agent Mode” — A Clear, Non‐Hype Explainer]]
 
 ***
 
