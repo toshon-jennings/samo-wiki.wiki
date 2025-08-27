@@ -9,3 +9,7 @@ As I grow older, so grow new hills, and others pass away. This is my list.
 >
 > And let's not get me started on the semicolon.
 3. 
+
+---
+
+[[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
