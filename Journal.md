@@ -3,6 +3,14 @@
 _____________________________________________________________________________________________________________________________________________________ -->
 
 ## **Wednesday, 8-24-2025**
+### 🕖 9:04 AM EST
+  
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile
+> - [x] Dig through LinkedIn for content for Quick Links sidebar
+> - [ ] Open AFC for revision
+
+I think I might like to limit mining LinkedIn articles to the _Leadership for Simpletons_ and _How to Be a Superhero_ articles. I am looking through them now, trying to avoid logging in and being seen. But, I'm having trouble accessing them all otherwise.
+
 ### 🕖 5:57 AM EST
   
 > - [x] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
