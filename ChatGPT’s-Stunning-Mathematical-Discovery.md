@@ -104,8 +104,3 @@ Important questions to address:
 This proof marks a turning point in AI’s role in research. The future lies in **collaboration**, not replacement. Human insight + AI power = new possibilities. This is just beginning! What will AI help us solve next?
 
 ---
-●───◉───◈───⊙───🟢───🔺───●───◉───⚠️───⊙───◈───🟢───●
-
----
-
-[[HOME]] | [[💻 Hills To Die On (& Other Ideas)]] | [CRTA](https://toshon-jennings.github.io/crta/)  | [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)  |  [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html)
