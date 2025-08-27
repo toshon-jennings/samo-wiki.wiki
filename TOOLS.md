@@ -80,6 +80,7 @@ For outreach, community engagement, and internal messaging.
 - **Twitter / Mastodon** — Public-facing announcements  
 - **Typeform / Tally** — Interactive forms and feedback
 
+---
 [[RESOURCES]]
 
 ---
