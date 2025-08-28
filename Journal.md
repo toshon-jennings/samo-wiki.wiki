@@ -2,6 +2,18 @@
 🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | 
 _____________________________________________________________________________________________________________________________________________________ -->
 ## **Thursday, 8-28-2025**
+
+### 🕡 6:31 AM EST
+  
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile
+> - [ ] Devise scheme for managing ongoing and new projects and their platforms automatically (management includes scheduling)—**a personal CTC system**
+> - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
+> - [ ] Revisit Trello and compare to ClickUp
+
+I'm getting ready to head to the school. I want to get all three of my rooms straightened up today, if I'm able. The elementary room will be the easiest. I may not get to my classroom today, if I'm being honest. Or, maybe I will save my office until tomorrow. It's really hard to work in there right now, though. It's just too chaotic for my brain.
+
+I think I will circulate a lot of time today getting into ClickUp. I love the [AI dashboard](https://app.clickup.com/90132304471/dashboards/2ky4vmjq-853). It's a worthwhile investment. How have I not heard of this tool before? Although I favor Trello's UI, I don't think it's as powerful as this app. 
+
 ### 🕔 5:14 AM EST
   
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile
