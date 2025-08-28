@@ -70,7 +70,7 @@
 [AppSheet](https://www.appsheet.com/home) | [AppSheet Templates](https://www.appsheet.com/templates) | [Opal](https://opal.withgoogle.com/?mode=canvas)
 
 **Custom Web Apps**
-[Learning with YouTube Remix: Summarizer](https://opal.withgoogle.com/?flow=drive:/1f-6cJujcEL4JpQjkjK_38NjO2maB0tsP&mode=canvas)
+[YouTube Summarizer](https://opal.withgoogle.com/?flow=drive:/1f-6cJujcEL4JpQjkjK_38NjO2maB0tsP&mode=canvas)
 
 **Text & Writing:**
 [Online Notepad](https://onlinenotepad.org/notepad) | [Editpad](https://www.editpad.org/)
