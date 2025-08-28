@@ -2,7 +2,7 @@
 
 ---
 
-## Here's how Projects is supposed to be used:
+## _How Projects is supposed to be used:_
 
 ### GitHub Projects: When You Need Your Code to Actually Ship
 
@@ -18,7 +18,7 @@ You can add custom fields for the metadata that matters to your team. Ship dates
 
 The views are where it gets interesting. Filter down to just the fires you need to fight today, save that view, share it with your team. Different perspectives for different problems—sprint planning gets one view, bug triage gets another, roadmap planning gets a third.
 
-Status Updates Without the Theater
+### Status Updates Without the Theater
 
 There's a status feature that lets you mark projects as "On track" or "At risk" with actual context, not just RAG statuses floating in a vacuum. Markdown support for when you need to explain why everything's on fire this week.
 
@@ -32,9 +32,9 @@ GitHub Projects takes the project management layer and weaves it directly into w
 
 ---
 
-## Here's My Proposition to Democratize Projects
+## _My proposition to democratize Projects_
 
-Not everyone codes, and won't find value with that implementation, as useful as it is. I think the platform itself offers value far beyond storing and developing code, though, and that everyone can enjoy the same benefits as developers within a work context. 
+Not everyone codes, and won't find value with that implementation, as useful as it is. I think the platform itself offers value far beyond storing and developing code, though, and that everyone can enjoy the same benefits as developers within a work (i.e., _project-management_, context. 
 
 ### GitHub Projects as Life Infrastructure
 
@@ -45,11 +45,11 @@ If Wiki can become a personal-professional hub, Projects could become the operat
 - Educators organizing curriculum, student progress, and professional development
 - Freelancers juggling multiple clients, invoicing, and business development
 
-The Key: Most professional work has project-like properties, but most project tools seem to be built for dev teams. GitHub Projects, stripped of dev-centric assumptions, is just structured data management with automation capabilities.
+**The Key:** Most professional work has project-like properties, but most project tools seem to be built for dev teams. GitHub Projects, stripped of dev-centric assumptions, is just structured data management with automation capabilities.
 
 ### The Democratization Challenge
 
-The friction point isn't technical—it's cultural and linguistic. GitHub speaks in branches, commits, and pull requests. Most people speak in drafts, versions, and reviews. Same concepts, different vocabulary. The platform would need a translation layer, not in code but in framing.
+The friction point isn't really technical—it's cultural and linguistic. GitHub speaks in branches, commits, and pull requests. Most people speak in drafts, versions, and reviews. Same concepts, different vocabulary. The platform would need a translation layer, not in code but in framing.
 
 My Wiki system works because I've already done that translation for myself. I've mapped GitHub's language onto my mental model (which was probably easy for me since I began that endeavor by using GitHub exactly the way it was supposed to be used, and I just developed new needs over time). Democratizing means either teaching everyone that mapping, or creating interfaces that do it automatically.
 
