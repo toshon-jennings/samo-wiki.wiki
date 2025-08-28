@@ -5,7 +5,7 @@ ________________________________________________________________________________
 ### 🕔 5:14 AM EST
   
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile
-> - [ ] Open AFC for revision
+> - [x] Open AFC for revision
 > - [ ] Devise scheme for managing ongoing and new projects and their platforms automatically (management includes scheduling)—**a personal CTC system**
 > - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
 
