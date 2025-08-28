@@ -9,7 +9,7 @@ ________________________________________________________________________________
 > - [ ] Devise scheme for managing ongoing and new projects and their platforms automatically (management includes scheduling)—**a personal CTC system**
 > - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
 
-I lost last night's entry; I must have fallen asleep before saving, and it went upon reload. I'm not going to try and recreate it. Suffice it to say, I do still want a better way to track projects happening on various platforms.  I can't automate anything here, which is restrictive. I want to do all of this on a single platform.
+I lost last night's entry; I must have fallen asleep before saving, and it went upon reload. I'm not going to try and recreate it. Suffice it to say, I do still want a better way to track projects happening on various platforms.  I can't automate anything here, which is restrictive. I want to do all of this on a single platform. For now, I've created an account on ClickUp and will see how that platform works. 
 
 ### 🕟 4:34 AM EST
   
