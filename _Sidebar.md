@@ -41,7 +41,6 @@
 [CRTA](https://github.com/toshon-jennings/crta) | 
 [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect)
 
-
 ***
 
 ## [[🪟 Office & Desktop]]
@@ -69,7 +68,7 @@
 **Automation & App Building:**
 [AppSheet](https://www.appsheet.com/home) | [AppSheet Templates](https://www.appsheet.com/templates) | [Opal](https://opal.withgoogle.com/?mode=canvas)
 
-**Custom Web Apps**
+**Custom Web Apps:**
 [YouTube Summarizer](https://opal.withgoogle.com/?flow=drive:/1f-6cJujcEL4JpQjkjK_38NjO2maB0tsP&mode=canvas)
 
 **Text & Writing:**
