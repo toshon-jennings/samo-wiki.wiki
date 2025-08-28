@@ -18,7 +18,7 @@ I lost last night's entry; I must have fallen asleep before saving, and it went 
   - Upload to FlipHTML5
   - Add to SAMO-WIKI
   - Add **Portfolio** card to **About Toshon** and include
-  - Add link to SAMO-WIKI to flipbook with Portfolio return
+  - Add SAMO-WIKI link to flipbook with Portfolio return
 
 I'm having limited success creating the types of comic book covers that I want using ChatGPT, but more success when I use it on the phone. The editing capabilities don't even compare.
 
