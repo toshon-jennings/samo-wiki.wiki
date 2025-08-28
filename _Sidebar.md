@@ -59,6 +59,9 @@
 
 ## [[🌐 Online Tools]]
 
+**Management:**
+[ClickUp](https://app.clickup.com/90132304471/v/o/s/90139820724) | [Todoist](https://app.todoist.com/app/367843/projects/active)
+
 **Dev & Coding:**
 [Dillinger](https://dillinger.io) | [CodePen](https://codepen.io) | [Bitbucket](https://bitbucket.org/toshon-tech/workspace/overview/) | [CodeSandbox](https://codesandbox.io/dashboard/recent) | [VSCode](https://vscode.dev/) | [Python Online](https://pythononline.net/) | [Codeanywhere](https://app.codeanywhere.com/)
 
