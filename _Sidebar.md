@@ -81,7 +81,7 @@
 [Elfsight](https://dash.elfsight.com/apps/ai-chatbot)
 
 **AI:**
-[Claude](https://claude.ai/new) | [ChatGPT](https://chatgpt.com) | [Copilot](https://copilot.microsoft.com) | [Gemini](https://gemini.google.com/) | [AI Studio](https://aistudio.google.com) | [Nano Banana](https://nanobanana.ai/generator) | [Mistral](https://console.mistral.ai/home) | [NotebookLM](https://notebooklm.google.com) | [Laxis](https://app.laxis.tech/) | [Canva AI](https://www.canva.com/ai)
+[Claude](https://claude.ai/new) | [ChatGPT](https://chatgpt.com) | [Copilot](https://copilot.microsoft.com) | [Gemini](https://gemini.google.com/) | [AI Studio](https://aistudio.google.com) | [Nano Banana](https://nanobanana.ai/generator) | [NB Preview @ AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-image-preview) | [Mistral](https://console.mistral.ai/home) | [NotebookLM](https://notebooklm.google.com) | [Laxis](https://app.laxis.tech/) | [Canva AI](https://www.canva.com/ai)
 
 ***
 
