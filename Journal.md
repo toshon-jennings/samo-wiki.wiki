@@ -1,18 +1,35 @@
 <!-- 🕐 1:00  🕜 1:30  🕑 2:00  🕝 2:30  🕒 3:00  🕞 3:30  🕓 4:00  🕟 4:30  🕔 5:00  🕠 5:30  🕕 6:00  🕡 6:30  🕖 7:00  🕢 7:30  
-🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | 
+🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | separator:  •  | 
 _____________________________________________________________________________________________________________________________________________________ -->
 ## **Thursday, 8-28-2025**
 
-### 🕡 6:31 AM EST
-  
+### 10:56 PM EST
+
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile
 > - [ ] Devise scheme for managing ongoing and new projects and their platforms automatically (management includes scheduling)—**a personal CTC system**
 > - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
 > - [ ] Revisit Trello and compare to ClickUp
+> - [ ] Get CRTA email back online
+> - [ ] Investigate Genspark
+
+I ended up on a wide detour this evening exploring Nano Banana. I ended up writing about it. 
+
+I worked on the cover for HTBAS, and honestly I think I got better results from ChatGPT than Gemini running Nano Banana, but that was early on and I got progressively better as my tokens waned. 
+
+I have not invested as much time in ClickUp as I thought today, but I will after this. I have been in it, though, adding to it and using it. I just wanted some free time to explore.
+
+[Genspark](https://www.genspark.ai/) seems interesting.
+
+I want to use the Projects function in conjunction with the Wiki (cf. [
+
+
+### 🕡 6:31 AM EST
+  
+(Cf. checklist)
 
 I'm getting ready to head to the school. I want to get all three of my rooms straightened up today, if I'm able. The elementary room will be the easiest. I may not get to my classroom today, if I'm being honest. Or, maybe I will save my office until tomorrow. It's really hard to work in there right now, though. It's just too chaotic for my brain.
 
-I think I will circulate a lot of time today getting into ClickUp. I love the [AI dashboard](https://app.clickup.com/90132304471/dashboards/2ky4vmjq-853). It's a worthwhile investment. How have I not heard of this tool before? Although I favor Trello's UI, I don't think it's as powerful as this app. 
+I think I will invest a lot of time today getting into ClickUp. I love the [AI dashboard](https://app.clickup.com/90132304471/dashboards/2ky4vmjq-853). It's a worthwhile investment. How have I not heard of this tool before? Although I favor Trello's UI, I don't think it's as powerful as this app. 
 
 ### 🕔 5:14 AM EST
   
