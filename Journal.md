@@ -5,13 +5,14 @@ ________________________________________________________________________________
 
 ### 🕥 10:56 PM EST
 
-> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. ChatGPT [conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
 > - [ ] Devise scheme for managing ongoing and new projects and their platforms automatically (management includes scheduling)—**a personal CTC system**
 > - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
 > - [ ] Revisit Trello and compare to ClickUp
 > - [ ] Get CRTA email back online
 > - [ ] Investigate [Genspark](https://www.genspark.ai/)
 > - [ ] Build out Projects to complement Wiki (cf. Claude [conversation](https://claude.ai/chat/f1b6c011-d49c-4472-a4f4-aa42ae9d8e9a))
+> - [ ] HTBAS No. 1 [HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
 
 I ended up on a wide detour this evening exploring Nano Banana. I ended up writing about it. 
 
