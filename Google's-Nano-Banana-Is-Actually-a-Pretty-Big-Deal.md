@@ -1,4 +1,5 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+`Toshon Jennings, 8/28/2025`
 
 ### _Early adopters have a massive competitive advantage right now._
 
