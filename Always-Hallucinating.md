@@ -1,3 +1,5 @@
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+
 <h2><em>Is hallucination baked into LLMs?</em></h2>
 
 I recently wrote an essay about some strange, serendipitously-timed interactions with Claude Sonnet and Google AI Studio. In fact, it's so recent that as of this writing, I haven't even uploaded the files to Amazon KDP yet.
