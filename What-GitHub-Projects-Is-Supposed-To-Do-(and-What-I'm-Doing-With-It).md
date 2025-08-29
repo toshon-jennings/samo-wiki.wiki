@@ -4,7 +4,7 @@
 
 ---
 
-## How Projects is supposed to be used:
+## How Projects is meant to be used:
 
 ### GitHub Projects: When You Need Your Code to Actually Ship
 
