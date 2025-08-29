@@ -19,6 +19,7 @@
  - [[ChatGPT’s Stunning Mathematical Discovery]]
  - [[Mastering Consistent Characters with VEO3]]
  - [[A Dialogue on AI Consciousness and Self‐Preservation]]
+ - [[Google's Nano Banana Is Actually a Pretty Big Deal]]
 
 ***
 
