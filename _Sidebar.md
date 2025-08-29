@@ -9,7 +9,7 @@
 
 ## [[💻 Hills To Die On (& Other Ideas)]]
 
-| **Articles** | **Posts** |
+| **ARTICLES** | **POSTS** |
 |----------|-------|
 | [[Always Hallucinating]] | [[Hills To Die On]] |
 | [[Great GitHub Use Cases]] | [[AI’s New Superpower—Knowing Its Limits]] |
