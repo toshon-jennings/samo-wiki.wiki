@@ -32,6 +32,7 @@ Whether you're a technologist, educator, or just curious about the uncanny valle
 | [[A Brief History of SAMO‐WIKI™]] | [[ChatGPT “Agent Mode” — A Clear, Non‐Hype Explainer]] |
 | [[ChatGPT’s Stunning Mathematical Discovery]] | [[Mastering Consistent Characters with VEO3]] |
 | [[A Dialogue on AI Consciousness and Self‐Preservation]] | [[Google's Nano Banana Is Actually a Pretty Big Deal]] |
+| [[]] | [[What GitHub Projects Is Supposed To Do (and What I'm Doing With It)]]
 
 ---
 
