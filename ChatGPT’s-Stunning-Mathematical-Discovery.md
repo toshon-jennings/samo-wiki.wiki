@@ -1,4 +1,5 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+`Toshon Jennings, 8/24/2025'
 
 ### A New Kind of Achievement 
 _There’s growing interest around a recent claim: ChatGPT may have helped produce an original mathematical proof. That’s not something we typically expect from AI. While these systems are known for pattern recognition and language generation, contributing to real mathematical research is a different level entirely._
