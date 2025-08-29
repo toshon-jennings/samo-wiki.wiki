@@ -1,3 +1,5 @@
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+
 `Toshon Jennings, 8/27/2025`
 
 *A brief exploration of what an AI system might say about intelligence, consciousness, and self-preservation when asked directly.*
