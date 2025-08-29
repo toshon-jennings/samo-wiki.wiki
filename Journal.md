@@ -1,9 +1,10 @@
 <!-- 🕐 1:00  🕜 1:30  🕑 2:00  🕝 2:30  🕒 3:00  🕞 3:30  🕓 4:00  🕟 4:30  🕔 5:00  🕠 5:30  🕕 6:00  🕡 6:30  🕖 7:00  🕢 7:30  
 🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | separator:  •  | 
 _____________________________________________________________________________________________________________________________________________________ -->
-## **Thursday, 8-28-2025**
 
-### 🕥 10:56 PM EST
+## **Friday, 8-29-2025**
+
+### 🕒 3:01 PM EST
 
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
 > - [ ] Devise scheme for managing ongoing and new projects and their platforms automatically (management includes scheduling)—**a personal CTC system**
@@ -14,7 +15,13 @@ ________________________________________________________________________________
 > - [ ] Build out Projects to complement Wiki (cf. [Claude conversation](https://claude.ai/chat/f1b6c011-d49c-4472-a4f4-aa42ae9d8e9a))
 > - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
 
-I ended up on a wide detour this evening exploring Nano Banana. I ended up writing about it. 
+## **Thursday, 8-28-2025**
+
+### 🕥 10:56 PM EST
+
+(Cf. checklist)
+
+I ended up on a wide detour this evening exploring Nano Banana. I wrote about it [here](https://github.com/toshon-jennings/samo-wiki/wiki/Google%27s-Nano-Banana-Is-Actually-a-Pretty-Big-Deal). 
 
 I worked on the cover for HTBAS, and honestly I think I got better results from ChatGPT than Gemini running Nano Banana, but that was early on and I got progressively better as my tokens waned. 
 
