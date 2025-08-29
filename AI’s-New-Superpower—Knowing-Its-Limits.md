@@ -1,3 +1,5 @@
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+
 #### _Since their inception, AI assistants like ChatGPT were known for confidently delivering answers — even when they were wrong. These systems, trained to predict the next word in a sentence, often prioritized fluency over factuality. The result? Plausible-sounding misinformation, delivered with conviction._
 
 ---
