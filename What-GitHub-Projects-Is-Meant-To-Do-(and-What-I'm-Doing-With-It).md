@@ -68,5 +68,7 @@ This is not just democratizing tools; it's potentially democratizing, and benefi
 
 ---
 
-The question becomes: **Can users shed their developer-only perception of GitHub without losing what makes it so powerful? Or does democratization require a parallel universe—same infrastructure, different branding?** There is no steeper learning curve than overcoming a mental model.
+### The question becomes: Can users shed their developer-only perception of GitHub without losing what makes it so powerful? Or does democratization require a parallel universe—same infrastructure, different branding?
+
+There is no steeper learning curve than overcoming a mental model.
 
