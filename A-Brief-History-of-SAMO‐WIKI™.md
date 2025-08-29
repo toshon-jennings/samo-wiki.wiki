@@ -1,4 +1,5 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+`Toshon Jennings, 8/24/2025`
 ---
 SAMO-WIKI was born somewhat accidentally; at least, it was unknowingly conceived somewhere in the recesses of my mind, if it planned itself somehow.
 
