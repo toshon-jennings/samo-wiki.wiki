@@ -8,8 +8,6 @@
 ***
 
 ## [[💻 Hills To Die On (& Other Ideas)]]
-
-### [[📰 Posts]]
 | Articles | Posts |
 |----------|-------|
 | [[Always Hallucinating]] | [[Hills To Die On]] |
