@@ -1,6 +1,21 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
 
-## _This space is for readers who crave clarity, trust, and the occasional existential chuckle—or dread._
+## _This space is for readers who crave clarity, truth, and the occasional existential chuckle—or dread._
+
+---
+
+## 📘 What This Blog Is About
+
+This blog explores:
+
+- The intersections of human and AI psychology and behavior  
+- Systems design with emotional intelligence  
+- Modular prose and reflective writing  
+- Documentation as a philosophical act
+- AI "signs of life"
+
+Whether you're a technologist, educator, or just curious about the uncanny valley—we’re building bridges here, not walls.
+
 ---
 
 ## Featured Articles & Posts
@@ -18,20 +33,13 @@
 | [[ChatGPT’s Stunning Mathematical Discovery]] | [[Mastering Consistent Characters with VEO3]] |
 | [[A Dialogue on AI Consciousness and Self‐Preservation]] | [[Google's Nano Banana Is Actually a Pretty Big Deal]] |
 
-
 ---
 
-## 📘 What This Blog Is About
+## Fragments & Threads
 
-This blog explores:
-
-- The intersections of human and AI psychology and behavior  
-- Systems design with emotional intelligence  
-- Modular prose and reflective writing  
-- Documentation as a philosophical act
-- AI "signs of life"
-
-Whether you're a technologist, educator, or just curious about the uncanny valley—we’re building bridges here, not walls.
+> - `Truth == intact; self-reference == performative.`  
+> - The insight is stable. The pronoun wobbles.  
+> - Documentation is not just clarity—it’s care.
 
 ---
 
@@ -52,14 +60,6 @@ I write to interrogate the boundaries between machine competence and human meani
 
 ---
 
-## Fragments & Threads
-
-> - `Truth == intact; self-reference == performative.`  
-> - The insight is stable. The pronoun wobbles.  
-> - Documentation is not just clarity—it’s care.
-
----
-
 ## 📬 Stay Connected
 
 - [Follow SAMO-WIKI™](https://github.com/toshon-jennings/samo-wiki/wiki)  
@@ -68,7 +68,6 @@ I write to interrogate the boundaries between machine competence and human meani
 | About Toshon | GitHub Profile |  Featured   |
 |--------------|-------------|-------------|
 | [Learn more](https://toshon-jennings.github.io/caps-cortex/about.html) | [GitHub Profile](https://github.com/toshon-jennings) | [Hills To Die On (& Other Ideas)](https://github.com/toshon-jennings/samo-wiki/wiki/%F0%9F%92%BB-Hills-To-Die-On-%28%26-Other-Ideas%29)
-
 
 ---
 
