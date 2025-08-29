@@ -1,3 +1,5 @@
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+
 `Toshon Jennings, 8/26/2025`
 
 ### _I asked Concord, one of my custom GPTs, to explain Agent Mode:_
