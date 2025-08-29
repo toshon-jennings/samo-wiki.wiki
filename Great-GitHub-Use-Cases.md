@@ -1,4 +1,5 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+`Toshon Jennings, mid-August 2025`
 
 Recently, I began using GitHub as my personal-professional cockpit. By reinventing the way I use GitHub, I've been able to become much more organized and focused on work getting work done instead of constantly reorienting myself and consistently managing multiple projects via notes, open tabs, OneTab and Stackable lists, and memory. 
 
