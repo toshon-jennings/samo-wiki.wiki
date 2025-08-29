@@ -1,3 +1,5 @@
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+
 Recently, I began using GitHub as my personal-professional cockpit. By reinventing the way I use GitHub, I've been able to become much more organized and focused on work getting work done instead of constantly reorienting myself and consistently managing multiple projects via notes, open tabs, OneTab and Stackable lists, and memory. 
 
 I'm not always trying to remember what I'm doing. One of the things I started doing was keeping a journal here, just to help keep me on track. I am completely unable to only focus on a single project at a time; I've tried, and it does not work. I can put 12 or more hours _into_ a single project at a given time, but I am sure to have something cooking on the back burner.
