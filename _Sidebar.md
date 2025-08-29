@@ -10,16 +10,13 @@
 ## [[💻 Hills To Die On (& Other Ideas)]]
 
 ### [[📰 Posts]]
- - [[Always Hallucinating]]
- - [[Hills To Die On]]
- - [[Great GitHub Use Cases]]
- - [[AI’s New Superpower—Knowing Its Limits]]
- - [[A Brief History of SAMO‐WIKI™]]
- - [[ChatGPT “Agent Mode” — A Clear, Non‐Hype Explainer]]
- - [[ChatGPT’s Stunning Mathematical Discovery]]
- - [[Mastering Consistent Characters with VEO3]]
- - [[A Dialogue on AI Consciousness and Self‐Preservation]]
- - [[Google's Nano Banana Is Actually a Pretty Big Deal]]
+| Articles | Posts |
+|----------|-------|
+| [[Always Hallucinating]] | [[Hills To Die On]] |
+| [[Great GitHub Use Cases]] | [[AI's New Superpower—Knowing Its Limits]] |
+| [[A Brief History of SAMO‐WIKI™]] | [[ChatGPT "Agent Mode" — A Clear, Non‐Hype Explainer]] |
+| [[ChatGPT's Stunning Mathematical Discovery]] | [[Mastering Consistent Characters with VEO3]] |
+| [[A Dialogue on AI Consciousness and Self‐Preservation]] | [[Google's Nano Banana Is Actually a Pretty Big Deal]] |
 
 ***
 
