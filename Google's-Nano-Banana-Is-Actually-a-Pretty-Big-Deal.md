@@ -13,7 +13,7 @@ Unlike other AI image tools that spit out random results, Nano Banana gives you 
 
 The real breakthrough isn't just what it can do—it's how *accessible* it is. You can access this for free through Google AI Studio, and it costs roughly 4 cents per image. That's not a typo.
 
-## Real-World Applications That Actually Matter
+## Real-World Applications
 
 **Marketers:** Create amazing ads by dropping your products into any scene imaginable (the economic implications of this are truly mind-blowing). No more expensive photoshoots or hiring designers for every campaign variation.
 
