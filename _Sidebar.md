@@ -70,7 +70,7 @@
 [Claude](https://claude.ai/new) | [ChatGPT](https://chatgpt.com) | [Copilot](https://copilot.microsoft.com) | [Gemini](https://gemini.google.com/) | [AI Studio](https://aistudio.google.com) | [Nano Banana](https://nanobanana.ai/generator) | [NB Preview @ AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-image-preview) | [Mistral](https://console.mistral.ai/home) | [NotebookLM](https://notebooklm.google.com) | [Laxis](https://app.laxis.tech/) | [Canva AI](https://www.canva.com/ai)
 
 **Automation & App Building:**
-[AppSheet](https://www.appsheet.com/home) | [AppSheet Templates](https://www.appsheet.com/templates) | [Opal](https://opal.withgoogle.com/?mode=canvas) | [Gemini Apps](https://aistudio.google.com/apps)
+[AppSheet](https://www.appsheet.com/home) | [AppSheet Templates](https://www.appsheet.com/templates) | [Opal](https://opal.withgoogle.com/?mode=canvas) | [Gemini Apps](https://aistudio.google.com/apps) | [Genspark](https://www.genspark.ai/)
 
 **Custom Web Apps:**
 [YouTube Summarizer](https://opal.withgoogle.com/?flow=drive:/1f-6cJujcEL4JpQjkjK_38NjO2maB0tsP&mode=canvas)
