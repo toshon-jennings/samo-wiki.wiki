@@ -43,6 +43,6 @@ The key insight? Think of this as a **creative collaborator with near-infinite w
 
 We're witnessing one of those rare moments when powerful technology becomes democratically accessible. The question isn't whether AI will transform visual content creation—it's whether you'll be ahead of the curve or playing catch-up.
 
-The competitive advantage window is open today, but tomorrow soon comes. The time to start building is now.
+The competitive advantage window is open today, but tomorrow soon comes. The time to start building is NOW.
 
 ---
