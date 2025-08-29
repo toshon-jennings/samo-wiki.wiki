@@ -1,3 +1,5 @@
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+
 ### _Early adopters have a massive competitive advantage right now._
 
 Google just dropped something that feels like magic: **Nano Banana** (officially Gemini 2.5 Flash Image). Think of it as Photoshop powered by AI that understands exactly what you want to create—no design skills required.
