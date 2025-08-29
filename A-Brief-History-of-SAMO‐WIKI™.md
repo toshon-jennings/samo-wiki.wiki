@@ -1,4 +1,4 @@
-![samo-wiki-12.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-12.png)
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
 ---
 SAMO-WIKI was born somewhat accidentally; at least, it was unknowingly conceived somewhere in the recesses of my mind, if it planned itself somehow.
 
