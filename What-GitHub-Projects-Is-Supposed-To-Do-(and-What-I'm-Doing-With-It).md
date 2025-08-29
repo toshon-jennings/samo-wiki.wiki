@@ -1,3 +1,5 @@
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+
 **_I want to apply a novel approach to GitHub's "other tabs" to complement what I've done with GitHub Wiki._**
 
 ---
