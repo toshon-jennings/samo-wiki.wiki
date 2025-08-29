@@ -10,7 +10,8 @@ ________________________________________________________________________________
 > - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
 > - [ ] Revisit Trello and compare to ClickUp
 > - [ ] Get CRTA email back online
-> - [ ] Investigate Genspark
+> - [ ] Investigate [Genspark](https://www.genspark.ai/)
+> - [ ] Build out Projects to complement Wiki (cf. Claude [conversation](https://claude.ai/chat/f1b6c011-d49c-4472-a4f4-aa42ae9d8e9a))
 
 I ended up on a wide detour this evening exploring Nano Banana. I ended up writing about it. 
 
@@ -18,14 +19,16 @@ I worked on the cover for HTBAS, and honestly I think I got better results from 
 
 I have not invested as much time in ClickUp as I thought today, but I will after this. I have been in it, though, adding to it and using it. I just wanted some free time to explore.
 
-[Genspark](https://www.genspark.ai/) seems interesting.
+Genspark seems interesting.
 
-I want to use the Projects function in conjunction with the Wiki (cf. [
-
+I want to use the Projects function in conjunction with the Wiki (cf. [[What GitHub Projects Is Meant To Do (and What I'm Doing With It)]]), as well as other GitHub functions.
 
 ### 🕡 6:31 AM EST
   
-(Cf. checklist)
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile
+> - [ ] Devise scheme for managing ongoing and new projects and their platforms automatically (management includes scheduling)—**a personal CTC system**
+> - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
+> - [ ] Revisit Trello and compare to ClickUp
 
 I'm getting ready to head to the school. I want to get all three of my rooms straightened up today, if I'm able. The elementary room will be the easiest. I may not get to my classroom today, if I'm being honest. Or, maybe I will save my office until tomorrow. It's really hard to work in there right now, though. It's just too chaotic for my brain.
 
