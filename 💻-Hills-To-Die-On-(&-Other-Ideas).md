@@ -19,7 +19,7 @@ Whether you're a technologist, educator, or just curious about the uncanny valle
 ---
 
 ## Featured Articles & Posts
-[[Always Hallucinating]] | [[Hills To Die On]] | [[Great GitHub Use Cases]] | [[AI’s New Superpower—Knowing Its Limits]]
+[[Always Hallucinating]] • [[Hills To Die On]] • [[Great GitHub Use Cases]] • [[AI’s New Superpower—Knowing Its Limits]]
 
 ---
 
