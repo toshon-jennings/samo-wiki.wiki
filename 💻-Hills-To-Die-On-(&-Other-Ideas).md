@@ -1,6 +1,6 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
 
-## _`This space is for readers who crave clarity, trust, and the occasional existential chuckle—or dread.`_
+## _This space is for readers who crave clarity, trust, and the occasional existential chuckle—or dread._
 ---
 
 ## Featured Articles & Posts
