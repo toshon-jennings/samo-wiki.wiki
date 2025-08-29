@@ -34,7 +34,7 @@ GitHub Projects takes the project management layer and weaves it directly into w
 
 ---
 
-## _My proposition to democratize Projects_
+## _My proposition to democratize Projects:_
 
 Not everyone codes, and won't find value with that implementation, as useful as it is. I think the platform itself offers value far beyond storing and developing code, though, and that everyone can enjoy the same benefits as developers within a work (i.e., _project-management_, context. 
 
