@@ -1,5 +1,5 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
-`Toshon Jennings, 8/
+`Toshon Jennings, mid-August 2025`
 
 <h2><em>Is hallucination baked into LLMs?</em></h2>
 
