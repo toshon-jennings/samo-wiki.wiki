@@ -1,3 +1,5 @@
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+
 `Toshon Jennings, 8/25/2025, Written using YouTube Summarizer built with Opal`
 
 <details>
