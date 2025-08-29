@@ -1,6 +1,8 @@
-*Why early adopters have a massive competitive advantage right now*
+### _Early adopters have a massive competitive advantage right now._
 
 Google just dropped something that feels like magic: **Nano Banana** (officially Gemini 2.5 Flash Image). Think of it as Photoshop powered by AI that understands exactly what you want to create—no design skills required.
+
+---
 
 ## Why This Is Different
 
