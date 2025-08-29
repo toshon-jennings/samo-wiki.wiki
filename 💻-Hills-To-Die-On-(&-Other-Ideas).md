@@ -63,8 +63,7 @@ I write to interrogate the boundaries between machine competence and human meani
 
 ## 📬 Stay Connected
 
-- [Follow SAMO-WIKI™](https://github.com/toshon-jennings/samo-wiki/wiki)  
-- [Reach out with questions or reflections](#)
+[Follow SAMO-WIKI™](https://github.com/toshon-jennings/samo-wiki/wiki) • [Reach out with questions or reflections](#)
 
 | About Toshon | GitHub Profile |  Featured   |
 |--------------|-------------|-------------|
