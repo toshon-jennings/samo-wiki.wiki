@@ -65,6 +65,9 @@
 **Dev & Coding:**
 [Dillinger](https://dillinger.io) | [CodePen](https://codepen.io) | [Bitbucket](https://bitbucket.org/toshon-tech/workspace/overview/) | [CodeSandbox](https://codesandbox.io/dashboard/recent) | [VSCode](https://vscode.dev/) | [Python Online](https://pythononline.net/) | [Codeanywhere](https://app.codeanywhere.com/)
 
+**AI:**
+[Claude](https://claude.ai/new) | [ChatGPT](https://chatgpt.com) | [Copilot](https://copilot.microsoft.com) | [Gemini](https://gemini.google.com/) | [AI Studio](https://aistudio.google.com) | [Nano Banana](https://nanobanana.ai/generator) | [NB Preview @ AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-image-preview) | [Mistral](https://console.mistral.ai/home) | [NotebookLM](https://notebooklm.google.com) | [Laxis](https://app.laxis.tech/) | [Canva AI](https://www.canva.com/ai)
+
 **Automation & App Building:**
 [AppSheet](https://www.appsheet.com/home) | [AppSheet Templates](https://www.appsheet.com/templates) | [Opal](https://opal.withgoogle.com/?mode=canvas)
 
@@ -79,9 +82,6 @@
 
 **Website Widgets:**
 [Elfsight](https://dash.elfsight.com/apps/ai-chatbot)
-
-**AI:**
-[Claude](https://claude.ai/new) | [ChatGPT](https://chatgpt.com) | [Copilot](https://copilot.microsoft.com) | [Gemini](https://gemini.google.com/) | [AI Studio](https://aistudio.google.com) | [Nano Banana](https://nanobanana.ai/generator) | [NB Preview @ AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-image-preview) | [Mistral](https://console.mistral.ai/home) | [NotebookLM](https://notebooklm.google.com) | [Laxis](https://app.laxis.tech/) | [Canva AI](https://www.canva.com/ai)
 
 ***
 
