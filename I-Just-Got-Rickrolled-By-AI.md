@@ -1,4 +1,7 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+`Toshon Jennings, 8/30/2025`
+
+---
 
 I'm using [Bolt]() to build a web app and I want to be able to embed videos: 
 
