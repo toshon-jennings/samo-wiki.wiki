@@ -1,3 +1,4 @@
+
 As I work on revolutionizing my implementation of GitHub, I have expanded into the Projects page so that I don't have to follow all of my planning using my Journal, which is where I'd really like to put short term "To Do" items to help keep me on track throughout the day.
 
 I'm sitting here, staring at GitHub Projects' date filter options: "Past 7 days," "Past 30 days," "Past year." Past, past, past.
@@ -11,3 +12,7 @@ Look, I get it. GitHub Projects emerged from software development workflows wher
 The platform does certain things brilliantly—the integration with issues and PRs, the automation capabilities, the multiple view types. Credit where it's due. But building a project management tool that can filter "Past 7 days" but not "Next 7 days" is like building a car with a rearview mirror but no windshield.
 
 I'll max out what GitHub Projects can do, because I'm stubborn like that. But if I'm forced to manually tag items with "This Week" like it's 1995, I will be forced to just build something better. At least I'd include the revolutionary feature of... looking at tomorrow.
+
+---
+
+ _[Forward-looking date filters Discussion](https://github.com/orgs/community/discussions/171727)_
