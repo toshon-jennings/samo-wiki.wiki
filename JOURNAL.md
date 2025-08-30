@@ -401,7 +401,6 @@ TCS: I've achieved a nice design template (style, tone, technique) for the newsl
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-14-2025**
-![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ### 🕖 7:01 AM EST
 I'm going to see how writing in the morning helps.
