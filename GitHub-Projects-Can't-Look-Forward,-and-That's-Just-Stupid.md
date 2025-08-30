@@ -13,7 +13,7 @@ Look, I get it. GitHub Projects emerged from software development workflows wher
 
 The platform does certain things brilliantly—the integration with issues and PRs, the automation capabilities, the multiple view types. Credit where it's due. But building a project management tool that can filter "Past 7 days" but not "Next 7 days" is like building a car with a rearview mirror but no windshield.
 
-I'll max out what GitHub Projects can do, because I'm stubborn like that. But if I'm forced to manually tag items with "This Week" like it's 1995, I will be forced to just build something better. At least I'd include the revolutionary feature of... looking at tomorrow.
+I'll max out what GitHub Projects can do, because I'm stubborn like that. But if I'm forced to manually tag items with "This Week" like it's 1995, I'll be forced to build something better. At least I'd include the revolutionary feature of... looking at tomorrow.
 
 ---
 
