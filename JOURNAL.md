@@ -229,7 +229,6 @@ Still waiting for DNS resolution for CRTA, but it's underway. I am leery about w
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) 
 
 ## **Thursday, 8-21-2025**
-![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ### 🕡 6:31 PM EST
 
