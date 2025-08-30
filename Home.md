@@ -46,7 +46,7 @@
 #### QUICK LINKS
 
 > Everything you need to navigate this repo is on this page. The **Quick Links** menu contains all the primary/featured pages.
-> - Generally, the top portion of the Quick Links menu is for visitors, and the lower half is for me (feel free to peruse as you please, however).
+> - Generally, the top portion of the Quick Links menu is for visitors (blue section headings), and the lower half is for me; feel free to peruse as you please, however.
 > - **Recommended Complements** are tools that I'm already using and suggest you use to improve organization and boost productivity.
 
 #### ROUTES
