@@ -75,5 +75,3 @@
 ---
 
 ### Thank you for experiencing SAMO-WIKI™
-
-![samo-wiki-15.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-15.png)
