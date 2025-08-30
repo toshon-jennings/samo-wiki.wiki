@@ -11,7 +11,7 @@ But what about NEXT week? What about a deadlines breathing down my neck tomorrow
 
 **This is poor design, full stop.** Not just an oversight—it's a fundamental misunderstanding of how humans plan work. Every single project management tool from Trello to Notion to a paper calendar understands that people need to see what's coming, not just what's gone. The exclusion of forward-looking date filters in a tool designed for project planning is genuinely astonishing.
 
-Am I just missing something? Help me, please.
+Am I just missing something? Somebody help me, please.
 
 Look, I get it. GitHub Projects emerged from software development workflows where sprints and milestones rule. Devs think in two-week cycles, not rolling seven-day windows. But GitHub's own documentation talks about Projects being "adaptable" and "flexible" for any workflow. How flexible is a calendar that only looks backward?
 
