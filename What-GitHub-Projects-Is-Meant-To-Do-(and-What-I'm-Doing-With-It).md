@@ -72,3 +72,9 @@ This is not just democratizing tools; it's potentially democratizing, and benefi
 
 There is no steeper learning curve than overcoming a mental model.
 
+---
+
+**ADDENDUM:** THERE IS NO WAY TO FILTER BY FORWARD-LOOKING DATES! 
+
+* [[GitHub Projects Can't Look Forward, and That's Just Stupid]]
+* I've submitted this for discussion and review [here](https://github.com/orgs/community/discussions/171727).
