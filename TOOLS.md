@@ -81,6 +81,6 @@ For outreach, community engagement, and internal messaging.
 - **Typeform / Tally** — Interactive forms and feedback
 
 ---
-[[RESOURCES]]
+[[RESOURCES]] | [[Tool Taxonomy]]
 
 ---
