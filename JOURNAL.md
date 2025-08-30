@@ -72,6 +72,7 @@ I lost last night's entry; I must have fallen asleep before saving, and it went 
 I'm having limited success creating the types of comic book covers that I want using ChatGPT, but more success when I use it on the phone. The editing capabilities don't even compare.
 
 ---
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) 
 
 ## **Wednesday, 8-27-2025**
 ### 🕘 9:04 AM EST
@@ -101,8 +102,10 @@ I'm thinking of removing the Martian character from AFC. I think trying to juggl
 I am almost ready to say that SAMO-WIKI is no longer under construction. I can't wait until I'm able to embed videos and docs. That's going to be really nice.
 
 ---
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) 
 
 ## **Sunday, 8-24-2025**
+
 ### 🕖 7:05 PM EST
   
 > - [x] Update [Capsington™](https://dash.elfsight.com/apps/ai-chatbot) to engage with new [About](https://toshon-jennings.github.io/caps-cortex/about.html) site
@@ -140,7 +143,11 @@ I am satisfied to begin moving forward with SAMO-WIKI v2, even though I'm still 
 [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) is coming together nicely! I'm now treating it as a site within the overall CAps site to create a boundary; however, I like the proximity because at the moment CAps is the "flagship" product, so-to-speak. I am eager to get SysAudit in the game, though, and it's technically ready to go.
 
 ---
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) 
+
 ## **Saturday, 8-23-2025**
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
 ### 🕤 9:47 PM EST
   
 > - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
@@ -217,8 +224,10 @@ Still waiting for DNS resolution for CRTA, but it's underway. I am leery about w
 - [ ] Open AFC for revision
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) 
 
 ## **Thursday, 8-21-2025**
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ### 🕡 6:31 PM EST
 
@@ -236,7 +245,7 @@ I've made measurable progress on the school office. There's still nothing going 
 I've designed a new About Toshon page. I was inspired by the Windows Lenovo Vantage app. I like it and it's much more interesting, but somehow feels less "clean." Maybe I should give ChatGPT or Mistral a go at it.
 
 ***
-
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) 
 
 ## **Sunday, 8-17-2025**
 
@@ -269,6 +278,7 @@ I think it was a good move and I'm interested to see if people are using GitHub 
 I haven't touched the To Do list yet, but I am just putting this here as a reminder of how useful GitHub is becoming as an an online activity hub. I redid the way I'm using the sidebar, which is now my primary nav hub for projects, tools/resources, etc. This works better for all of my personal-professional stuff, although I do think that Stackable is still better for the day job, which is moving more like a factory line. The personal-professional environment is much more of an artisan's shop.
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-16-2025**
 
@@ -286,6 +296,7 @@ I have to read more about them. Mermaid built me this nice org chart for my Boar
 [![board-chart.png](https://github.com/toshon-jennings/DoubleCapsCorrect/blob/main/images/board-chart.png)](https://mermaid.live/edit)
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-16-2025**
 
@@ -315,12 +326,15 @@ Why am I not saving various designs produced by Claude on Codepen (or somewhere)
 ***
 
 ## **8-15-2025**
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
 ### 🕕 6:12 PM EST
 I started a new entry for this date because the first one is getting too long. I've had an extremely busy day, so it's wonder that I'm able to update this so frequently.
 
 I kinda noticed this before, but Microsoft Copilot is really good at making logos if you can halfway tell it what you want. I haven't tried logo generation on Claude; I don't even know if it's possible, actually. I'll test and see.
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-15-2025**
 ### 🕗 8:24 AM EST
@@ -334,6 +348,7 @@ TCS: I've achieved a nice design template (style, tone, technique) for the newsl
 I'm having Claude restyle the CRTA website. I may have to host it somewhere besides GitHub for more control over the page. I may just set up a web server, although I'm not sure what that will do to my bill.
 
 ### 🕦 11:34 AM EST
+
 I had the idea to see something that invoked standing in a subway station watching trains go back and forth on the CRTA site. 
 
 > **Three Different Trains:**
@@ -392,8 +407,11 @@ Right now, the design does not feature any "trains" stopping.
 > Should I implement this enhanced station experience? It's going to make the effect so much more immersive and meaningful!
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-14-2025**
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
 ### 🕖 7:01 AM EST
 I'm going to see how writing in the morning helps.
 
@@ -409,7 +427,11 @@ Love,
 
 Me
 
+---
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
 ## **8-11-2025**
+
 * I still have not gotten Something onto KDP yet, but I'm still doing reads. Once I do a read with no changes, it is ready.
 
 * I've started using PageEdit, which gives me a single screen with the editor, console, and a preview. I went from Visual Studio Code, which I actually love, to Notepad++ because the simplicity just works better for my workflow somehow. PageEdit may be a nice balance, especially with the console. I'll see if it fits in anywhere and maybe update later.
@@ -423,8 +445,10 @@ Me
 * I'm still working with Opus to build my flipbook solution. It's maybe 65-70% there, but it's coming along.
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-10-2025**
+
 Instead of an article, I took those experiences with Claude and AI Studio and wrote an essay. I've packaged it as a book and plan to push it on Amazon for now (on-demand). 
 
 I began building a service to easily convert PDFs to EPUB or flipbook. It's going okay; I don't expect success tonight, but I'll be working on that for the next day or so.
@@ -432,8 +456,10 @@ I began building a service to easily convert PDFs to EPUB or flipbook. It's goin
 Due to IP concerns, I won't put the essay-book here yet. I'm pretty happy with the results, especially for an unplanned project.
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-08-2025**
+
 I had a most interesting day re. my AI interactions—particularly, AI Studio and Claude (both Sonnet and Opus). I don't want to overwhelm this page, so I'll create a page [here](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Claude's-Curious-Confession) and [here](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Google-AI-Studio's-Moment-of-Clarity) for posterity. These were surprising and enlightening experiences.
 
 SysAudit as a Python script is fully functional (the "base model"); next steps are a three-pronged distribution approach, focused on three audiences:
@@ -464,8 +490,10 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 <p><strong>Benefit:</strong> Process familiarity</p>
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-07-2025**
+
 Two consecutive days—nice!
 
 With the help of Claude Sonnet, primarily, I've built a script that will give me simple system info that I want when configuring a new laptop for myself—namely, installed apps, development environments, etc. I don't want to have to wade through an unwieldy terminal output to get it. Even a tool like Speccy, which I love, is more than I want to go through to get this information. I tried to find something because I can't imagine that it hasn't been built already; but, I didn't find it, so I created it. I'll link it here after I move it to GitHub.
@@ -477,8 +505,10 @@ Re. "SysAudit™", I plan to create a Windows .exe tonight; it displays beautifu
 * After I decided on my cross-platform approach, I discussed my thoughts with Claude, who has written "[Creating Cross-Platform Executables Guide](https://github.com/toshon-jennings/caps-cortex/wiki/Creating-Cross-Platform-Executables-Guide)"
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-06-2025**
+
 I have to do better with this journal. It could really help me eyeball my projects better.
 
 ### What I've been working on the past few days:
@@ -490,6 +520,7 @@ I have to do better with this journal. It could really help me eyeball my projec
 * **New Tools:** [Formspree](https://formspree.io/projects/2797805922934586864/overview) | [FlipHTML5](https://fliphtml5.com/login.php?backurl=/dashboard/publications) | [Dyad](https://github.com/dyad-sh/dyad) (free, local, open-source AI app builder) | [Cursor](https://docs.cursor.com/en/welcome) | [CodeSandbox](https://codesandbox.io/dashboard/recent) | **[Lovable](https://lovable.dev/)** (which may be worth investing in)
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **8-02-2025**
 I'm not even gonna lie here; I forgot I was keeping this journal. There have been several updates in the past few days, but  I don't know where to begin with it. I'm not sure I recall it all.
@@ -499,6 +530,7 @@ I had to invest in a Claude subscription today. Sonnet 4 has been such a boon th
 **Random Note:** I had a wonderful interaction today. There was a little boy of 4 named Nasir who went to work with his dad today at the neighborhood shoe repair shop. As I was waking down the street he pointed at me in the way that I point to people and said, "You're cool. And you're handsome." I struck up a conversation with him and the shopkeeper, and went inside to meet his dad. It made my day and I won't soon forget it.
 
 ***
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **7-29-2025**
 I wish I had thought of this when I began this project, but such is life. I am nearly a week into this random project which has become my main online base of operations.
