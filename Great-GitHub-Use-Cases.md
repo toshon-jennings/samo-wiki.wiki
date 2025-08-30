@@ -34,7 +34,7 @@ I curated a short list of the ones that I think are great examples of democratiz
 
 ---
 
-_**Copilot's response, with examples of each that I've included in case you're curious:**_
+_**Copilot's response (amended with the Oxford comma), with examples of each that I've included in case you're curious:**_
 
 > # 🌟 Unique Ways People Use GitHub
 >
@@ -42,7 +42,7 @@ _**Copilot's response, with examples of each that I've included in case you're c
 >
 > ---
 >
-> ## 🧠 Writing, Storytelling & Essays
+> ## 🧠 Writing, Storytelling, & Essays
 >
 > - **[GPTAuthor](https://github.com/dylanhogg/gptauthor)** — AI-powered story generator for multi-chapter fiction.
 > - **[Creative Writers Toolkit](https://github.com/christiandarkin/Creative-Writers-Toolkit)** — GPT-based planning for scenes, characters, and arcs.
@@ -50,14 +50,14 @@ _**Copilot's response, with examples of each that I've included in case you're c
 >
 > ---
 >
-> ## 📚 Open Textbooks & Educational Publishing
+> ## 📚 Open Textbooks, & Educational Publishing
 >
 > - **[Climate Laboratory Book](https://github.com/brian-rose/ClimateLaboratoryBook)** — JupyterBook for climate science education.
 > - **[BCcampus Open Textbooks](https://github.com/BCcampus/opentextbooks)** — API-powered textbook and review system.
 >
 > ---
 >
-> ## 📰 Blogs, Journalism & Data Transparency
+> ## 📰 Blogs, Journalism, & Data Transparency
 >
 > - **[David’s Blog](https://dfederm.com/creating-a-blog-using-github-pages/)** — Markdown-powered personal blog via GitHub Pages.
 > - **[Awesome Data Journalism](https://github.com/jwyg/awesome-data-journalism)** — Investigative reporting and visual storytelling.
@@ -73,7 +73,7 @@ _**Copilot's response, with examples of each that I've included in case you're c
 >
 > ---
 >
-> ## 🧘 Wellness, Habits & Personal Infrastructure
+> ## 🧘 Wellness, Habits, & Personal Infrastructure
 >
 > - **[Personal Wellness Tracker](https://github.com/DevTyler-NeuroNetxAI/personal-wellness-tracker)** — Tracks mood, nutrition, and sleep.
 > - **[Daily Mood & Habit Tracker](https://github.com/Barontex1000/Daily-Mood-and-Habit-Tracker)** — Firebase-powered wellness dashboard.
@@ -82,7 +82,7 @@ _**Copilot's response, with examples of each that I've included in case you're c
 >
 > ---
 >
-> ## 🎨 Art, Design & Interactive Publishing
+> ## 🎨 Art, Design, & Interactive Publishing
 >
 > - **[Belgo.art](https://github.com/lbstjean/Belgo.art)** — Microsite for Montreal art exhibitions.
 > - **[Angular Art Portfolio](https://github.com/HongVoDev/Angular_art-portfolio)** — Responsive gallery for showcasing artwork.
@@ -92,7 +92,7 @@ _**Copilot's response, with examples of each that I've included in case you're c
 >
 > ---
 >
-> ## 🧬 Research, Medical & Scientific Projects
+> ## 🧬 Research, Medical, & Scientific Projects
 >
 > - **[Medical CT Segmentation](https://github.com/naayem/Medical-CT-Segmentation-DeepLearning)** — Deep learning models for CT scans.
 > - **[Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset)** — Curated pharmaceutical data for research.
@@ -115,7 +115,7 @@ _**Copilot's response, with examples of each that I've included in case you're c
 >
 > ---
 >
-> ## 🧩 SVG Libraries, Prompts & Worldbuilding
+> ## 🧩 SVG Libraries, Prompts, & Worldbuilding
 >
 > - **[JFreeSVG](https://github.com/jfree/jfreesvg)** — Lightweight Java library for SVG generation.
 > - **[SVG Sprite Generator](https://github.com/simprl/svg-icons-sprite-example)** — GitHub Actions-powered icon workflow.
