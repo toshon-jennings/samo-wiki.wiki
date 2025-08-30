@@ -149,7 +149,6 @@ I am satisfied to begin moving forward with SAMO-WIKI v2, even though I'm still 
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) 
 
 ## **Saturday, 8-23-2025**
-![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ### 🕤 9:47 PM EST
   
