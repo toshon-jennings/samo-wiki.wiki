@@ -1,3 +1,5 @@
+![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+---
 
 As I work on revolutionizing my implementation of GitHub, I have expanded into the Projects page so that I don't have to follow all of my planning using my Journal, which is where I'd really like to put short term "To Do" items to help keep me on track throughout the day.
 
