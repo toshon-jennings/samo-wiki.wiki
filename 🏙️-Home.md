@@ -1,9 +1,10 @@
 `ToshonHub Status:` **`✅UP AND RUNNING`**
+
 ***
+# Welcome to SAMO‐WIKI™ (aka ToshonHub)
 
 ![samo-wiki-cover.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-cover.png)
-
-# Welcome to SAMO-WIKI™  (aka ToshonHub)
+ 
 ***
 
 ## 🚆 Express Train
@@ -19,9 +20,9 @@
   - [[A Brief History of SAMO‐WIKI™]] | `Info`
   - [[Always Hallucinating]] | `Post`
   - [[Hills To Die On]] | `Post`
+  - [[A Dialogue on AI Consciousness and Self‐Preservation]] | `Post`
   - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P) | `Resource`
   - [When I Find Myself In the Desert, I Find Myself There](https://toshon.craft.me/m7azoyMlPwVpFL) | `Resource`
-  - [[Mastering Consistent Characters with VEO3]] | `Resource`
 
 </details>
 
@@ -45,7 +46,7 @@
 #### QUICK LINKS
 
 > Everything you need to navigate this repo is on this page. The **Quick Links** menu contains all the primary/featured pages.
-> - Generally, the top portion of the Quick Links menu is for visitors, and the lower half is for me (feel free to peruse as you please, however).
+> - Generally, the top portion of the Quick Links menu is for visitors (blue section headings), and the lower half is for me; feel free to peruse as you please, however.
 > - **Recommended Complements** are tools that I'm already using and suggest you use to improve organization and boost productivity.
 
 #### ROUTES
@@ -56,7 +57,7 @@
 
 > - **GitHub limitation: Only right-click works to open links in new tab**
 > - At some point soon, I will have too many pages and it will be too cumbersome to keep everything in Quick Links; I'll cross that bridge when I get there. Of course, ALL pages will always appear above Quick Links.
-> - I will be using [GitHub Pages](https://docs.github.com/en/pages/quickstart) to build a site, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is a cost-effective (i.e., _free_) and innovative personal knowledge management (PKM) implementation. Also, GitHub is one of the most informative and useful platforms on the web.
+> - I will be using [GitHub Pages](https://docs.github.com/en/pages/quickstart) to build a traditional website, but in the meantime this serves as my hub and an example of a fringe use-case for GitHub that I hope becomes more common. It is a cost-effective (i.e., _free_) and innovative personal knowledge management (PKM) implementation. Also, GitHub is one of the most informative and useful platforms on the web.
 > - [SAMO-WIKI™](https://github.com/toshon-jennings/samo-wiki) is not a code repository.
 
 </details>
@@ -64,7 +65,7 @@
 ---
 
 <details>
-  <summary><h2>🚇 Admin Express</h2></summary>
+  <summary><h2>🚇 Admin Underground</h2></summary>
 
  [CRTA, LLC](https://github.com/toshon-jennings/crta) | [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect) | [[PROJECTS]] | [[TOOLS]] | [[Journal]] | [[Dashboard (Under Construction)]]
 
@@ -75,4 +76,4 @@
 
 ### Thank you for experiencing SAMO-WIKI™
 
-![samo-wiki-19.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-19.png)
+![samo-wiki-15.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-15.png)
