@@ -278,11 +278,6 @@ I think it was a good move and I'm interested to see if people are using GitHub 
 
 I haven't touched the To Do list yet, but I am just putting this here as a reminder of how useful GitHub is becoming as an an online activity hub. I redid the way I'm using the sidebar, which is now my primary nav hub for projects, tools/resources, etc. This works better for all of my personal-professional stuff, although I do think that Stackable is still better for the day job, which is moving more like a factory line. The personal-professional environment is much more of an artisan's shop.
 
-***
-![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
-
-## **8-16-2025**
-
 ### 🕖 7:04 AM EST
 (Cf. checklist)
 
@@ -325,28 +320,13 @@ I made changes to the [City Lights Jr Tech Academy](https://toshon-jennings.gith
 Why am I not saving various designs produced by Claude on Codepen (or somewhere)? I do have them in the chats, but who wants to go back fishing through them to look for this or that when I could just make my life easier by saving it on Codepen.
 
 ***
-
-## **8-15-2025**
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+## **8-15-2025**
 
 ### 🕕 6:12 PM EST
 I started a new entry for this date because the first one is getting too long. I've had an extremely busy day, so it's wonder that I'm able to update this so frequently.
 
 I kinda noticed this before, but Microsoft Copilot is really good at making logos if you can halfway tell it what you want. I haven't tried logo generation on Claude; I don't even know if it's possible, actually. I'll test and see.
-
-***
-![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
-
-## **8-15-2025**
-### 🕗 8:24 AM EST
-Whimsical's back on the menu, boys.
-
-They have made some pretty nice updates, so I'm going to spend some time there this weekend. I went there to retrieve "Use Chrome Like an OS" and read the update modal. It gave me much better feelings than when I popped back into Notion a little while ago, although I still doubt that it can come close to what I'd want to get out of it when compared to Notion. I'll see.
-
-TCS: I've achieved a nice design template (style, tone, technique) for the newsletter. I am about to build a chatbot in a Gmail sidebar. I'll update about my success or failure later.
-
-### 🕥 10:50 AM EST
-I'm having Claude restyle the CRTA website. I may have to host it somewhere besides GitHub for more control over the page. I may just set up a web server, although I'm not sure what that will do to my bill.
 
 ### 🕦 11:34 AM EST
 
@@ -406,6 +386,16 @@ Right now, the design does not feature any "trains" stopping.
 > This would make your header feel like you're literally standing in a tech career "station" watching different pathway opportunities arrive, pause (giving students time to decide), and then depart toward their destinations!
 > 
 > Should I implement this enhanced station experience? It's going to make the effect so much more immersive and meaningful!
+
+### 🕥 10:50 AM EST
+I'm having Claude restyle the CRTA website. I may have to host it somewhere besides GitHub for more control over the page. I may just set up a web server, although I'm not sure what that will do to my bill.
+
+### 🕗 8:24 AM EST
+Whimsical's back on the menu, boys.
+
+They have made some pretty nice updates, so I'm going to spend some time there this weekend. I went there to retrieve "Use Chrome Like an OS" and read the update modal. It gave me much better feelings than when I popped back into Notion a little while ago, although I still doubt that it can come close to what I'd want to get out of it when compared to Notion. I'll see.
+
+TCS: I've achieved a nice design template (style, tone, technique) for the newsletter. I am about to build a chatbot in a Gmail sidebar. I'll update about my success or failure later.
 
 ***
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
