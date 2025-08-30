@@ -7,6 +7,24 @@ ________________________________________________________________________________
 
 ## **Saturday, 8-30-2025**
 
+### 🕓 4:28 PM EST
+
+> - [ ] Build codename WikiForge
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
+> - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
+> - [ ] Revisit Trello and compare to ClickUp
+> - [ ] Get CRTA email back online
+> - [ ] Investigate [Genspark](https://www.genspark.ai/)
+> - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
+> - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
+
+
+As I write, Bolt is doing it's thing. I'm building WikiForge because I just don't want to wait. I think I will continue to see what I can learn from the GitHub platform, though, so that I can continue to address pain points. I am having mixed results with Bolt, but mostly positive. I pretty quickly had to upgrade from the free plan to get anything of value from it—"money makin' money."
+
+I had to create a Supabase account for WikiForge.
+
+I have yet to find an AI image tool that I am happy about. I am on the lookout for one, and people are always raving; then you use the thing and it's like, "WTF." My prompts must be too demanding or something.
+
 ### 🕠 9:50 AM EST
 
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
