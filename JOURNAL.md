@@ -7,6 +7,21 @@ ________________________________________________________________________________
 
 ## **Saturday, 8-30-2025**
 
+### 🕠 9:50 AM EST
+
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
+> - [x] Devise scheme for managing ongoing and new projects and their platforms automatically (management includes scheduling)—**a personal CTC system** (**GitHub Projects**?)
+> - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
+> - [ ] Revisit Trello and compare to ClickUp
+> - [ ] Get CRTA email back online
+> - [ ] Investigate [Genspark](https://www.genspark.ai/)
+> - [x] Build out Projects to complement Wiki (cf. [Claude conversation](https://claude.ai/chat/f1b6c011-d49c-4472-a4f4-aa42ae9d8e9a))
+> - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
+
+I'm building out **Projects** to accompany ToshonHub, and it's going okay. There is one very stupid issue that I've discovered, though. I wrote about it [here](https://github.com/toshon-jennings/samo-wiki/wiki/GitHub-Projects-Can%27t-Look-Forward%2C-and-That%27s-Just-Stupid) and I've submitted this for discussion and review [here](https://github.com/orgs/community/discussions/171727). I cannot believe they don't offer a forward-looking feature on a site built for project management. I keep thinking that I absolutely must be missing something. If I am, Claude Sonnet is also missing it.
+
+I will continue to try and max-out the benefits of Projects for this implementation, but I don't think it will be sustainable. I am more and more motivated to build a better version. I'd also like to embed videos, docs (including spreadsheets, etc.), and more, so I think that's inevitable. For now, though, Projects will do. 
+
 ### 🕠 5:40 AM EST
 
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
