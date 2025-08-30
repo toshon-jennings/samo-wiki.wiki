@@ -1,4 +1,6 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
+`Toshon Jennings, 8/30/2025`
+
 ---
 
 As I work on revolutionizing the way I use GitHub, I have expanded into **Projects** so that I don't have to follow all of my planning using my Journal, which is where I'd really like to put short term "To Do" items to help keep me on track throughout the day.
