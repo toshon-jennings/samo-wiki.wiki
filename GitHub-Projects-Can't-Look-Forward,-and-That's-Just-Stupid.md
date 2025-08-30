@@ -15,4 +15,4 @@ I'll max out what GitHub Projects can do, because I'm stubborn like that. But if
 
 ---
 
- _[Forward-looking date filters Discussion](https://github.com/orgs/community/discussions/171727)_
+I've submitted this for discussion: _[Forward-looking date filters Discussion](https://github.com/orgs/community/discussions/171727)_
