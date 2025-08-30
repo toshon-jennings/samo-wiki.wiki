@@ -17,6 +17,9 @@ ________________________________________________________________________________
 > - [ ] Build out Projects to complement Wiki (cf. [Claude conversation](https://claude.ai/chat/f1b6c011-d49c-4472-a4f4-aa42ae9d8e9a))
 > - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
 
+---
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) 
+
 ## **Thursday, 8-28-2025**
 
 ### 🕥 10:56 PM EST
