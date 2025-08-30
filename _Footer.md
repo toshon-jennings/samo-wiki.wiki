@@ -1,4 +1,4 @@
-![samo-wiki-cover.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-cover.png)
+![30th-st-graphic.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-graphic.png)
 
 ---
 
