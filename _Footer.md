@@ -1,3 +1,5 @@
+![samo-wiki-cover.png](https://github.com/toshon-jennings/samo-wiki/blob/main/samo-wiki-cover.png)
+
 ---
 
 _**The purpose of this project is threefold:**_
