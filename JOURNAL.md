@@ -1,12 +1,13 @@
 <!-- 🕐 1:00  🕜 1:30  🕑 2:00  🕝 2:30  🕒 3:00  🕞 3:30  🕓 4:00  🕟 4:30  🕔 5:00  🕠 5:30  🕕 6:00  🕡 6:30  🕖 7:00  🕢 7:30  
-🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | separator:  •  | 
+🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | separator:  •  | strip: ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) | 
 _____________________________________________________________________________________________________________________________________________________ -->
 ![30th-st-graphic.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-graphic.png)
 ---
+<!-- BEGIN BELOW THIS LINE -->
 
-## **Friday, 8-29-2025**
+## **Saturday, 8-30-2025**
 
-### 🕒 3:01 PM EST
+### 🕠 5:40 AM EST
 
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
 > - [ ] Devise scheme for managing ongoing and new projects and their platforms automatically (management includes scheduling)—**a personal CTC system**
@@ -16,6 +17,19 @@ ________________________________________________________________________________
 > - [ ] Investigate [Genspark](https://www.genspark.ai/)
 > - [ ] Build out Projects to complement Wiki (cf. [Claude conversation](https://claude.ai/chat/f1b6c011-d49c-4472-a4f4-aa42ae9d8e9a))
 > - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
+
+I've added images of an imaginary version of 30th St. Station to the journal to help separate days. It's much more jarring to my consciousness and makes reading easier for me. I used [Nano Banana](https://aistudio.google.com/prompts/1GpM4DPN7R74fpW-K0rtAKHAjToXAQEyk) and it worked well, even without a reference image.
+
+I have not learned how to really exploit ClickUp yet, but I'm hoping to make that breakthrough this weekend.
+
+---
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
+## **Friday, 8-29-2025**
+
+### 🕒 3:01 PM EST
+
+(Cf. checklist)
 
 ---
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png) 
