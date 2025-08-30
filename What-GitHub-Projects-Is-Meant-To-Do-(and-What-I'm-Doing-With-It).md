@@ -74,7 +74,7 @@ There is no steeper learning curve than overcoming a mental model.
 
 ---
 
-_**ADDENDUM:** THERE IS NO WAY TO FILTER BY FORWARD-LOOKING DATES!_
-
-* _[[GitHub Projects Can't Look Forward, and That's Just Stupid]]_
-* _I've submitted this for discussion and review [here](https://github.com/orgs/community/discussions/171727)_
+> _**ADDENDUM:** THERE IS NO WAY TO FILTER BY FORWARD-LOOKING DATES!_
+>
+> * _[[GitHub Projects Can't Look Forward, and That's Just Stupid]]_
+> * _I've submitted this for discussion and review [here](https://github.com/orgs/community/discussions/171727)_
