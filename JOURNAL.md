@@ -2,6 +2,8 @@
 🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 | em dash: — | en dash: – | trademark: ™ | copyright: © | registered: ® | separator:  •  | 
 _____________________________________________________________________________________________________________________________________________________ -->
 
+![30th-st-graphic.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-graphic.png)
+
 ## **Friday, 8-29-2025**
 
 ### 🕒 3:01 PM EST
