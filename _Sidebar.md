@@ -43,7 +43,7 @@
 
 [[PROJECTS]] | [[LINKS]] | [[RESOURCES]] | [[TOOLS]] | [[SOCIAL]]
 
-[[Journal]] | [ClickUp Journal](https://app.clickup.com/90132304471/chat/r/2ky4vmjq-793) | [[PORTFOLIO]] 
+[[JOURNAL]] | [ClickUp Journal](https://app.clickup.com/90132304471/chat/r/2ky4vmjq-793) | [[PORTFOLIO]] 
 
 >**Read Later:**
 > - [Steal These Prompts: 4 AI Workflows to Help You Ship Better Products](https://www.reforge.com/blog/steal-these-prompts)
