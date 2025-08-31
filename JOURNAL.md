@@ -20,7 +20,7 @@ ________________________________________________________________________________
 
 I am close to completing WikiForge. It's been an adventure and I've learned a lot about some of the tools I was using, my own tracking/organization habits, etc.:
 
-* ** Although Bolt got me pretty far with the project and the results are relatively satisfactory, I regret the purchase and cancelled my subscription this morning:**
+* **Although Bolt got me pretty far with the project and the results are relatively satisfactory, I regret the purchase and cancelled my subscription this morning:**
 
   - I forgot that I was already paying for Cursor Pro, which would likely have produced equal or better results.
   - When the site was nearly perfect (after just over HALF of my 10 million monthly token were exhausted within 1-2 hours), it just started breaking the site, making changes that I did not ask for, repeatedly making the same error, ignoring explicit istruction for several runs in a row, AND MORE.
