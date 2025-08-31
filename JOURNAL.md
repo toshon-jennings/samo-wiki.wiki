@@ -23,7 +23,7 @@ I am close to completing WikiForge. It's been an adventure and I've learned a lo
 * **Although Bolt got me pretty far with the project and the results are relatively satisfactory, I regret the purchase and cancelled my subscription this morning:**
 
   - I forgot that I was already paying for Cursor Pro, which would likely have produced equal or better results.
-  - When the site was nearly perfect (after just over HALF of my 10 million monthly token were exhausted within 1-2 hours), it just started breaking the site, making changes that I did not ask for, repeatedly making the same error, ignoring explicit istruction for several runs in a row, AND MORE.
+  - When the site was nearly perfect (after just over HALF of my 10 million monthly token were exhausted within 1-2 hours), it just started breaking the site, making changes that I did not ask for, repeatedly making the same error, ignoring explicit istruction for several runs in a row, AND MORE. All the while, a neon link persisted in urging me to upgrade my subscription.
   - I have never been as disappointed with my results, especially since it had actually given me good ones and then just destroyed them for no reason, dwindling my account in what appears to be an intentional push to get me to upgrade (maybe I'm just paranoid, though).
   - Even without direct access to the files, Claude (Sonnet, no less) was able to infer the problems and suggest working solutions:
     * At the first occassion, I copied the error and Claude gave a few suggestions about what might be wrong. I copied Claude's response, fed it to Bolt, and without acknowledging the solution provided, immediately resolved the issue as if magically.
