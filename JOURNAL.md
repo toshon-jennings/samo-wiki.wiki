@@ -27,6 +27,7 @@ I am close to completing WikiForge. It's been an adventure and I've learned a lo
   - I have never been as disappointed with my results, especially since it had actually given me good ones and then just destroyed them for no reason, dwindling my account in what appears to be an intentional push to get me to upgrade (maybe I'm just paranoid, though).
   - Even without direct access to the files, Claude (Sonnet, no less) was able to infer the problems and suggest working solutions.
     * _At the first occassion, I copied the error and Claude gave a few suggestions about what might be wrong. I copied Claude's response, fed it to Bolt, and without acknowledging the solution provided, immediately resolved the issue as if magically._
+  - I see via my [Cursor](https://cursor.com/dashboard?tab=usage) dashboard that when it made an error, I was not charged; that is surprising. The only other time I experienced that was yesterday, actually, with Gemini 2.5/AI Studio. It is a rare event, it seems to me.
   - Did I mention that I was paying for Cursor Pro and had totally forgotten about that? I have yet to be perfectly organized.
 
 I don't want to get ahead of myself, but working with both Claude and Cursor is helping me move through this with minimal hiccups so I may be finished this today (if not, though, I won't be disappointed because I'm maing excellent progress). Cursor did break one of my files, but thank God I had a backup.
