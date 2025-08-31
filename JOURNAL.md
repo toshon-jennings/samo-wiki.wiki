@@ -5,9 +5,9 @@ ________________________________________________________________________________
 ---
 <!-- BEGIN BELOW THIS LINE -->
 
-## **Saturday, 8-30-2025**
+## **Sunday, 8-31-2025**
 
-### 🕓 4:28 PM EST
+### 🕓 9:20 AM EST
 
 > - [ ] Build codename WikiForge
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
@@ -17,6 +17,29 @@ ________________________________________________________________________________
 > - [ ] Investigate [Genspark](https://www.genspark.ai/)
 > - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
 > - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
+
+I am close to completing WikiForge. It's been an adventure and I've learned a lot about some of the tools I was using, my own tracking/organization habits, etc.:
+
+* ### _Although Bolt got me pretty far with the project and the results are relatively satisfactory, I regret the purchase and cancelled my subscription this morning:_
+  - I forgot that I was already paying for Cursor Pro, which would likely have produced equal or better results.
+  - When the site was nearly perfect (after just over HALF of my 10 million monthly token were exhausted within 1-2 hours), it just started breaking the site, making changes that I did not ask for, repeatedly making the same error, ignoring explicit istruction for several runs in a row, AND MORE.
+  - I have never been as disappointed with my results, especially since it had actually given me good ones and then just destroyed them for no reason, dwindling my account in what appears to be an intentional push to get me to upgrade (maybe I'm just paranoid, though).
+  - Even without direct access to the files, Claude (Sonnet, no less) was able to infer the problems and suggest working solutions:
+    * At the first occassion, I copied the error and Claude gave a few suggestions about what might be wrong. I copied Claude's response, fed it to Bolt, and without acknowledging the solution provided, immediately resolved the issue as if magically.
+  - Did I mention that I was paying for Cursor Pro and had totally forgotten about that? I have yet to be perfectly organized.
+
+I don't want to get ahead of myself, but working with both Claude and Cursor is helping me move through this with minimal hiccups so I may be finished this today (if not, though, I won't be disappointed because I'm maing excellent progress). Cursor did break one of my files, but thank God I had a backup.
+
+There is something that I am noticing, as well. I like the design direction I've gone and I see how my design sense is different from GitHub's developers', but it is a _beautiful_ site. It is so simple. It's really perfect, almost. I wish I didn't have to build my site, but I just require more fucntionality. It saddens me, really. What a waste because it's such an iconic brand within the tech space, and has excellent chances of expanding into new territories. Ah; such is life.
+
+---
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
+## **Saturday, 8-30-2025**
+
+### 🕓 4:28 PM EST
+
+(Cf. checklist)
 
 
 As I write, Bolt is doing it's thing. I'm building WikiForge because I just don't want to wait. I think I will continue to see what I can learn from the GitHub platform, though, so that I can continue to address pain points. I am having mixed results with Bolt, but mostly positive. I pretty quickly had to upgrade from the free plan to get anything of value from it—"money makin' money."
