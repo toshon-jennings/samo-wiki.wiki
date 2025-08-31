@@ -26,8 +26,6 @@ Cursor has just _worked_ for me, most of the time, like Claude; it has definitel
 
 Cursor is a beast.
 
----
-
 ### 🕓 9:20 AM EST
 
 (Cf. checklist)
