@@ -7,7 +7,7 @@ ________________________________________________________________________________
 
 ## **Sunday, 8-31-2025**
 
-### 🕓 9:20 AM EST
+### 🕛 12:20 PM EST
 
 > - [ ] Build codename WikiForge
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
@@ -17,6 +17,20 @@ ________________________________________________________________________________
 > - [ ] Investigate [Genspark](https://www.genspark.ai/)
 > - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
 > - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
+
+I don't know why, but the first time I used Cursor I didn't really like it. I didn't _dislike_ it, but I just wasn't feeling it. I don't even remember why, and I can no longer relate to the thought.
+
+I think it has become my favorite tool; it's the most productive, perhaps by far. I have come to rely heavily on both Claude and ChatGPT, and for all my disappointments I still go to Gemini @ AI Studio. I have other tools that I love, of course, but Cursor really is one-of-a-kind right now. My experience with Cursor has absolutely blown away my time with Bolt. This may be an unfair assessment, because having it so unnecessarily demolish my code has left such a bad taste in my mouth that I can't help but to be biased against it. 
+
+Cursor has just _worked_ for me, most of the time, like Claude; it has definitely made some very stupid mistakes, but it knows how to fix them. It's more useful than Claude, though, because I can use it like VSCode or Notepad++. But it's as far beyond VSCode (unless I've just missed the boat on some developments) as VSCode is beyond Notepad++. And I think I'm being fair because I still use Notepad++ daily and it's still my "favorite" editor. I just love it and I may never stop using it. Except, Notepad++ truly does not compare in any way to Cursor.
+
+Cursor is a beast.
+
+---
+
+### 🕓 9:20 AM EST
+
+(Cf. checklist)
 
 I am close to completing WikiForge. It's been an adventure and I've learned a lot about some of the tools I was using, my own tracking/organization habits, etc.:
 
