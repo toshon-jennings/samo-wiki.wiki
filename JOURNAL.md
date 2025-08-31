@@ -31,7 +31,7 @@ I am close to completing WikiForge. It's been an adventure and I've learned a lo
 
 I don't want to get ahead of myself, but working with both Claude and Cursor is helping me move through this with minimal hiccups so I may be finished this today (if not, though, I won't be disappointed because I'm maing excellent progress). Cursor did break one of my files, but thank God I had a backup.
 
-There is something that I am noticing, as well. I like the design direction I've gone and I see how my design sense is different, but GitHub really is a _beautiful_ site, and I still believe that my implementation of GitHub Wiki perfectly demonstrates why their formula is so good. It is so simple. It's really perfect, almost. I wish I didn't have to build my site, but I just require more fucntionality. It saddens me, really. What a waste because it's such an iconic brand within the tech space, and has excellent chances of expanding into new territories. Ah; such is life.
+There is something that I am noticing, as well. I like the design direction I've gone and I see how my design sense is different, but GitHub really is a _beautiful_ site, and I still believe that my implementation of GitHub Wiki perfectly demonstrates why their formula is so good. It is so simple. It's really perfect, almost. I wish I didn't have to build my site, but I just require more fucntionality. It saddens me, really. What a waste because it's such an iconic brand within the tech space, and has excellent chances of expanding into new territories. Such is life.
 
 ---
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
