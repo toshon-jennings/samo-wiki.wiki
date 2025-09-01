@@ -30,6 +30,10 @@ I'm also going to see what I can take from Trello. I haven't been back there in 
 
 I promise I will make at least an inch of progress towards the checklist. I'm just getting too far too fast to take my foot off the pedal right now—I'm almost at the finish line. In fact, I achieved multiple iterations beyond MVP within just a couple hours with Cursor, and that was because I had a specific standard. In truth, though, I achieved MVP level with Bolt before it broke the code. Plus, codename WikiForge is actually already more useful to me than GitHub Wiki and Projects, which I did not expect to happen so quickly. Although I'm currently writing this @ GitHub, by tonight I expect to use WikiForge almost exclusively. 
 
+The ChatGPT integration is working pretty well, and I'm going to work on the Claude integration today and test Sora's image generation capabilities within the app. It's so much easier to move from Wiki to Projects to Discussions and back.
+
+I need to get the name right because I really believe it's what LinkedIn wants to be, but it's too afraid to lose all the socializing. The unnecessary socializing is what makes LinkedIn so weird and cringe-inducing. I hate even being there, and sometimes it's hard to pinpoint why. Maybe I just don't get it. This app is a way to show yourself off to the world professionally in a way you can't really do anywhere else—an orientation/navigation cockpit with built-in productivity management, as well as a "magazine" of sorts to collect the disparate parts of your digital and personal-professional identity. The social aspect is restricted enough to not get out-of-hand, but free enough to allow idea-sharing. I don't think there's anything like it in the world, really, except GitHub.
+
 ---
 
 ## **Sunday, 8-31-2025**
