@@ -9,36 +9,6 @@ ________________________________________________________________________________
 
 ### 🕣 8:54 AM EST
 
-I just learned that Cursor is running Claude; I feel stupid because that was easy enough to find out and I just didn't ask the question. I'm totally not surprised.
-
-> 📋 Project Tracking List:
-> 🎵 Music Player Issues:
-> Problem: All videos show 3:45 duration (hardcoded)
-> Solution: Implement YouTube API to get actual video durations
-> Impact: Users can't use music for proper work sessions
-> 🌟 Wiki Gallery & Social Features:
-> Wiki Gallery Page - Browse public wikis
-> Individual Wiki Profiles - GitHub-style profile pages
-> Social Interactions:
-> Like ❤️
-> Favorite ⭐
-> Follow ��
-> Share ��
-> "Check Out My Wiki" ��
-> Bookmark 📚
-> Technical Features:
-> Privacy settings (public/private)
-> User profiles & reputation
-> Search & filtering
-> Mobile-responsive design
-> 🔧 Technical Considerations:
-> No comments (agreed - too destructive for professional platforms)
-> Professional interaction methods only
-> Quality control through reputation system
-> Moderation tools for inappropriate behavior
-
-### 🕖 7:04 AM EST
-
 > - [ ] Build codename WikiForge
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
 > - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
@@ -48,6 +18,39 @@ I just learned that Cursor is running Claude; I feel stupid because that was eas
 > - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
 > - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
 > - [ ] Refine call-to-action on CRTA site: "Schedule a Consultation" in hero and header, and that's basically it (for now, leave other links at lowers portion of site)
+
+I just learned that Cursor is running Claude; I feel stupid because that was easy enough to find out and I just didn't ask the question. I'm totally not surprised.
+
+> 📋 **PROJECT TRACKING LIST | CURSOR**
+> 
+> 🎵 **Music Player Issues:**
+> * Problem: All videos show 3:45 duration (hardcoded)
+> * Solution: Implement YouTube API to get actual video durations
+> * Impact: Users can't use music for proper work sessions
+> 🌟 **Wiki Gallery & Social Features:**
+> * Wiki Gallery Page - Browse public wikis
+> * Individual Wiki Profiles - GitHub-style profile pages
+> **Social Interactions:**
+> * Like ❤️
+> * Favorite ⭐
+> * Follow ��
+> * Share ��
+> * "Check Out My Wiki" ��
+> * Bookmark 📚
+> **Technical Features:**
+> * Privacy settings (public/private)
+> * User profiles & reputation
+> * Search & filtering
+> * Mobile-responsive design
+> **🔧 Technical Considerations:**
+> * No comments (agreed - too destructive for professional platforms)
+> * Professional interaction methods only
+> * Quality control through reputation system
+> * Moderation tools for inappropriate behavior
+
+### 🕖 7:04 AM EST
+
+(Cf. checklist)
 
 I hope I don't start limiting my writing to the subject of Cursor. Am I allowed to be in love with a piece of software? Because I may be.
 
