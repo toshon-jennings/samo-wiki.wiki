@@ -33,7 +33,7 @@ I promise I will make at least an inch of progress towards the checklist. I'm ju
 ---
 
 ## **Sunday, 8-31-2025**
-![30th-st-graphic.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-graphic.png)
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ### 🕛 12:20 PM EST
 
