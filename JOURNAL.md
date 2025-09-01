@@ -7,7 +7,37 @@ ________________________________________________________________________________
 
 ## **Monday, 9-1-2025**
 
-### 🕖 7:04 PM EST
+### 🕣 8:54 AM EST
+
+I just learned that Cursor is running Claude; I feel stupid because that was easy enough to find out and I just didn't ask the question. I'm totally not surprised.
+
+> 📋 Project Tracking List:
+> 🎵 Music Player Issues:
+> Problem: All videos show 3:45 duration (hardcoded)
+> Solution: Implement YouTube API to get actual video durations
+> Impact: Users can't use music for proper work sessions
+> 🌟 Wiki Gallery & Social Features:
+> Wiki Gallery Page - Browse public wikis
+> Individual Wiki Profiles - GitHub-style profile pages
+> Social Interactions:
+> Like ❤️
+> Favorite ⭐
+> Follow ��
+> Share ��
+> "Check Out My Wiki" ��
+> Bookmark 📚
+> Technical Features:
+> Privacy settings (public/private)
+> User profiles & reputation
+> Search & filtering
+> Mobile-responsive design
+> 🔧 Technical Considerations:
+> No comments (agreed - too destructive for professional platforms)
+> Professional interaction methods only
+> Quality control through reputation system
+> Moderation tools for inappropriate behavior
+
+### 🕖 7:04 AM EST
 
 > - [ ] Build codename WikiForge
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
