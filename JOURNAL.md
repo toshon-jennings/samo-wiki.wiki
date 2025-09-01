@@ -5,7 +5,35 @@ ________________________________________________________________________________
 ---
 <!-- BEGIN BELOW THIS LINE -->
 
+## **Monday, 9-1-2025**
+
+### 🕖 7:04 PM EST
+
+> - [ ] Build codename WikiForge
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
+> - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
+> - [ ] Revisit Trello and compare to ClickUp
+> - [ ] Get CRTA email back online
+> - [ ] Investigate [Genspark](https://www.genspark.ai/)
+> - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
+> - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
+
+I hope I don't start limiting my writing to the subject of Cursor. Am I allowed to be in love with a piece of software? Because I may be.
+
+I'm prepping for the branding battle today. I really don't know where to start because I think the associations of "Git" and "Wiki" all feel too technical for the senses of independence and democratization I seek to stimulate with this project. While I _do_ think embracing those ideas would actually increase independence, it's a high enough barrier to overcome that I think too many users just can't make the mental leap. I have considered myself a "technologist" for some years now and a "coder" even longer, and I really only starting _using_ Git (vi GitHub) this year. I just have had no need for it until now.
+
+I'm going to look a little more into ClickUp to see what ideas I can take to improve my app, but I'm not sure I'll lose much more time actually trying to use it to organize myself. Instead, I'm going to use it to help find all the ways my app can improve and outcompete it. I already have a UI edge, I think, which translates into a UX edge. That is only from a certain perspective, though. A lot of people are already familiar with Notion, so ClickUp isn't a huge leap. It's a great product, so it's really not that big of a leap, anyway. The UI can be intimidating, though, especially if you think you want to do something simple and you get to ClickUp's UI and all of a sudden it looks like you need to instantly become a tech hero to use it.
+
+Now, my site does use Markdown and HTML like GitHub Wiki, but I am including the style bar so that UX is tremendously eased. I am satisfied, also, with the idea of users actually _learning_ new skills, e.g. using a Markdown editor and learning some HTML (and maybe even some CSS and JavaScript in the process). It seems to me, at this point in tech history, that the average person should have enough basic digital literacy to code a simple web page in HTML with no CSS styling.
+
+I'm also going to see what I can take from Trello. I haven't been back there in some, so I need to refamiliarize myself with what I like and dislike there as a user.
+
+I promise I will make at least an inch of progress towards the checklist. I'm just getting too far too fast to take my foot off the pedal right now—I'm almost at the finish line. In fact, I achieved multiple iterations beyond MVP within just a couple hours with Cursor, and that was because I had a specific standard. In truth, though, I achieved MVP level with Bolt before it broke the code. Plus, codename WikiForge is actually already more useful to me than GitHub Wiki and Projects, which I did not expect to happen so quickly. Although I'm currently writing this @ GitHub, by tonight I expect to use WikiForge almost exclusively. 
+
+---
+
 ## **Sunday, 8-31-2025**
+![30th-st-graphic.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-graphic.png)
 
 ### 🕛 12:20 PM EST
 
