@@ -18,6 +18,7 @@ ________________________________________________________________________________
 > - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
 > - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
 > - [ ] Refine call-to-action on CRTA site: "Schedule a Consultation" in hero and header, and that's basically it (for now, leave other links at lowers portion of site)
+> - [ ] Add beginner Templates (try to get Claude, ChatGPT, Copilot, and Canva(?) to design some templates
 
 I just learned that Cursor is running Claude; I feel stupid because that was easy enough to find out and I just didn't ask the question. I'm totally not surprised.
 
