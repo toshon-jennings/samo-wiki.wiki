@@ -39,12 +39,14 @@ I just learned that Cursor is running Claude; I feel stupid because that was eas
 > * Follow 👣
 > * Share 📤
 > * "Check Out My Wiki" 🧭
-> * Bookmark 📚
-> **Technical Features:**
+> * Bookmark 
+>
+> **📚 Technical Features:**
 > * Privacy settings (public/private)
 > * User profiles & reputation
 > * Search & filtering
 > * Mobile-responsive design
+>
 > **🔧 Technical Considerations:**
 > * No comments (agreed - too destructive for professional platforms)
 > * Professional interaction methods only
