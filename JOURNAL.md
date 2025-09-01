@@ -33,9 +33,9 @@ I just learned that Cursor is running Claude; I feel stupid because that was eas
 > **Social Interactions:**
 > * Like ❤️
 > * Favorite ⭐
-> * Follow ��
-> * Share ��
-> * "Check Out My Wiki" ��
+> * Follow 👣
+> * Share 📤
+> * "Check Out My Wiki" 🧭
 > * Bookmark 📚
 > **Technical Features:**
 > * Privacy settings (public/private)
