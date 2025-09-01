@@ -20,6 +20,7 @@ ________________________________________________________________________________
 > - [ ] Refine call-to-action on CRTA site: "Schedule a Consultation" in hero and header, and that's basically it (for now, leave other links at lowers portion of site)
 > - [ ] Add beginner Templates (try to get Claude, ChatGPT, Copilot, and Canva(?) to design some templates
 > - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
+> - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
 
 I just learned that Cursor is running Claude; I feel stupid because that was easy enough to find out and I just didn't ask the question. I'm totally not surprised.
 
