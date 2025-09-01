@@ -17,6 +17,7 @@ ________________________________________________________________________________
 > - [ ] Investigate [Genspark](https://www.genspark.ai/)
 > - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
 > - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
+> - [ ] Refine call-to-action on CRTA site: "Schedule a Consultation" in hero and header, and that's basically it (for now, leave other links at lowers portion of site)
 
 I hope I don't start limiting my writing to the subject of Cursor. Am I allowed to be in love with a piece of software? Because I may be.
 
