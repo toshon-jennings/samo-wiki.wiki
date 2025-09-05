@@ -221,6 +221,8 @@ I've been laboring furiously, both at the job and at the work.  I've made signif
 
 I think I need to avoid the riff-raff and rabble even more than I already do. We're entering a new phase of life now, and I can't have scoundrels botching the plans. **Safety and security are investments.**
 
+---
+
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
 
 ## **Tuesday, 9-2-2025**
