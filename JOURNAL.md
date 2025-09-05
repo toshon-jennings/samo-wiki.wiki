@@ -5,9 +5,7 @@ ________________________________________________________________________________
 ---
 <!-- BEGIN BELOW THIS LINE -->
 
-## **Tuesday, 9-2-2025**
-
-### 🕖 7:15 PM EST
+## **Friday, 9-5-2025**
 
 > - [ ] Build codename WikiForge
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
@@ -21,6 +19,19 @@ ________________________________________________________________________________
 > - [ ] Add beginner Templates (try to get Claude, ChatGPT, Copilot, and Canva(?) to design some templates
 > - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
 > - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
+> - [ ] New blog: The Father's Business
+
+I've been laboring furiously, both at the job and at the work.  I've made significant progress with the app, but I have far to go. I have new goals. I forced myself to reach the place where I would be happy to lose the prior version. Now, we're building the best app. Isn't that nice?
+
+I think I need to avoid the riff-raff and rabble even more than I already do. We're entering a new phase of life now, and I can't have scoundrels botching the plans. **Safety and security are investments.**
+
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
+## **Tuesday, 9-2-2025**
+
+### 🕖 7:15 PM EST
+
+(Cf. checklist)
 
 I wasn't ready to write this until today. I had to let my mind settle, and thinking of my immediately prior entries, I felt like a fool.
 
