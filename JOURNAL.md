@@ -58,6 +58,8 @@ During development of the StudioOS music player, we encountered persistent issue
 - **Quick actions**: State inspection and test functions
 - **Export functionality**: Comprehensive debug reports
 
+![StudioOSDebug-1.png](https://github.com/toshon-jennings/samo-wiki/blob/main/StudioOSDebug-1.png)
+
 ## Technical Implementation
 
 ### Global Debug Panel Architecture
@@ -99,6 +101,8 @@ useEffect(() => {
 - **Cross-component data**: Captures state from any component in the app
 
 ## UI/UX Design Decisions
+
+![StudioOSDebug-2.png](https://github.com/toshon-jennings/samo-wiki/blob/main/StudioOSDebug-2.png)
 
 ### Global Positioning
 - **Bottom-right corner**: Non-intrusive but always accessible
