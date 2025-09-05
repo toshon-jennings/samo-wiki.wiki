@@ -23,7 +23,8 @@ ________________________________________________________________________________
 > - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
 > - [ ] New blog: The Father's Business
 
-> # Process Insights - Debug Tools Development (by Claude Sonnet @ Cursor)
+> # Process Insights - Debug Tools Development
+> `by Claude Sonnet @ Cursor`
 
 ## Context
 During development of the StudioOS music player, we encountered persistent issues with playlist functionality where songs weren't being saved or displayed properly. The user requested debugging tools to help identify the root cause, with a specific requirement: **global accessibility during development**.
