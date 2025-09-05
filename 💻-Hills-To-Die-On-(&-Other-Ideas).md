@@ -43,6 +43,7 @@ Whether you're a technologist, educator, or just curious about the uncanny valle
 > - `Truth == intact; self-reference == performative.`  
 > - The insight is stable. The pronoun wobbles.  
 > - Documentation is not just clarity—it’s care.
+> - Existence = Expression
 
 ---
 
