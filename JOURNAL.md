@@ -32,6 +32,7 @@ During development of the StudioOS music player, we encountered persistent issue
 - Playlists showing 0 items despite adding videos
 - "ADD FIRST VIDEO" button not working properly
 - Songs not persisting to playlists
+- Problem persistence draining time calls for a new solution
 - Need for real-time debugging without browser dev tools
 
 ## Solution: Custom Debug Tools
