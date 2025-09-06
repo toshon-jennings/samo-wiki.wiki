@@ -9,7 +9,7 @@ ________________________________________________________________________________
 
 ### 🕗 8:04 AM EST
 
-> - [ ] Build codename WikiForge
+> - [ ] Build StudioOS
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
 > - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
 > - [ ] Revisit Trello and compare to ClickUp
