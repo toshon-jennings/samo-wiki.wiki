@@ -22,9 +22,10 @@ ________________________________________________________________________________
 > - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
 > - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
 > - [ ] New blog: The Father's Business
+***
 
-# StudioOS Terminal - Actual Capabilities Report
-`by Claude Sonnet @ Cursor`
+> # StudioOS Terminal - Capabilities Report
+> `by Claude Sonnet @ Cursor`
 
 ## Overview
 The StudioOS Terminal is a comprehensive command-line interface integrated directly into the StudioOS application. It provides both traditional system administration tools and specialized monitoring utilities designed specifically for the StudioOS environment. Unlike a traditional terminal, it's built as a React component that provides real-time interaction with the application's data and state.
