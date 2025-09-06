@@ -9,7 +9,7 @@ ________________________________________________________________________________
 
 ### 🕗 8:04 AM EST
 
-> - [ ] Build StudioOS
+> - [ ] Build StudioOS™
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
 > - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
 > - [ ] Revisit Trello and compare to ClickUp
@@ -39,7 +39,7 @@ You no want? *Shrugs.* Okay, you no take.
 
 And then, up there and to the left, is a button that is my ["AI To Do list"](https://app.twinmind.com/todo-list-playground). And I haven't said it here yet, but this is just what effing doctor ordered. I think I'm ecstaic. I'm going to have to email Daniel a few days hence.
 
-I'm having fun building out StudioOS, which grows in leaps and bounds by the hour.  I've developed a beautiful variation of Markup that exploits the redundancy of the * and - characters. Among other names, Copilot suggests "TMD"—Toshon's Markdown. It's simple, branded, and I like it. Copilot offered several philosophical taglines, but I rejected them all because it's really just built to be a little more efficient and prettier.
+I'm having fun building out StudioOS™, which grows in leaps and bounds by the hour.  I've developed a beautiful variation of Markup that exploits the redundancy of the * and - characters. Among other names, Copilot suggests "TMD"—Toshon's Markdown. It's simple, branded, and I like it. Copilot offered several philosophical taglines, but I rejected them all because it's really just built to be a little more efficient and prettier.
 
 ---
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
@@ -52,7 +52,7 @@ I'm having fun building out StudioOS, which grows in leaps and bounds by the hou
 
 ***
 
-> # StudioOS Terminal - Capabilities Report
+> # StudioOS™ Terminal - Capabilities Report
 
 ## Overview
 The StudioOS Terminal is a comprehensive command-line interface integrated directly into the StudioOS application. It provides both traditional system administration tools and specialized monitoring utilities designed specifically for the StudioOS environment. Unlike a traditional terminal, it's built as a React component that provides real-time interaction with the application's data and state.
