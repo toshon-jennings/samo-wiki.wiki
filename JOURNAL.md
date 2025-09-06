@@ -29,7 +29,17 @@ I ended up in a dialogue with founder and CEO, Daniel George, after I replied to
 
 At the time, I was trying to use it to capture quick thoughts, which weren't giving it enough time/data to do what it was built to do. Lately, though, I've been working on projects that require much more explication, so I dusted off TwinMind to capture my thoughts (I like the UI better than most of the other apps I occasionally use for this sort of thing). I emailed it to myself, thinking I'd download it and then upload to cursor. Nope. There was a hyperlink in my email. No friction, just my notes. And, a login screen _if_ I want to use it. But, no pressure. Just want your notes? Here ya go, no biggie. I love it.
 
-I'm having fun building out this app, which grows in leaps and bounds by the hour.  I've developed a beautiful variation of Markup that exploits the redundancy of the * and - characters. Among other names, Copilot suggests "TMD"—Toshon's Markdown. It's simple, branded, and I like it. Copilot offered several philosophical taglines, but it's really just built to be pretty.
+I'm on the page, and all I want is what I came for. But, what's that, so unobtrusively sat? Ah, a few potentially fruitful chats! The AI chat window sits with draxian imperceptibility. 
+
+* _Give me key takeaways._ 
+* _Prioritize the action items._
+* _Find the memorable quotes._
+
+You no want? *Shrugs.* Okay, you no take.
+
+And then, up there and to the left, is an AI To Do list. And I haven't said it here yet, but this is just what effing doctor ordered. I think I'm ecstaic. I'm going to have to email Daniel a few days hence.
+
+I'm having fun building out StudioOS, which grows in leaps and bounds by the hour.  I've developed a beautiful variation of Markup that exploits the redundancy of the * and - characters. Among other names, Copilot suggests "TMD"—Toshon's Markdown. It's simple, branded, and I like it. Copilot offered several philosophical taglines, but I rejected them all because it's really just built to be a little more efficient and prettier.
 
 ---
 ![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
@@ -43,7 +53,6 @@ I'm having fun building out this app, which grows in leaps and bounds by the hou
 ***
 
 > # StudioOS Terminal - Capabilities Report
-> `by Claude Sonnet @ Cursor`
 
 ## Overview
 The StudioOS Terminal is a comprehensive command-line interface integrated directly into the StudioOS application. It provides both traditional system administration tools and specialized monitoring utilities designed specifically for the StudioOS environment. Unlike a traditional terminal, it's built as a React component that provides real-time interaction with the application's data and state.
@@ -244,7 +253,6 @@ The monitoring tools provide unique insights into application usage patterns, co
 ---
 
 > # Process Insights - Debug Tools Development
-> `by Claude Sonnet @ Cursor`
 
 ## Context
 During development of the StudioOS music player, we encountered persistent issues with playlist functionality where songs weren't being saved or displayed properly. Toshon requested debugging tools to help identify the root cause, with a specific requirement: **global accessibility during development**.
