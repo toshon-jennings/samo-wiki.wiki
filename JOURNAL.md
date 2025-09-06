@@ -23,11 +23,11 @@ ________________________________________________________________________________
 > - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
 > - [ ] New blog: The Father's Business
 
-> # StudioOS Terminal - Complete Capabilities Report
-> `by Claude Sonnet @ Cursor`
+# StudioOS Terminal - Actual Capabilities Report
+`by Claude Sonnet @ Cursor`
 
 ## Overview
-The StudioOS Terminal is a comprehensive command-line interface that provides both traditional system administration tools and specialized cybersecurity/development utilities. It's designed to give users powerful control over their development environment while maintaining security and ease of use.
+The StudioOS Terminal is a comprehensive command-line interface integrated directly into the StudioOS application. It provides both traditional system administration tools and specialized monitoring utilities designed specifically for the StudioOS environment. Unlike a traditional terminal, it's built as a React component that provides real-time interaction with the application's data and state.
 
 ## Core System Commands
 
@@ -36,191 +36,191 @@ The StudioOS Terminal is a comprehensive command-line interface that provides bo
 - **`new "title"`** - Creates new wiki pages with specified titles
 - **`edit "title"`** - Opens existing pages for editing
 - **`cat "title"`** - Displays the full content of a specific page
-- **`rm "title"`** - Deletes specified pages
+- **`rm "title"`** - Deletes specified pages (cannot delete home page)
 - **`grep "term"`** - Searches across all pages for specific text patterns
 
 ### **System Information**
-- **`whoami`** - Shows current user identity
+- **`whoami`** - Shows current user identity (based on authentication)
 - **`date`** - Displays current date and time
-- **`pwd`** - Shows current working directory
-- **`uptime`** - Displays system uptime and load information
-- **`ps`** - Lists running processes
-- **`df`** - Shows disk space usage
-- **`free`** - Displays memory usage statistics
+- **`pwd`** - Shows current working directory (returns `/studio`)
+- **`uptime`** - Displays simulated system uptime and load information
+- **`ps`** - Lists running processes (StudioOS-specific processes)
+- **`df`** - Shows simulated disk space usage
+- **`free`** - Displays simulated memory usage statistics
 
 ### **Terminal Management**
-- **`clear`** - Clears terminal screen
-- **`q`** - Clears terminal (Unix-style)
+- **`clear`** - Clears terminal screen (keeps history)
+- **`clear-history`** - Clears all terminal history
+- **`q`** - Closes the terminal
 - **`help`** - Shows complete command reference
 - **`man <command>`** - Provides detailed help for specific commands
 - **`exit` / `quit`** - Closes the terminal
+- **`terminal-stats`** - Shows terminal statistics and storage usage
+- **`terminal-help`** - Shows detailed terminal command explanations
 
-## Specialized Monitoring Tools
+## Real-Time Monitoring Tools
 
 ### **Application Monitors**
-- **`stoptop`** - StudioOS Process Monitor - Real-time monitoring of application processes
-- **`wikitop`** - Wiki Activity Monitor - Tracks wiki page usage and modifications
-- **`ptop`** - Project Management Monitor - Monitors project-related activities
-- **`privacytop`** - Privacy & Security Monitor - Tracks security-related events
-- **`createtop`** - Content Creation Monitor - Monitors content creation activities
+- **`stoptop`** - StudioOS Process Monitor - Real-time monitoring of application processes, pages, and system services
+- **`wikitop`** - Wiki Activity Monitor - Tracks wiki page usage, content analysis, and tag tracking
+- **`ptop`** - Project Management Monitor - Monitors project-related activities and completion rates
+- **`privacytop`** - Privacy & Security Monitor - Tracks security-related events and encryption status
+- **`createtop`** - Content Creation Monitor - Monitors content creation activities and writing patterns
 - **`stop`** - Stops any currently running monitor
 
-## Cybersecurity and Development Tools
+## Performance and Analysis Tools
 
-### **Network Security Tools**
-- **`nmap`** - Network Mapper and Port Scanner
-  - Scans network ports and services
-  - Identifies open ports and running services
-  - Provides vulnerability assessment capabilities
-  - Supports stealth scanning and service detection
+### **Application Performance**
+- **`wikishark`** - Application Data Flow Analyzer
+  - **Purpose**: Monitors and analyzes data flow within the StudioOS application
+  - **Commands**:
+    - `wikishark start` - Begins data flow monitoring
+    - `wikishark stop` - Stops monitoring and shows summary
+    - `wikishark status` - Displays current monitoring status
+    - `wikishark memory` - Shows memory usage statistics
+    - `wikishark performance` - Displays performance metrics
+    - `wikishark errors` - Captures and displays console errors
+    - `wikishark clear` - Clears captured data
+    - `wikishark export` - Exports analysis data
 
-- **`tcpdump`** - Network Packet Analyzer
-  - Captures and analyzes network traffic
-  - Monitors network communications
-  - Helps diagnose network issues
-  - Supports filtering and file output
+- **`htop`** - Browser Performance Analysis
+  - **Commands**:
+    - `htop memory` - Shows browser memory usage
+    - `htop performance` - Displays performance metrics
+    - `htop resources` - Shows loaded resources
+    - `htop timing` - Displays timing information
 
-- **`netstat`** - Network Connection Viewer
-  - Shows active network connections
-  - Displays listening ports
-  - Provides network statistics
-  - Shows routing table information
+- **`htop-memory`** - Quick memory usage display
+  - Shows current browser memory usage in a formatted table
 
-### **Application Security Tools**
-- **`sqlmap`** - SQL Injection Testing Tool
-  - Tests web applications for SQL injection vulnerabilities
-  - Enumerates databases and tables
-  - Extracts data from vulnerable systems
-  - Supports various attack techniques
+### **Network Tools**
+- **`nmap`** - Localhost Port Scanner
+  - **Commands**:
+    - `nmap scan` - Scans common ports on localhost
+    - `nmap services` - Checks what services are running
+    - `nmap performance` - Tests connection performance
 
-- **`burpsuite`** - Web Application Security Testing
-  - Comprehensive web application security scanner
-  - Proxy server for traffic interception
-  - Vulnerability detection and reporting
-  - Automated security testing capabilities
+## Information and Learning Commands
 
-- **`metasploit`** - Exploit Development Framework
-  - Professional penetration testing tool
-  - Exploit development and testing
-  - Post-exploitation capabilities
-  - Security assessment framework
+### **News and Information**
+- **`news`** - Shows latest general news headlines
+- **`tech-news`** - Shows latest technology news from Reuters
+- **`finance-news`** - Shows latest finance and business news from Reuters
+- **`weather [location]`** - Shows weather for specified location (defaults to Philadelphia)
+- **`traffic [destination]`** - Shows real-time traffic information
 
-### **Password Security Tools**
-- **`john`** - Password Cracking Tool
-  - Cracks password hashes using various techniques
-  - Supports multiple hash formats
-  - Uses wordlists and rule-based attacks
-  - Professional password recovery tool
+### **Analytics and Security**
+- **`analytics`** - User Analytics Dashboard
+- **`analytics-detail`** - Detailed User Interaction Timeline
+- **`analytics-export`** - Exports analytics data
+- **`security`** - Security Dashboard
+- **`security-detail`** - Detailed Security Analysis
+- **`security-learn`** - Security Learning Center
+- **`security-permanent`** - Permanent Security Headers Setup
 
-- **`hashcat`** - Advanced Password Recovery
-  - High-performance password cracking
-  - GPU acceleration support
-  - Multiple attack modes
-  - Advanced hash cracking capabilities
+### **Learning Centers**
+- **`api-learn`** - API Learning Center
+- **`react-learn`** - React Learning Center
+- **`css-learn`** - CSS Learning Center
+- **`js-learn`** - JavaScript Learning Center
+- **`git-learn`** - Git Learning Center
+- **`docker-learn`** - Docker Learning Center
+- **`deploy-learn`** - Deployment Learning Center
+- **`performance-learn`** - Performance Learning Center
+- **`crypto-learn`** - Cryptography Learning Center
+- **`auth-learn`** - Authentication Learning Center
 
-- **`aircrack`** - WiFi Security Testing
-  - WiFi network security assessment
-  - WEP/WPA/WPA2 password cracking
-  - Wireless network monitoring
-  - WiFi security testing tool
+### **AI Integration**
+- **`chatgpt`** - ChatGPT Command Interface
+- **`claude`** - Claude Command Interface
+- **`ai`** - General AI Command Interface
+- **`ai-history`** - AI Conversation History
+- **`ai-clear`** - Clear AI conversation history
+- **`chatgpt-history`** - ChatGPT Conversation History
+- **`claude-history`** - Claude Conversation History
 
-### **System Analysis Tools**
-- **`gdb`** - GNU Debugger
-  - Advanced debugging and reverse engineering
-  - Process analysis and debugging
-  - Memory inspection capabilities
-  - Professional development tool
+## Technical Architecture
 
-- **`strace`** - System Call Tracer
-  - Monitors system calls made by processes
-  - Performance analysis and debugging
-  - Process behavior analysis
-  - System-level debugging tool
+### **React Component Integration**
+- Built as a React component (`Terminal.tsx`)
+- Integrates with StudioOS contexts (Wiki, Auth, Music)
+- Real-time state management and updates
+- Command history persistence
+- Scrollable terminal interface with keyboard navigation
 
-- **`htop`** - Interactive Process Viewer
-  - Real-time process monitoring
-  - System resource usage display
-  - Process management capabilities
-  - Advanced system monitoring
+### **Command Execution System**
+- Centralized command router with switch statement
+- Argument parsing and validation
+- Error handling and user feedback
+- Command history tracking
+- Real-time output display
 
-- **`lsof`** - List Open Files
-  - Shows files and network connections used by processes
-  - Process resource monitoring
-  - Network connection tracking
-  - System resource analysis
+### **Monitoring System**
+- Separate React components for each monitoring tool
+- Real-time data updates
+- Interactive displays with sorting and filtering
+- Export capabilities for data analysis
 
-## Data Analysis Tools
+## Key Features
 
-### **`wikishark`** - Application Data Flow Analyzer
-- **Purpose**: Monitors and analyzes data flow within the application
-- **Capabilities**:
-  - Captures state changes across components
-  - Tracks context updates and user interactions
-  - Monitors error propagation and performance metrics
-  - Provides real-time data flow visualization
-  - Exports comprehensive analysis reports
+### **User Experience**
+- **Floating Terminal**: Always accessible via terminal icon
+- **Command History**: Persistent command history with up/down arrow navigation
+- **Auto-completion**: Built-in command suggestions
+- **Real-time Output**: Immediate feedback for all commands
+- **Help System**: Comprehensive help and manual pages
 
-- **Commands**:
-  - `wikishark start` - Begins data flow monitoring
-  - `wikishark stop` - Stops monitoring and shows summary
-  - `wikishark status` - Displays current monitoring status
-  - `wikishark clear` - Clears captured data
-  - `wikishark export` - Exports analysis data
-  - `wikishark filter <type>` - Filters data by type
-  - `wikishark stats` - Shows detailed statistics
+### **Integration**
+- **Wiki Integration**: Direct access to all wiki pages and content
+- **Authentication**: User-aware commands and personalized output
+- **Performance Monitoring**: Real-time application performance tracking
+- **Data Export**: Export capabilities for analysis and backup
 
-## Security and Safety Features
-
-### **Built-in Safety Measures**
-- All security tools include warning messages about proper usage
-- Tools are designed for authorized testing only
-- Clear documentation about ethical usage
-- Professional-grade security warnings
-
-### **Professional Standards**
-- Industry-standard command syntax
-- Comprehensive help documentation
-- Professional output formatting
-- Real-world tool compatibility
+### **Safety and Security**
+- **Input Validation**: All commands validate input parameters
+- **Error Handling**: Graceful error handling with user-friendly messages
+- **Safe Operations**: Protected operations (e.g., cannot delete home page)
+- **Clear Documentation**: Comprehensive help and manual pages
 
 ## Use Cases
 
-### **For Developers**
-- Debugging application issues
-- Monitoring system performance
-- Analyzing network traffic
-- Testing application security
+### **For Content Creators**
+- Quick page creation and editing
+- Content search and organization
+- Writing streak tracking
+- Content analytics and insights
 
-### **For Security Professionals**
-- Vulnerability assessment
-- Penetration testing
-- Security monitoring
-- Incident response
+### **For Developers**
+- Application performance monitoring
+- Debug information and error tracking
+- System resource monitoring
+- Development workflow optimization
 
 ### **For System Administrators**
-- System monitoring and maintenance
-- Network troubleshooting
-- Performance analysis
-- Resource management
+- User activity monitoring
+- Security analysis and reporting
+- System performance tracking
+- Data export and backup
 
 ## Technical Specifications
 
 - **Language**: TypeScript/JavaScript
 - **Framework**: React with Vite
-- **Integration**: Full integration with StudioOS application
-- **Security**: All tools include proper security warnings
-- **Documentation**: Comprehensive help system
-- **Compatibility**: Professional-grade tool compatibility
+- **Integration**: Full integration with StudioOS application contexts
+- **State Management**: React hooks and context API
+- **Performance**: Real-time updates with minimal performance impact
+- **Documentation**: Comprehensive help system with manual pages
+- **Compatibility**: Browser-based terminal interface
 
 ## Conclusion
 
-The StudioOS Terminal provides a comprehensive suite of professional-grade tools for development, security testing, and system administration. It combines traditional Unix/Linux command-line tools with specialized cybersecurity utilities, making it a powerful platform for professionals who need advanced system control and security capabilities.
+The StudioOS Terminal provides a comprehensive suite of tools specifically designed for the StudioOS environment. Unlike traditional terminals that interact with the operating system, this terminal is deeply integrated with the application itself, providing real-time access to wiki content, performance monitoring, and application-specific analytics.
 
-All tools are designed with safety and professionalism in mind, including proper warnings and documentation to ensure responsible usage. The terminal serves as a central hub for system management, security testing, and development workflow optimization.
+The terminal serves as a powerful interface for content creators, developers, and administrators who need advanced control over their StudioOS instance. It combines traditional command-line functionality with modern web application features, making it both familiar to terminal users and accessible to web application users.
 
-### 🕓 4:03 PM EST 
+The monitoring tools provide unique insights into application usage patterns, content creation habits, and system performance that would be impossible to achieve with traditional system tools. This makes the StudioOS Terminal not just a command interface, but a comprehensive application management and analysis platform.
 
-(Cf. checklist)
+### 🕓 6:15 PM EST
 
 ---
 
