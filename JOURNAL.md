@@ -23,7 +23,7 @@ ________________________________________________________________________________
 > - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
 > - [ ] New blog: The Father's Business
 
-There is just something about TwinMind.
+There is just something about [TwinMind](https://twinmind.com/).
 
 I ended up in a dialogue with founder and CEO, Daniel George, after I replied to his intro email, and was pleased to get a human response back (if it was AI, it was good). 
 
@@ -37,7 +37,7 @@ I'm on the page, and all I want is what I came for. But, what's that, so unobtru
 
 You no want? *Shrugs.* Okay, you no take.
 
-And then, up there and to the left, is an AI To Do list. And I haven't said it here yet, but this is just what effing doctor ordered. I think I'm ecstaic. I'm going to have to email Daniel a few days hence.
+And then, up there and to the left, is a button that is my ["AI To Do list"](https://app.twinmind.com/todo-list-playground). And I haven't said it here yet, but this is just what effing doctor ordered. I think I'm ecstaic. I'm going to have to email Daniel a few days hence.
 
 I'm having fun building out StudioOS, which grows in leaps and bounds by the hour.  I've developed a beautiful variation of Markup that exploits the redundancy of the * and - characters. Among other names, Copilot suggests "TMD"—Toshon's Markdown. It's simple, branded, and I like it. Copilot offered several philosophical taglines, but I rejected them all because it's really just built to be a little more efficient and prettier.
 
@@ -255,7 +255,7 @@ The monitoring tools provide unique insights into application usage patterns, co
 > # Process Insights - Debug Tools Development
 
 ## Context
-During development of the StudioOS music player, we encountered persistent issues with playlist functionality where songs weren't being saved or displayed properly. Toshon requested debugging tools to help identify the root cause, with a specific requirement: **global accessibility during development**.
+During development of the StudioOS music player, we encountered persistent issues with playlist functionality where songs weren't being saved or displayed properly. I requested debugging tools to help identify the root cause, with a specific requirement: **global accessibility during development**.
 
 ## Problem Statement
 - Playlists showing 0 items despite adding videos
@@ -270,7 +270,7 @@ During development of the StudioOS music player, we encountered persistent issue
 **Problems Identified**:
 - Debug tools buried inside music player modal
 - Required opening modal every time debugging was needed
-- Poor developer experience - too many clicks to access tools
+- Poor developer experience—too many clicks to access tools
 - Tools only available when music player was open
 
 ### Phase 2: Global Debug Panel (Final Implementation)
@@ -373,7 +373,7 @@ useEffect(() => {
 - **Comprehensive data**: Export function captures everything needed
 - **Non-intrusive design**: Doesn't interfere with normal development
 
-### Critical Insight: Developer Experience Matters
+### Claude's Critical Insight: Developer Experience Matters
 Toshon's feedback about "not wanting to keep opening the console" revealed a fundamental UX issue. Debug tools should be **convenient to access**, not just functionally complete.
 
 ### Areas for Improvement
@@ -404,11 +404,11 @@ Toshon's feedback about "not wanting to keep opening the console" revealed a fun
 
 ## Conclusion
 
-The evolution from modal-embedded to global debug tools represents a **fundamental shift in approach** - from "tools that work" to "tools that are convenient to use." This change dramatically improved the development experience and should be considered a best practice for development tools.
+The evolution from modal-embedded to global debug tools represents a **fundamental shift in approach**—from "tools that work" to "tools that are convenient to use." This change dramatically improved the development experience and should be considered a best practice for development tools.
 
 **Rating**: 9/10 - Excellent solution that addresses the core UX problem
 
-**Key Success Factor**: Listening to Toshon's feedback about accessibility and convenience, not just functionality.
+**Key Success Factor**: Listening to user feedback about accessibility and convenience, not just functionality.
 
 **Recommendation**: This approach should be the standard for all development debugging tools. The global floating panel pattern is highly effective for development tools that need frequent access.
 
