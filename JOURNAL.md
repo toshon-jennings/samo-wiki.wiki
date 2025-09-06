@@ -22,7 +22,7 @@ ________________________________________________________________________________
 > - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
 > - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
 > - [ ] New blog: The Father's Business
-
+>
 > # StudioOS Development Session Summary
 > ## Morning (Into Afternoon) Session: Comprehensive Development Log
 
