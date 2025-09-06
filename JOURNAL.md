@@ -5,9 +5,9 @@ ________________________________________________________________________________
 ---
 <!-- BEGIN BELOW THIS LINE -->
 
-## **Friday, 9-5-2025**
+## **Saturday, 9-6-2025**
 
-### 🕔 5:19 PM EST
+### 🕗 8:04 AM EST
 
 > - [ ] Build codename WikiForge
 > - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
@@ -22,6 +22,24 @@ ________________________________________________________________________________
 > - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
 > - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
 > - [ ] New blog: The Father's Business
+
+There is just something about TwinMind.
+
+I ended up in a dialogue with founder and CEO, Daniel George, after I replied to his intro email, and was pleased to get a human response back (if it was AI, it was good). 
+
+At the time, I was trying to use it to capture quick thoughts, which weren't giving it enough time/data to do what it was built to do. Lately, though, I've been working on projects that require much more explication, so I dusted off TwinMind to capture my thoughts (I like the UI better than most of the other apps I occasionally use for this sort of thing). I emailed it to myself, thinking I'd download it and then upload to cursor. Nope. There was a hyperlink in my email. No friction, just my notes. And, a login screen _if_ I want to use it. But, no pressure. Just want your notes? Here ya go, no biggie. I love it.
+
+I'm having fun building out this app, which grows in leaps and bounds by the hour.  I've developed a beautiful variation of Markup that exploits the redundancy of the * and - characters. Among other names, Copilot suggests "TMD"—Toshon's Markdown. It's simple, branded, and I like it. Copilot offered several philosophical taglines, but it's really just built to be pretty.
+
+---
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
+## **Friday, 9-5-2025**
+
+### 🕔 5:19 PM EST
+
+(Cf. checklist)
+
 ***
 
 > # StudioOS Terminal - Capabilities Report
