@@ -5,6 +5,36 @@ ________________________________________________________________________________
 ---
 <!-- BEGIN BELOW THIS LINE -->
 
+## **Sunday, 9-7-2025**
+
+### 🕡 6:40 AM EST
+
+> - [ ] Build StudioOS™
+  > - [ ] Music Player fixes and improvements
+  > - [ ] Journal System and Educational Tracking
+  > - [ ] Team Collaboration Features
+  > - [ ] Student Enrollment Tracking
+  > - [ ] UI/UX improvements to match preferred styling
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
+> - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
+> - [ ] Revisit Trello and compare to ClickUp
+> - [ ] Get CRTA email back online
+> - [ ] Investigate [Genspark](https://www.genspark.ai/)
+> - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
+> - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
+> - [ ] Refine call-to-action on CRTA site: "Schedule a Consultation" in hero and header, and that's basically it (for now, leave other links at lowers portion of site)
+> - [ ] Add beginner Templates (try to get Claude, ChatGPT, Copilot, and Canva(?) to design some templates
+> - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
+> - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
+> - [ ] New blog: The Father's Business
+
+I see light at the end of the tunnel!
+
+I believe I will have the first sign-ups today. 
+
+---
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
 ## **Saturday, 9-6-2025**
 
 ### 🕐 1:09 PM EST
