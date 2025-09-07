@@ -7,7 +7,7 @@ ________________________________________________________________________________
 
 ## **Sunday, 9-7-2025**
 
-### 🕐 1:03 PM EST
+### 🕞 3:32 PM EST
 
 > - [ ] Build StudioOS™
   > - Music Player fixes and improvements
@@ -27,6 +27,18 @@ ________________________________________________________________________________
 > - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
 > - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
 > - [ ] New blog: The Father's Business
+
+I have wrestled with Sonnet@Cursor, with the help of ChatGPT and Opus, over a music player. I had a perfectly working one, and I do not want to stop and build this thing myself. What do I know about building music players? That's what I pay AI for!
+
+I've decided to change my approach. I'm simplifying the UX, and consequently the UI. If I need to, I'll build from there. I just want to be able to have some consistent background music when I want without having to go to YouTube. I want to bring YouTube to _me._
+
+I am eager to begin keeping work like this journal @StudioOS. I can do so much more with Toshon's Markdown than I can with this general flavor.
+
+I mainly wanted to capture the insight about not being wedded to a particular implementation of an idea. That's like refusing to get married because you had to change your outfit.
+
+### 🕐 1:03 PM EST
+
+(Cf. checklist)
 
 I have completed onboarding, added a footer (it's a relatively simple design for one of my footers, but there's time yet), and done many other polish items, even though I am still handling more major issues. I am feeling my way through the "Discussions," section. I don't have a high aim there; I am just conditioned to think that people will want to socialize.
 
