@@ -7,10 +7,12 @@ ________________________________________________________________________________
 
 ## **Monday, 9-15-2025**
 
-### 🕧 12:45 PM EST
+### 🕟 4:32 PM EST 
 
 > - [ ] Build StudioOS™
   > - Music Player fixes and improvements
+  > - Add strikethrough option in toolbars
+  > - Decide: StudioOS or Studio OS?
   > - Journal System and Educational Tracking (Phase 1.5)
   > - Team Collaboration Features (Phase 1.5)
   > - Student Enrollment Tracking (Phase 1.5)
@@ -27,6 +29,12 @@ ________________________________________________________________________________
 > - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
 > - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
 > - [ ] New blog: The Father's Business
+
+
+
+### 🕧 12:45 PM EST
+
+(Cf. checklist)
 
 StudioOS is essentially ready for deployment. I am still testing app functions, but things are _mostly_ good to go. I want to really get this music issue under control. I may use ambient sounds instead of YouTube videos, but I'd much rather use YouTube videos to maximize UX. All the ambient sounds a user could want are somewhere on YouTube, but that would be a great sacrifice of variety and customization limitation.
 
