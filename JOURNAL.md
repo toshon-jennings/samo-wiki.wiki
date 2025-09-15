@@ -9,7 +9,36 @@ ________________________________________________________________________________
 
 ### 🕧 12:45 PM EST
 
-> ### 🚨 Cost Reality Check:
+> - [ ] Build StudioOS™
+  > - Music Player fixes and improvements
+  > - Journal System and Educational Tracking
+  > - Team Collaboration Features
+  > - Student Enrollment Tracking
+  > - UI/UX improvements to match preferred styling
+> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
+> - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
+> - [ ] Revisit Trello and compare to ClickUp
+> - [ ] Get CRTA email back online
+> - [ ] Investigate [Genspark](https://www.genspark.ai/)
+> - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
+> - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
+> - [ ] Refine call-to-action on CRTA site: "Schedule a Consultation" in hero and header, and that's basically it (for now, leave other links at lowers portion of site)
+> - [ ] Add beginner Templates (try to get Claude, ChatGPT, Copilot, and Canva(?) to design some templates
+> - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
+> - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
+> - [ ] New blog: The Father's Business
+
+StudioOS is essentially ready for deployment. I am still testing app functions, but things are _mostly_ good to go. I want to really get this music issue under control. I may use ambient sounds instead of YouTube videos, but I'd much rather use YouTube videos to maximize UX. All the ambient sounds a user could want are somewhere on YouTube, but that would be a great sacrifice of variety and customization limitation.
+
+I have just gone through a pretty rough 5-6 week stretch that has gotten progressively worse. Being a one-man IT department is burning me out, and the school year has only just begun. Heavier than normal onboarding duties, as well as managing Chromebook distribution to middle- and high-school students, staff device maintenance, projectors, running wires through ceilings—it has been unending. I have not been eating well during the day, although I have improved my water intake over the last 2 weeks or so. I have lost probably more than 20 lbs. over the past month-and-a-half, and after an all-nighter this weekend my body finally said, "Enough." I slept for nearly a full day, and when I awoke I had no energy for anything. I felt pretty bad already when I left work Friday, so I should have known what ignoring a night of sleep would do.
+
+But, StudioOS is very nearly ready for deployment. I know for sure that there are at least two bugs to work out; one seems minor and the other is the music player, which has not worked since the first iteration (and it worked _beautifully_)—spilled milk!
+
+---
+
+>  
+> ### 🚨 Supabse Cost Reality Check:
+>  
 
 **Supabase Pricing Tiers:**
 - Free: 2M database operations/month, 500MB storage
@@ -75,24 +104,7 @@ ________________________________________________________________________________
 
 ### 🕞 3:32 PM EST
 
-> - [ ] Build StudioOS™
-  > - Music Player fixes and improvements
-  > - Journal System and Educational Tracking
-  > - Team Collaboration Features
-  > - Student Enrollment Tracking
-  > - UI/UX improvements to match preferred styling
-> - [ ] Build out web app dashboard to run SysAudit and upload to GitHub, add as link @ Projects, Portfolio, About, Profile (cf. [ChatGPT conversation](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt/c/68ae319d-f4b0-8325-a1fe-1f01290d9d3f))
-> - [ ] Create **Art Projects** card @ **About Toshon**, include _A More Beautiful Thing_ and _Open Letter_
-> - [ ] Revisit Trello and compare to ClickUp
-> - [ ] Get CRTA email back online
-> - [ ] Investigate [Genspark](https://www.genspark.ai/)
-> - [ ] [HTBAS No. 1 HTML](https://claude.ai/public/artifacts/1564591d-7e08-41cb-a33b-a59a1cd8ccc6)
-> - [ ] Investigate [Lindy](https://chat.lindy.ai/toshon-jenningss-workspace/home)
-> - [ ] Refine call-to-action on CRTA site: "Schedule a Consultation" in hero and header, and that's basically it (for now, leave other links at lowers portion of site)
-> - [ ] Add beginner Templates (try to get Claude, ChatGPT, Copilot, and Canva(?) to design some templates
-> - [ ] Investigate [MindOS](https://mindos.in/) ([@X](https://x.com/inmindos))
-> - [ ] Investigate [PBWorks](https://www.pbworks.com/education) for TCS
-> - [ ] New blog: The Father's Business
+(Cf. checklist)
 
 I have wrestled with Sonnet@Cursor, with the help of ChatGPT and Opus, over a music player. I had a perfectly working one, and I do not want to stop and build this thing myself. What do I know about building music players? That's what I pay AI for!
 
