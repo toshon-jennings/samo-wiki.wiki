@@ -37,7 +37,7 @@ But, StudioOS is very nearly ready for deployment. I know for sure that there ar
 ---
 
 >  
-> ### 🚨 Supabse Cost Reality Check:
+> ### 🚨 Supabase Cost Reality Check:
 >  
 
 **Supabase Pricing Tiers:**
