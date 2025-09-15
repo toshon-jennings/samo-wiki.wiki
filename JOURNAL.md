@@ -40,7 +40,7 @@ StudioOS is essentially ready for deployment. I am still testing app functions, 
 
 I have just gone through a pretty rough 5-6 week stretch that has gotten progressively worse. Being a one-man IT department is burning me out, and the school year has only just begun. Heavier than normal onboarding duties, as well as managing Chromebook distribution to middle- and high-school students, staff device maintenance, projectors, running wires through ceilings—it has been unending. I have not been eating well during the day, although I have improved my water intake over the last 2 weeks or so. I have lost probably more than 20 lbs. over the past month-and-a-half, and after an all-nighter this weekend my body finally said, "Enough." I slept for nearly a full day, and when I awoke I had no energy for anything. I felt pretty bad already when I left work Friday, so I should have known what ignoring a night of sleep would do.
 
-But, StudioOS is very nearly ready for deployment. I know for sure that there are at least two bugs to work out; one seems minor and the other is the music player, which has not worked since the first iteration (and it worked _beautifully_)—spilled milk!
+But, StudioOS is very nearly ready for deployment. I know for sure that there are at least two bugs to work out; one seems minor and the other is the music player, which has not worked since the first iteration (and it worked _beautifully_)—ah, spilled milk!
 
 ---
 
