@@ -26,6 +26,21 @@ A professional portfolio and project display that demonstrates your capabilities
 
 ## **🛠 The Revolutionary Toolkit**
 
+### **Fully Functional Toolbar** 🎨
+*The most comprehensive content creation toolbar ever built*
+- **CAps Button** - Fixes "double-caps" errors (when you hold Shift too long and get "THis" instead of "This")
+- **TMD Color Picker** - Toshon's Markdown color system integration
+- **Add to Flipbook** - One-click flipbook content creation
+- **Insert Beautiful Dropdown** - Modern dropdown components
+- **Highlighting Tool** - Text highlighting as a dedicated button
+- **Complete Formatting Suite** - Every tool you need, exactly when you need it
+
+### **StudioOS Terminal** 💻
+*Built for power users, by a power user*
+- **Integrated Command Line** - Full terminal access within StudioOS
+- **Win + ` Shortcut** - Native Windows hotkey support (just like the .exe function)
+- **Seamless Integration** - No need to leave your workspace for command line tasks
+
 ### **Development Playgrounds (SOS-Boxes)**
 - **SOS-Pybox** - Python playground ✅
 - **SOS-Rbox** - R statistical computing ✅
@@ -35,7 +50,6 @@ A professional portfolio and project display that demonstrates your capabilities
 - *Additional environments in development*
 
 ### **Productivity Arsenal**
-- **StudioOS Terminal** - Built-in command line access
 - **Pomodoro Timer** - Focus and productivity optimization
 - **Background Music Integration** - Curated work ambiance
 - **Contacts with Smart Reminders** - Relationship management that actually works
@@ -87,6 +101,8 @@ Instead of juggling 10-15 different tools, StudioOS provides:
 **This isn't just a productivity platform—it's a new way of working.** 
 
 StudioOS recognizes that modern professionals need more than scattered tools and fragmented workflows. We need a **digital operating system** that understands how we actually work, think, and create.
+
+From the **most advanced content toolbar ever built** (with smart features like CAps correction) to **multiple programming environments** to **AI that knows your work intimately** to **native terminal integration with Win + ` support** - every feature is designed to eliminate friction and amplify creativity.
 
 **Welcome to the future of professional productivity.**  
 **Welcome to StudioOS.**
