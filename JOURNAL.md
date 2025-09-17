@@ -9,7 +9,7 @@ ________________________________________________________________________________
 
 ### 🕝 2:49 AM EST
 
-> # **StudioOS: The Professional Operating System**
+> # **💻 StudioOS: The Professional Operating System**
 
 *Redefining how knowledge workers live, work, and collaborate in the digital age*
 
