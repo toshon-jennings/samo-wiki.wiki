@@ -60,7 +60,7 @@ I’m Toshon—author, creator, and founder of:
  
 By day I'm an IT systems manager and educator,  and by night I design seamless tech experiences.
 
-I write to interrogate the boundaries between machine competence and human meaning. My work blends infrastructure, emotional pacing, and user-centered design.
+I write to interrogate the boundaries between machine evolution and human meaning. My work blends discussions on infrastructure development, emotional entanglement with technology, and user-centered design philosophy.
 
 ---
 
