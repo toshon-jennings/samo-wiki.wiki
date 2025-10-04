@@ -102,7 +102,7 @@ Instead of juggling 10-15 different tools, StudioOS provides:
 
 StudioOS recognizes that modern professionals need more than scattered tools and fragmented workflows. We need a **digital operating system** that understands how we actually work, think, and create.
 
-From the **most advanced content toolbar ever built** (with smart features like CAps correction) to **multiple programming environments** to **AI that knows your work intimately** to **native terminal integration with Win + ` support** - every feature is designed to eliminate friction and amplify creativity.
+From the **most advanced Markdown toolbar ever built** (with smart features like CAps correction) to **multiple programming environments** to **AI that knows your work intimately** to **native terminal integration with Win + ` support** - every feature is designed to eliminate friction and amplify creativity.
 
 **Welcome to the future of professional productivity.**  
 **Welcome to StudioOS.**
