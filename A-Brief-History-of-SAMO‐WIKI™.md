@@ -4,7 +4,7 @@
 ---
 SAMO-WIKI was born somewhat accidentally; at least, it was unknowingly conceived somewhere in the recesses of my mind, if it planned itself somehow.
 
-A few weeks ago, I got a phone call about a job opportunity. I wanted to tighten my resume up. Then, I wanted to tighten up the presentation of that resume. Soon, that resume had transformed into an early [About Toshon](https://codepen.io/Toshon-Jennings-the-animator/pen/YPyagxv) page that was part of a product website--which was itself the evolution of a PowerShell script I wrote over a year ago to solve a problem I have (the "double-caps" problem).
+A few weeks ago, I got a phone call about a job opportunity. I wanted to tighten my resume up. Then, I wanted to tighten up the presentation of that resume. Soon, that resume had transformed into an early **[About Toshon](https://codepen.io/Toshon-Jennings-the-animator/pen/YPyagxv)** page that was part of a product website--which was itself the evolution of a PowerShell script I wrote over a year ago to solve a problem I have (the "double-caps" problem).
 
 Within that time, several other related and adjacent projects began to pick up steam. Although I was being productive and increasing the documentation of my personal journey, it was all becoming unwieldy. GitHub had become a sort of _de facto_ online hub for my activity. I was documenting **[Process Insights](https://toshon-jennings.github.io/caps-cortex/process-insights.html)**, as well as short- and long-term to do lists, which was useful for keeping up with changes and keeping myself on a consistent schedule. I quickly realized that I would require a more detailed journal, however, that might require several intraday entries. 
 
