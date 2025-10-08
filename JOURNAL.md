@@ -5,6 +5,22 @@ ________________________________________________________________________________
 ---
 <!-- BEGIN BELOW THIS LINE -->
 
+## **Tuesday, 10-7-2025**
+
+### 🕡 6:40 PM EST
+
+StudioOS is live! And now I return to my journal.
+
+I had created some excellent documents and saved the on StudioOS; unfortunately, Cursor must be vigilantly watched. No matter what agent I use there, they have a tendency to want to delete files far more than should be expected (honestly, I would expect zero instances). I should have been keeping those records here, or at least backed them up. I thought the behavior was more anomalous than it actually was.
+
+**Note to Self: Getting quality user feedback is not easy.**
+
+I've lost my checklist. Maybe it's just as well. A reset might be good.
+
+---
+
+![30th-st-strip.png](https://github.com/toshon-jennings/samo-wiki/blob/main/30th-st-strip.png)
+
 ## **Wednesday, 9-17-2025**
 
 ### 🕝 2:49 AM EST
