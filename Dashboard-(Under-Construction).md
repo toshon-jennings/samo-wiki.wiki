@@ -95,7 +95,7 @@ _This space is to log insights that don’t fit anywhere else—but still shape 
 - Can emotional pacing exist in code?
 - What’s the difference between humility and deflection?
 
-_This section for raw thoughts, half-formed questions, or provocations._
+_This section is for raw thoughts, half-formed questions, or provocations._
 
 ---
 
