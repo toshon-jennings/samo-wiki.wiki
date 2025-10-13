@@ -5,7 +5,8 @@
 **🚧 SAMO-WIKI™ is currently under construction but up and running.**
 
 > _GitHub limitation: Only right-click works to open links in new tab_
-***
+
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 
 ## [[💻 Hills To Die On (& Other Ideas)]]
 | **ARTICLES** | **POSTS** |
@@ -39,7 +40,6 @@
 
 
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-***
 
 ## [[🪟 Office & Desktop]]
 
@@ -91,7 +91,6 @@
 [Security Game](https://github.com/toshon-jennings/security-game_number-one)
 
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-***
 
 ## [[🧩 Recommended Complements]]
 
