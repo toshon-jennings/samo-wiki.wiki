@@ -13,7 +13,7 @@ ________________________________________________________________________________
 
 I can't tell if I'm doing too much. I've tumbled down another project rabbit-hole—rabbit-holes all the way down, and back up again.
 
-I have dusted off a decade-old project; I don't recall the last time I worked on it, bu I really needed a team—or AI, as it turns out. It still requires a lot of time and labor because I have not yet optimized the data scraping, and I'm seeking multiple data points. I think I will have to keep taking my time with this one, although my productivity has multiplied by degrees of magnitude.
+I have dusted off a decade-old project; I don't recall the last time I worked on it, but I've really needed a team to get real work and analysis done effectively—or, as it turns out, AI. It still requires a lot of time and labor because I have not yet optimized the data scraping, and I'm seeking multiple data points. I think I will have to keep taking my time with this one, although my productivity has multiplied by degrees of magnitude.
 
 I'm still keeping this journal here. I'm loath to abandon this implementation of SAMO-WIKI. It will always be the purest implementation to me, in many ways; however, it will never be perfect. Now, I can perfect it with StudioOS. I put a lot into this here. I care about it.
 
