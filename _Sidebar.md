@@ -41,10 +41,10 @@
 [CRTA](https://github.com/toshon-jennings/crta) | 
 [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect)
 
----
+***
 
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
----
+***
 
 ## [[🪟 Office & Desktop]]
 
@@ -95,7 +95,10 @@
 [SysAudit™](https://github.com/toshon-jennings/SysAudit) | 
 [Security Game](https://github.com/toshon-jennings/security-game_number-one)
 
+***
+
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+***
 
 ## [[🧩 Recommended Complements]]
 
