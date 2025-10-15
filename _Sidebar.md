@@ -6,6 +6,8 @@
 
 > _GitHub limitation: Only right-click works to open links in new tab_
 
+***
+
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 
 ## [[💻 Hills To Die On (& Other Ideas)]]
