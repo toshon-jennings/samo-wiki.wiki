@@ -17,7 +17,7 @@ I have dusted off a decade-old project; I don't recall the last time I worked on
 
 I'm still keeping this journal here. I'm loath to abandon this implementation of SAMO-WIKI. It will always be the purest implementation to me, in many ways; however, it will never be perfect. Now, I can perfect it with StudioOS. I put a lot into this here. I care about it.
 
-I need to write. I feel like something is striving to be free, and I don't know what it is. Come forth! It doesn't.
+I need to write. I feel like something is striving to be free, and I don't know what it is. _Come forth!_ It does not come.
 
 I declare that, with proper scheduling, I can successfully juggle StudioOS, The Big One, and life. 
 
